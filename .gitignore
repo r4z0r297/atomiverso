@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_build/datos/retratos.log
+.DS_Store
+Thumbs.db
