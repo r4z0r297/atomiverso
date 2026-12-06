@@ -74,8 +74,6 @@ PUBLICAR = '--publicar' in sys.argv
 for campo in ('titular', 'nif', 'domicilio'):
     if not SITE.get(campo):
         (err if PUBLICAR else aviso)('legal', f'falta «{campo}» en config.py (obligatorio por la LSSI antes de publicar)')
-if SITE.get('adsense'):
-    aviso('legal', 'AdSense activado: configura «Mensajes de privacidad» (CMP de Google) en AdSense y actualiza /cookies/ y /privacidad/')
 for p in paginas:
     s = open(p, encoding='utf-8').read()
     if '[PENDIENTE' in s: (err if PUBLICAR else aviso)('legal', f'{p} contiene datos [PENDIENTE]')
@@ -84,6 +82,25 @@ for p in paginas:
         if not m or 'rel="canonical"' in tag: continue
         ext = m.group(1)
         if 'googlesyndication' not in ext: err('privacidad', f'{p} carga un recurso de terceros (envía la IP del visitante): {ext}')
+# ---------- Monetización ----------
+if SITE.get('adsense'):
+    pub = SITE['adsense'].replace('ca-', '')
+    if not os.path.exists('ads.txt') or pub not in open('ads.txt', encoding='utf-8').read(): err('adsense', 'falta ads.txt con tu ID de editor')
+    for p in paginas:
+        if p != '404.html' and 'adsbygoogle.js?client=' + SITE['adsense'] not in open(p, encoding='utf-8').read(): err('adsense', f'{p} no carga el script de AdSense')
+    if 'consentimiento' not in open('cookies/index.html', encoding='utf-8').read(): err('adsense', 'la política de cookies no explica el consentimiento')
+    aviso('adsense', 'recuerda: AdSense → Privacidad y mensajes → activa el mensaje del RGPD (consentimiento en Europa)')
+if SITE.get('amazon_tag'):
+    for p in paginas:
+        for a in re.findall(r'<a [^>]*href="https://www\.amazon\.es[^"]*"[^>]*>', open(p, encoding='utf-8').read()):
+            if 'tag=' + SITE['amazon_tag'] not in a: err('afiliados', f'{p}: enlace de Amazon sin tu ID')
+    if 'En calidad de Afiliado de Amazon' not in open('aviso-legal/index.html', encoding='utf-8').read(): err('afiliados', 'falta la frase obligatoria de Amazon en el aviso legal')
+tienda = any((SITE.get('tienda') or {}).values())
+if tienda and not os.path.exists('tienda/index.html'): err('tienda', 'hay enlaces de compra pero no se ha generado /tienda/')
+for raiz, _, fs in os.walk('.'):
+    if raiz.startswith(('.' + os.sep + '.git', './.git')): continue
+    for f in fs:
+        if f.lower().endswith('.pdf'): err('tienda', f'hay un PDF dentro de la web ({os.path.join(raiz, f)}): los productos de pago deben estar fuera del repositorio')
 if SITE.get('usa_afiliados') and not SITE['amazon_tag']: aviso('config', 'amazon_tag vacío: los enlaces a Amazon no generarán comisión')
 if 'kitestudiante.es' in SITE['email'] and SITE['email'].startswith('contacto@'): aviso('config', f'revisa que el correo {SITE["email"]} exista de verdad')
 

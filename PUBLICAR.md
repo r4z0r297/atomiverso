@@ -60,15 +60,41 @@ Tarda entre unos minutos y 24 horas. Cuando funcione, vuelve a **Settings → Pa
 2. Verifícalo con el registro TXT que te indique.
 3. En **Sitemaps**, envía `https://tu-dominio/sitemap.xml`.
 
-## 8. AdSense (cuando tenga contenido indexado)
+## 8. Activar la monetización
 
-Espera a que Google haya indexado las páginas (2–4 semanas). Después:
+La web ya está preparada para cuatro fuentes de ingresos. Cada una se activa **solo con rellenar su dato** en `_build/config.py`. Los textos legales (aviso legal, privacidad y cookies) se actualizan solos según lo que actives. Después de cada cambio: `py _build/build.py`, `py _build/calidad.py --externos --publicar`, y subir con GitHub Desktop.
 
-1. En AdSense, añade el sitio nuevo con tu cuenta.
-2. Activa **Privacidad y mensajes → Mensaje del RGPD**: es el aviso de consentimiento certificado que exige la ley en Europa.
-3. Pon tu ID en `_build/config.py` (`adsense='ca-pub-…'`). El generador añade solo el script y el archivo `ads.txt`.
-4. Actualiza el texto de `/cookies/` y `/privacidad/`, que ya prevén este cambio.
-5. Regenera, pasa el control de calidad y sube los cambios.
+### 8.1 Tienda de productos digitales (la primera que conviene activar)
+
+Los PDF ya están hechos y revisados, en `C:\Users\alber\Claude\elementa-tienda\` (fuera del repositorio, para que nadie los descargue gratis):
+- `elementa-tabla-periodica-A3.pdf` y `-A2.pdf`: el póster.
+- `elementa-fichas-de-ejercicios.pdf`: 60 ejercicios con soluciones comprobadas.
+
+Si cambias el nombre de la web, regenéralos con `py _build/productos_pdf.py`.
+
+1. Crea una cuenta en **Lemon Squeezy** (lemonsqueezy.com) o **Gumroad** (gumroad.com). Las dos actúan como vendedor: cobran, emiten la factura y gestionan el IVA europeo por ti.
+2. Crea dos productos y sube los PDF (el póster con sus dos tamaños en el mismo producto).
+3. Copia el **enlace de compra** de cada uno en `tienda={'poster': '…', 'fichas': '…'}`.
+4. Si quieres, cambia los precios en `precios=…`.
+
+Al poner el primer enlace aparecen la página `/tienda/` y su enlace en el pie.
+
+### 8.2 Ko-fi (donaciones)
+1. Crea una cuenta en ko-fi.com.
+2. Pon tu usuario en `kofi='…'`. Aparece un botón discreto al final de los artículos y en el pie.
+
+### 8.3 Amazon Afiliados
+1. Con la web ya publicada, date de alta en **afiliado-programa.amazon.es**. Te piden la URL de la web, y para que no te den de baja debes conseguir 3 ventas en 180 días.
+2. Pon tu ID en `amazon_tag='…-21'`. Aparecen recomendaciones útiles en las fichas, moléculas, herramientas y guías, con la frase legal obligatoria de Amazon.
+
+### 8.4 AdSense (cuando Google haya indexado la web, unas 2–4 semanas)
+1. En AdSense, añade el sitio con tu cuenta de siempre.
+2. Activa **Privacidad y mensajes → Mensaje del RGPD**: es el aviso de consentimiento certificado que exige la ley en Europa. Sin él, no actives los anuncios.
+3. Pon tu ID en `adsense='ca-pub-…'`. Se añaden solos el script, el archivo `ads.txt`, los textos legales y el botón para cambiar las preferencias de cookies.
+4. Opcional: crea en AdSense dos **bloques de anuncios** («display», adaptables) y pon sus ID en `adsense_bloques`. Si los dejas vacíos, activa los **anuncios automáticos** en AdSense.
+
+### Hacienda
+Si los ingresos son habituales, Hacienda puede exigir darse de alta como autónomo y declarar las ventas y comisiones. Consúltalo con una gestoría antes de empezar a vender.
 
 ## Para actualizar la web más adelante
 
