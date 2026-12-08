@@ -518,3 +518,145 @@ G.append(dict(slug='numeros-cuanticos', icono='🔢', min=7,
 <p><strong>Ejemplo con el oxígeno (Z = 8):</strong> 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>. Los tres primeros electrones 2p ocupan un orbital cada uno (regla de Hund) y el cuarto se empareja en el primero, con espín contrario: <strong>(2, 1, −1, −½)</strong>, si se empieza a llenar por m<sub>l</sub> = −1. Algunos libros empiezan por +1; lo importante es explicar el convenio que usas.</p>
 <p>Puedes obtener la configuración de cualquier elemento con la <a href="/herramientas/configuracion-electronica/">calculadora de configuración electrónica</a> y repasar el orden de llenado en la guía de <a href="/guias/configuracion-electronica-paso-a-paso/">configuración electrónica paso a paso</a>.</p>
 ''', fuentes=[WIKI_NQ, WIKI_PAULI, IUPAC_TP]))
+
+# ---------- Tanda 4 del plan de contenido (diciembre de 2026) ----------
+WIKI_ESTEQ = ('Wikipedia · estequiometría', 'https://es.wikipedia.org/wiki/Estequiometr%C3%ADa')
+WIKI_LIMIT = ('Wikipedia · reactivo limitante', 'https://es.wikipedia.org/wiki/Reactivo_limitante')
+WIKI_PH = ('Wikipedia · pH', 'https://es.wikipedia.org/wiki/PH')
+WIKI_BRONSTED = ('Wikipedia · teoría ácido-base de Brønsted-Lowry', 'https://es.wikipedia.org/wiki/Teor%C3%ADa_%C3%A1cido-base_de_Br%C3%B8nsted-Lowry')
+WIKI_REDOX = ('Wikipedia · reducción-oxidación', 'https://es.wikipedia.org/wiki/Reducci%C3%B3n-oxidaci%C3%B3n')
+WIKI_PILA = ('Wikipedia · pila Daniell', 'https://es.wikipedia.org/wiki/Pila_Daniell')
+
+G.append(dict(slug='estequiometria-reactivo-limitante', icono='⚗️', min=9,
+ titulo='Estequiometría y reactivo limitante: cálculos paso a paso',
+ desc='Cómo hacer cálculos estequiométricos con moles, masas y volúmenes de gases, cómo encontrar el reactivo limitante y en exceso y cómo calcular el rendimiento y la pureza, con ejemplos resueltos.',
+ cuerpo='''
+<p>La estequiometría permite responder a preguntas como «¿cuánto producto obtengo?» o «¿cuánto reactivo necesito?». Todo se basa en una idea: <strong>los coeficientes de una ecuación ajustada indican la proporción en moles</strong> en la que reaccionan y se forman las sustancias.</p>
+<h2>El método en cuatro pasos</h2>
+<ol><li><strong>Ajusta la ecuación.</strong> Sin ecuación ajustada, nada de lo demás sirve. Puedes comprobarla con el <a href="/herramientas/ajustar-ecuaciones/">ajustador de ecuaciones</a>.</li>
+<li><strong>Pasa los datos a moles</strong>: los gramos con la masa molar (n = m / M), los volúmenes de disolución con la molaridad (n = M · V) y los gases con su volumen molar o con PV = nRT.</li>
+<li><strong>Usa la proporción de los coeficientes</strong> para pasar de los moles de una sustancia a los de otra.</li>
+<li><strong>Pasa el resultado a la unidad que te piden</strong>: gramos, litros, moléculas…</li></ol>
+<h2>Ejemplo 1: cálculo directo</h2>
+<p><strong>¿Cuántos gramos de amoníaco se obtienen con 28 g de nitrógeno, si hay hidrógeno de sobra?</strong></p>
+<p style="text-align:center">N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub></p>
+<ol><li>Moles de N<sub>2</sub>: 28 g / 28,02 g/mol ≈ 1,00 mol.</li>
+<li>Proporción: 1 mol de N<sub>2</sub> da 2 mol de NH<sub>3</sub>, así que se forman 2,00 mol de NH<sub>3</sub>.</li>
+<li>Masa: 2,00 mol · 17,03 g/mol ≈ <strong>34,1 g de NH<sub>3</sub></strong>.</li></ol>
+<h2>Reactivo limitante y reactivo en exceso</h2>
+<p>Cuando te dan cantidades de dos reactivos, casi nunca están en la proporción exacta. El que se acaba primero es el <strong>reactivo limitante</strong>: decide cuánto producto se forma. Del otro, el <strong>reactivo en exceso</strong>, sobra una parte.</p>
+<p>Es como hacer bocadillos con 10 panes y 4 lonchas de queso: aunque tengas muchos panes, solo puedes hacer 4 bocadillos. El queso es el limitante.</p>
+<h2>Ejemplo 2: encontrar el limitante</h2>
+<p><strong>Se hacen reaccionar 10 g de hidrógeno con 64 g de oxígeno. ¿Qué masa de agua se forma y cuánto sobra del reactivo en exceso?</strong></p>
+<p style="text-align:center">2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O</p>
+<ol><li>Moles: H<sub>2</sub> = 10 / 2,016 ≈ 4,96 mol; O<sub>2</sub> = 64 / 32,00 = 2,00 mol.</li>
+<li>¿Cuánto O<sub>2</sub> necesitaría todo el H<sub>2</sub>? La mitad de sus moles: 2,48 mol. Solo hay 2,00, así que <strong>el oxígeno es el limitante</strong>.</li>
+<li>Agua formada a partir del limitante: 2,00 mol de O<sub>2</sub> dan 4,00 mol de H<sub>2</sub>O · 18,02 g/mol ≈ <strong>72,1 g de agua</strong>.</li>
+<li>H<sub>2</sub> gastado: 4,00 mol. Sobran 4,96 − 4,00 = 0,96 mol · 2,016 ≈ <strong>1,9 g de H<sub>2</sub></strong>.</li></ol>
+<p>Un truco rápido: divide los moles de cada reactivo entre su coeficiente. El que da el número más pequeño es el limitante. Aquí: H<sub>2</sub> → 4,96 / 2 = 2,48; O<sub>2</sub> → 2,00 / 1 = 2,00. Limitante: O<sub>2</sub>.</p>
+<h2>Rendimiento de una reacción</h2>
+<p>En la realidad casi nunca se obtiene todo el producto calculado. El <strong>rendimiento</strong> compara lo que se obtiene con lo que se debería obtener:</p>
+<p style="text-align:center"><strong>rendimiento (%) = (cantidad real / cantidad teórica) · 100</strong></p>
+<p>En el ejemplo 1, si en el laboratorio se obtienen 25 g de NH<sub>3</sub> en lugar de 34,1 g, el rendimiento es 25 / 34,1 · 100 ≈ <strong>73 %</strong>.</p>
+<h2>Reactivos impuros</h2>
+<p>Si un reactivo no es puro, solo reacciona la parte pura. <strong>Ejemplo: se calientan 200 g de caliza con un 80 % de carbonato de calcio. ¿Cuánto óxido de calcio se obtiene?</strong></p>
+<p style="text-align:center">CaCO<sub>3</sub> → CaO + CO<sub>2</sub></p>
+<ol><li>CaCO<sub>3</sub> puro: 200 · 0,80 = 160 g → 160 / 100,09 ≈ 1,60 mol.</li>
+<li>La proporción es 1:1, así que se forman 1,60 mol de CaO · 56,08 g/mol ≈ <strong>89,6 g de CaO</strong>.</li>
+<li>Y también 1,60 mol de CO<sub>2</sub>, que en condiciones normales (0 °C y 1 atm, 22,4 L/mol) ocupan unos <strong>35,8 L</strong>.</li></ol>
+<h2>Errores típicos</h2>
+<ul><li>Hacer la proporción con gramos en lugar de con moles: los coeficientes se refieren a moles.</li>
+<li>Calcular el producto a partir del reactivo en exceso: siempre se usa el limitante.</li>
+<li>Usar 22,4 L/mol fuera de las condiciones normales: en otras condiciones hay que usar PV = nRT.</li></ul>
+<p>Si necesitas repasar las conversiones entre gramos y moles, consulta la guía de <a href="/guias/masa-molar-y-mol/">masa molar y mol</a>, y calcula las masas molares con la <a href="/herramientas/masa-molar/">calculadora</a>.</p>
+''', fuentes=[WIKI_ESTEQ, WIKI_LIMIT, IUPAC_TP]))
+
+G.append(dict(slug='acidos-y-bases-ph', icono='🍋', min=8,
+ titulo='Ácidos y bases: qué es el pH y cómo se calcula',
+ desc='Qué son los ácidos y las bases según Arrhenius y Brønsted-Lowry, qué mide el pH, cómo calcular el pH y el pOH de ácidos y bases fuertes y débiles, y el pH de sustancias cotidianas.',
+ cuerpo='''
+<p>El limón, el vinagre y el zumo gástrico son ácidos; la lejía, el bicarbonato y el jabón son básicos. El pH es la escala que mide cuánto de ácida o de básica es una disolución.</p>
+<h2>Qué es un ácido y qué es una base</h2>
+<ul><li><strong>Según Arrhenius:</strong> un ácido libera iones H<sup>+</sup> en agua (HCl → H<sup>+</sup> + Cl<sup>−</sup>) y una base libera iones OH<sup>−</sup> (NaOH → Na<sup>+</sup> + OH<sup>−</sup>).</li>
+<li><strong>Según Brønsted-Lowry</strong>, más general: un ácido <strong>cede</strong> un protón (H<sup>+</sup>) y una base lo <strong>acepta</strong>. Así se explica que el <a href="/moleculas/amoniaco/">amoníaco</a>, que no tiene OH, sea una base: NH<sub>3</sub> + H<sub>2</sub>O ⇄ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>.</li></ul>
+<p>En agua, el H<sup>+</sup> no está suelto: se une a una molécula de agua y forma el ion hidronio, H<sub>3</sub>O<sup>+</sup>. En los cálculos, [H<sup>+</sup>] y [H<sub>3</sub>O<sup>+</sup>] significan lo mismo.</p>
+<h2>La escala de pH</h2>
+<p style="text-align:center;font-size:1.15em"><strong>pH = −log [H<sub>3</sub>O<sup>+</sup>]</strong></p>
+<p>Es un logaritmo, así que cada unidad de pH significa <strong>diez veces</strong> más o menos acidez. Una disolución de pH 3 es diez veces más ácida que una de pH 4, y cien veces más que una de pH 5.</p>
+<ul><li>pH &lt; 7: ácida.</li><li>pH = 7: neutra (a 25 °C).</li><li>pH &gt; 7: básica.</li></ul>
+<h2>pOH y la relación con el agua</h2>
+<p>El agua pura se ioniza muy poco: [H<sub>3</sub>O<sup>+</sup>] · [OH<sup>−</sup>] = 1,0 · 10<sup>−14</sup> a 25 °C. Por eso, si se define pOH = −log [OH<sup>−</sup>], se cumple siempre que:</p>
+<p style="text-align:center;font-size:1.15em"><strong>pH + pOH = 14</strong> &nbsp;(a 25 °C)</p>
+<h2>Ácidos y bases fuertes</h2>
+<p>Se disocian por completo, así que la concentración de H<sub>3</sub>O<sup>+</sup> (o de OH<sup>−</sup>) es la misma que la del ácido (o la base).</p>
+<ul><li><strong>HCl 0,01 M:</strong> [H<sub>3</sub>O<sup>+</sup>] = 0,01 = 10<sup>−2</sup> → <strong>pH = 2</strong>.</li>
+<li><strong>NaOH 0,001 M:</strong> [OH<sup>−</sup>] = 10<sup>−3</sup> → pOH = 3 → <strong>pH = 11</strong>.</li>
+<li><strong>Ba(OH)<sub>2</sub> 0,005 M:</strong> cada unidad libera dos OH<sup>−</sup>, así que [OH<sup>−</sup>] = 0,01 → pOH = 2 → <strong>pH = 12</strong>.</li></ul>
+<p>Ácidos fuertes habituales: HCl, HBr, HI, HNO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub> (su primer protón) y HClO<sub>4</sub>. Bases fuertes: los hidróxidos de los grupos 1 y 2 que se disuelven, como NaOH, KOH o Ba(OH)<sub>2</sub>.</p>
+<h2>Ácidos débiles</h2>
+<p>Solo se disocian en parte. Su fuerza la mide la constante de acidez, K<sub>a</sub>: cuanto menor, más débil. <strong>Ejemplo: pH de un ácido acético 0,1 M (K<sub>a</sub> = 1,8 · 10<sup>−5</sup>).</strong></p>
+<ol><li>CH<sub>3</sub>COOH + H<sub>2</sub>O ⇄ CH<sub>3</sub>COO<sup>−</sup> + H<sub>3</sub>O<sup>+</sup>. Si se disocian x mol/L: K<sub>a</sub> = x² / (0,1 − x).</li>
+<li>Como el ácido es débil, x es muy pequeño frente a 0,1: x² ≈ 1,8 · 10<sup>−5</sup> · 0,1 = 1,8 · 10<sup>−6</sup> → x ≈ 1,34 · 10<sup>−3</sup> M.</li>
+<li>pH = −log (1,34 · 10<sup>−3</sup>) ≈ <strong>2,87</strong>.</li></ol>
+<p>Fíjate: un ácido fuerte 0,1 M tendría pH 1. El ácido acético, a la misma concentración, es unas 75 veces menos ácido.</p>
+<h2>El pH de sustancias cotidianas (valores aproximados)</h2>
+<table class="tabla"><thead><tr><th>Sustancia</th><th>pH aproximado</th></tr></thead><tbody>
+<tr><td>Jugo gástrico</td><td>1,5–3,5</td></tr><tr><td>Zumo de limón</td><td>2–2,5</td></tr><tr><td>Vinagre</td><td>2,5–3</td></tr>
+<tr><td>Café</td><td>≈ 5</td></tr><tr><td>Lluvia no contaminada</td><td>≈ 5,6</td></tr><tr><td>Agua pura (25 °C)</td><td>7</td></tr>
+<tr><td>Sangre</td><td>7,35–7,45</td></tr><tr><td>Agua de mar</td><td>≈ 8,1</td></tr><tr><td>Bicarbonato disuelto</td><td>≈ 8,3</td></tr>
+<tr><td>Amoníaco doméstico</td><td>11–12</td></tr><tr><td>Lejía</td><td>12–13</td></tr>
+</tbody></table>
+<p>La lluvia normal es algo ácida porque el <a href="/moleculas/dioxido-de-carbono/">dióxido de carbono</a> del aire se disuelve en ella y forma ácido carbónico.</p>
+<h2>Neutralización e indicadores</h2>
+<p>Un ácido y una base reaccionan entre sí formando una sal y agua: HCl + NaOH → NaCl + H<sub>2</sub>O. Para saber cuándo se ha neutralizado se usan <strong>indicadores</strong>, sustancias que cambian de color según el pH. La fenolftaleína es incolora en medio ácido y rosa a partir de pH ≈ 8,2; el papel de tornasol se pone rojo con los ácidos y azul con las bases. En casa, el zumo de col lombarda funciona como indicador: rojo con ácidos, morado en neutro y verde o amarillo con bases.</p>
+<h2>Errores típicos</h2>
+<ul><li>Olvidar el signo menos del logaritmo: el pH de una disolución ácida es positivo.</li>
+<li>Usar pH = −log [OH<sup>−</sup>] en las bases: eso es el pOH. Después hay que restar de 14.</li>
+<li>No multiplicar por el número de OH<sup>−</sup> en bases como el Ba(OH)<sub>2</sub> o el Ca(OH)<sub>2</sub>.</li></ul>
+<p>Para preparar estas disoluciones necesitas la molaridad: la explicamos en la guía de <a href="/guias/molaridad-y-concentracion/">molaridad y concentración</a>.</p>
+''', fuentes=[WIKI_PH, WIKI_BRONSTED, IUPAC_TP]))
+
+G.append(dict(slug='reacciones-redox', icono='🔋', min=9,
+ titulo='Reacciones redox: oxidación, reducción y ajuste por el método del ion-electrón',
+ desc='Qué son la oxidación y la reducción, cómo se calculan los números de oxidación, qué son el oxidante y el reductor, cómo se ajusta una reacción redox en medio ácido y cómo funciona una pila.',
+ cuerpo='''
+<p>En una reacción redox, unos átomos <strong>pierden electrones</strong> y otros los <strong>ganan</strong>. Son las reacciones de las pilas y baterías, de la corrosión del hierro, de la combustión y de la respiración de las células.</p>
+<h2>Oxidación y reducción</h2>
+<ul><li><strong>Oxidación:</strong> pérdida de electrones. El número de oxidación <strong>aumenta</strong>.</li>
+<li><strong>Reducción:</strong> ganancia de electrones. El número de oxidación <strong>disminuye</strong>.</li></ul>
+<p>Siempre ocurren a la vez: los electrones que pierde una sustancia los gana otra. Una regla para recordarlo: «el que se oxida, pierde; el que se reduce, gana».</p>
+<h2>Oxidante y reductor</h2>
+<ul><li>El <strong>oxidante</strong> es la sustancia que provoca la oxidación de otra. Para ello gana electrones: <strong>el oxidante se reduce</strong>.</li>
+<li>El <strong>reductor</strong> provoca la reducción de otra cediéndole electrones: <strong>el reductor se oxida</strong>.</li></ul>
+<p>Ejemplo: al meter una lámina de zinc en una disolución de sulfato de cobre(II), el zinc se cubre de cobre:</p>
+<p style="text-align:center">Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu</p>
+<p>El zinc pasa de 0 a +2: se oxida y es el reductor. El ion cobre pasa de +2 a 0: se reduce y es el oxidante.</p>
+<h2>Cómo calcular los números de oxidación</h2>
+<ol><li>Los elementos sin combinar valen 0 (Zn, O<sub>2</sub>, Cl<sub>2</sub>).</li>
+<li>En un ion monoatómico, el número de oxidación es su carga (Cu<sup>2+</sup> → +2).</li>
+<li>El oxígeno suele valer −2 (−1 en los peróxidos) y el hidrógeno +1 (−1 en los hidruros metálicos).</li>
+<li>La suma de todos es 0 en una molécula neutra o la carga total en un ion.</li></ol>
+<p>En el ion permanganato, MnO<sub>4</sub><sup>−</sup>: x + 4·(−2) = −1, así que el manganeso actúa con <strong>+7</strong>. Lo explicamos con más detalle en la guía de <a href="/guias/formulacion-inorganica-compuestos-binarios/">formulación de compuestos binarios</a>.</p>
+<h2>Ajuste por el método del ion-electrón (medio ácido)</h2>
+<p>Las reacciones redox no se suelen poder ajustar a ojo. El método del ion-electrón las divide en dos semirreacciones. <strong>Ejemplo: el permanganato oxida al hierro(II) en medio ácido.</strong></p>
+<p style="text-align:center">MnO<sub>4</sub><sup>−</sup> + Fe<sup>2+</sup> → Mn<sup>2+</sup> + Fe<sup>3+</sup></p>
+<ol><li><strong>Separa las semirreacciones:</strong> reducción MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup>; oxidación Fe<sup>2+</sup> → Fe<sup>3+</sup>.</li>
+<li><strong>Ajusta los oxígenos con agua</strong> en el lado que falten: MnO<sub>4</sub><sup>−</sup> → Mn<sup>2+</sup> + 4 H<sub>2</sub>O.</li>
+<li><strong>Ajusta los hidrógenos con H<sup>+</sup>:</strong> MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> → Mn<sup>2+</sup> + 4 H<sub>2</sub>O.</li>
+<li><strong>Ajusta las cargas con electrones:</strong> a la izquierda hay −1 + 8 = +7 y a la derecha +2, así que se añaden 5 e<sup>−</sup> a la izquierda: MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 e<sup>−</sup> → Mn<sup>2+</sup> + 4 H<sub>2</sub>O. En la otra: Fe<sup>2+</sup> → Fe<sup>3+</sup> + e<sup>−</sup>.</li>
+<li><strong>Iguala los electrones</strong> multiplicando la del hierro por 5 y suma: <br><strong>MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 Fe<sup>2+</sup> → Mn<sup>2+</sup> + 5 Fe<sup>3+</sup> + 4 H<sub>2</sub>O</strong></li></ol>
+<p>Comprobación: cargas a la izquierda, −1 + 8 + 10 = +17; a la derecha, +2 + 15 = +17. Átomos iguales a ambos lados. Puedes comprobar la reacción molecular con el <a href="/herramientas/ajustar-ecuaciones/">ajustador de ecuaciones</a>.</p>
+<p>En <strong>medio básico</strong> se ajusta igual y al final se añaden tantos OH<sup>−</sup> a cada lado como H<sup>+</sup> haya, que se combinan para formar agua.</p>
+<h2>Las pilas: energía eléctrica a partir de una reacción redox</h2>
+<p>Si se separa la oxidación de la reducción y los electrones se obligan a pasar por un cable, se obtiene corriente eléctrica. En la <strong>pila Daniell</strong>:</p>
+<ul><li><strong>Ánodo (−):</strong> una lámina de zinc que se oxida, Zn → Zn<sup>2+</sup> + 2 e<sup>−</sup>.</li>
+<li><strong>Cátodo (+):</strong> una lámina de cobre donde se reducen los iones, Cu<sup>2+</sup> + 2 e<sup>−</sup> → Cu.</li>
+<li>Un <strong>puente salino</strong> une las dos disoluciones y mantiene neutras las cargas.</li></ul>
+<p>Su fuerza electromotriz estándar se calcula con los potenciales de reducción: E° = E°(cátodo) − E°(ánodo) = 0,34 − (−0,76) = <strong>1,10 V</strong>.</p>
+<p>Una regla para no confundirlos: en el <strong>á</strong>nodo hay <strong>o</strong>xidación (las dos empiezan por vocal) y en el <strong>c</strong>átodo, reducción (las dos por consonante).</p>
+<h2>Redox en la vida diaria</h2>
+<ul><li>La <strong>corrosión</strong>: el <a href="/elementos/hierro/">hierro</a> se oxida con el oxígeno y el agua y forma herrumbre.</li>
+<li>La <strong>combustión</strong>: el <a href="/moleculas/metano/">metano</a> del gas natural se oxida con el oxígeno.</li>
+<li>Las <strong>baterías</strong> de los móviles: los iones de <a href="/elementos/litio/">litio</a> van y vienen entre electrodos en un proceso redox reversible.</li>
+<li>La <strong>lejía</strong> blanquea porque el hipoclorito es un oxidante fuerte.</li></ul>
+''', fuentes=[WIKI_REDOX, WIKI_PILA, IUPAC_TP]))

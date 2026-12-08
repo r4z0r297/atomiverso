@@ -369,3 +369,77 @@ el('Th', 'Un metal radiactivo tres veces más abundante que el uranio que podrí
   'Su óxido, el ThO<sub>2</sub>, tiene uno de los puntos de fusión más altos de todos los óxidos, más de 3000 °C.'],
  ['Investigación en reactores nucleares', 'Electrodos de soldadura TIG', 'Antiguamente, camisas de lámparas de gas', 'Antiguamente, lentes ópticas de alta calidad'],
  'Las camisas de las lámparas de gas de acampada se fabricaron durante décadas con óxido de torio, que brilla con una luz blanca muy intensa al calentarse.')
+
+# ---------- Tanda 4 del plan de contenido (diciembre de 2026) ----------
+el('Po', 'Uno de los elementos más radiactivos que existen: un gramo de polonio-210 se calienta solo hasta unos 500 °C.',
+ ['Está en el grupo 16, debajo del teluro, y todos sus isótopos son radiactivos. El más conocido, el polonio-210, emite partículas alfa y tiene un periodo de semidesintegración de unos 138 días.',
+  'Las partículas alfa no atraviesan ni una hoja de papel ni la piel, así que el polonio es poco peligroso fuera del cuerpo. Pero si se ingiere o se inhala es extraordinariamente tóxico: en 2006 se usó para envenenar a Alexander Litvinenko en Londres.',
+  'Aparece en cantidades minúsculas en el humo del tabaco, porque las plantas lo absorben del suelo y de los fertilizantes. Es una de las causas del daño pulmonar de los fumadores.'],
+ ['Eliminadores de electricidad estática en la industria', 'Fuentes de calor en algunas misiones espaciales antiguas', 'Fuente de partículas alfa para investigación'],
+ 'El calor que desprende sirvió para mantener calientes los vehículos lunares soviéticos Lunojod durante las frías noches de la Luna.')
+el('Fr', 'El elemento natural más escaso e inestable: en toda la corteza terrestre hay, en cada momento, solo unas decenas de gramos.',
+ ['Es el último de los metales alcalinos (grupo 1). Se forma en cantidades ínfimas a partir de la desintegración del actinio en los minerales de uranio y torio, y desaparece enseguida.',
+  'Su isótopo más estable, el francio-223, tiene un periodo de semidesintegración de solo 22 minutos. Por eso nadie ha visto nunca una cantidad visible de francio: se estudia átomo a átomo, atrapando unos miles con láseres.',
+  'Por su posición en la tabla, debería ser el metal alcalino que cede su electrón con más facilidad, aunque los efectos relativistas en sus electrones hacen que su comportamiento real se parezca mucho al del cesio.'],
+ ['Investigación en física atómica', 'Estudio de la estructura del núcleo'],
+ 'Se calcula que en toda la corteza terrestre hay en cada instante solo unos 20 o 30 gramos de francio repartidos en átomos sueltos.')
+el('Os', 'El elemento más denso de todos: un cubo de osmio de diez centímetros de lado pesaría más de 22 kilos.',
+ ['Es un metal de transición del grupo 8, de la familia del platino, de color gris azulado. Es durísimo y quebradizo, por lo que casi no se usa puro.',
+  'Su óxido, el tetróxido de osmio (OsO<sub>4</sub>), es volátil y muy tóxico, pero tiene una aplicación muy valiosa: tiñe las grasas de las membranas celulares, y por eso se usa para preparar muestras para el microscopio electrónico.',
+  'Aleado con iridio forma materiales extremadamente duros y resistentes al desgaste, que se usaban en puntas de plumas estilográficas, agujas de gramófono y pivotes de brújulas.'],
+ ['Aleaciones muy duras con iridio', 'Tinción de muestras para microscopía electrónica', 'Catalizador en química orgánica', 'Contactos eléctricos'],
+ 'La marca de bombillas Osram toma su nombre de los dos metales que se usaron en sus filamentos: <strong>Os</strong>mio y wolf<strong>ram</strong>.')
+el('Te', 'Un metaloide tan escaso como el oro que está en algunos paneles solares y en los discos regrabables.',
+ ['Está en el grupo 16, debajo del selenio. Es un sólido plateado y quebradizo, semiconductor, y uno de los elementos más escasos de la corteza terrestre. Se obtiene como subproducto al refinar cobre.',
+  'El telururo de cadmio forma la capa activa de un tipo de panel solar de capa fina muy usado en grandes plantas solares. Y los compuestos de teluro con bismuto convierten diferencias de temperatura en electricidad, y al revés: están en neveras portátiles sin compresor.',
+  'Algunas aleaciones de germanio, antimonio y teluro cambian entre un estado ordenado y otro desordenado al calentarlas con un láser. Ese cambio se usó para grabar y borrar los CD y DVD regrabables.'],
+ ['Paneles solares de telururo de cadmio', 'Dispositivos termoeléctricos (refrigeración y generación)', 'Aditivo en aceros y cobre para mecanizarlos mejor', 'Discos regrabables y memorias de cambio de fase'],
+ 'Las personas expuestas al teluro, incluso en cantidades pequeñas, pueden tener durante semanas un fuerte aliento a ajo.')
+el('Tl', 'Un metal tan tóxico, y sus sales tan difíciles de detectar por su falta de sabor, que se ganó el apodo de «veneno de los envenenadores».',
+ ['Está en el grupo 13, debajo del indio. Es un metal blando y pesado, parecido al plomo, que se oxida rápidamente al aire.',
+  'Sus compuestos son muy tóxicos: el ion Tl<sup>+</sup> se parece al ion potasio y el cuerpo lo absorbe como si lo fuera, alterando el funcionamiento de las células. Uno de los síntomas típicos de la intoxicación es la caída del pelo. Por eso se prohibió su uso en raticidas e insecticidas.',
+  'Aun así, tiene un uso médico: el talio-201, radiactivo, se acumula en el músculo del corazón como el potasio y permite ver en una gammagrafía qué zonas reciben poca sangre.'],
+ ['Gammagrafías cardíacas (talio-201)', 'Vidrios ópticos de alto índice de refracción', 'Detectores de infrarrojo y de radiación', 'Antiguamente, raticidas'],
+ 'En una novela de Agatha Christie los crímenes se cometen con talio. Años después, una enfermera que la había leído reconoció los síntomas en una niña enferma y ayudó a salvarle la vida.')
+el('Ce', 'El más abundante de los lantánidos y el responsable de las chispas de los mecheros.',
+ ['Es un lantánido, el más abundante de las llamadas tierras raras: en la corteza hay aproximadamente tanto cerio como cobre. A diferencia de los demás lantánidos, que actúan casi siempre con +3, el cerio también puede actuar con +4.',
+  'Esa facilidad para pasar de +3 a +4 y volver hace que el óxido de cerio pueda guardar y soltar oxígeno. Por eso forma parte de los catalizadores de los coches y de las paredes autolimpiables de algunos hornos.',
+  'El óxido de cerio es también el polvo con el que se pulen las lentes, los espejos y las pantallas de vidrio hasta dejarlos perfectamente lisos.'],
+ ['Piedras de mechero (ferrocerio)', 'Pulido de lentes y pantallas', 'Catalizadores de automóviles', 'Vidrios que filtran la radiación ultravioleta'],
+ 'Al rascar una aleación de cerio y hierro, las virutas arrancadas arden espontáneamente al aire: esas son las chispas de los mecheros y de los encendedores de acampada.')
+el('Eu', 'El lantánido más reactivo, cuyos compuestos brillan en rojo o en azul bajo la luz ultravioleta.',
+ ['Es un lantánido blando y plateado. Es el más reactivo de su familia: se oxida rápidamente al aire y reacciona con el agua, por lo que se guarda bajo aceite o en atmósfera inerte.',
+  'Puede actuar con +2 y +3, y cada forma emite luz de un color al iluminarla: el europio(III) da un rojo muy puro y el europio(II), azul. Por eso se usa en los fósforos de lámparas fluorescentes y LED blancos y en las antiguas pantallas de tubo.',
+  'Absorbe muy bien los neutrones, así que también se ha usado en las barras de control de algunos reactores nucleares.'],
+ ['Fósforos rojos y azules de lámparas y pantallas', 'Tintas de seguridad visibles con luz ultravioleta', 'Barras de control de reactores nucleares', 'Investigación en láseres'],
+ 'Muchas bombillas LED blancas combinan un LED azul con polvos luminiscentes que contienen europio y que añaden los tonos rojos que faltan.')
+el('Gd', 'Un metal que se pega a un imán en un día fresco y deja de hacerlo en uno caluroso.',
+ ['Es un lantánido con siete electrones desapareados en sus orbitales 4f, el máximo posible. Eso le da un comportamiento magnético muy intenso.',
+  'Es ferromagnético por debajo de unos 20 °C, la temperatura ambiente de una habitación. Por encima pierde esa propiedad. Este comportamiento se investiga para fabricar neveras de refrigeración magnética, sin gases refrigerantes.',
+  'Uno de sus isótopos, el gadolinio-157, absorbe neutrones mejor que cualquier otro isótopo estable conocido, por eso se usa en la protección y el control de reactores nucleares.'],
+ ['Contrastes para resonancias magnéticas', 'Control y protección en reactores nucleares', 'Pantallas que convierten rayos X en luz', 'Investigación en refrigeración magnética'],
+ 'El gran detector de neutrinos Super-Kamiokande, en Japón, disolvió sales de gadolinio en sus 50 000 toneladas de agua para detectar mejor ciertas partículas.')
+el('Mo', 'Un metal que endurece el acero de las bicicletas y sin el que las plantas no podrían aprovechar el nitrógeno del aire.',
+ ['Es un metal de transición del grupo 6, debajo del cromo. Tiene un punto de fusión muy alto, de unos 2620 °C, y no se ablanda fácilmente con el calor.',
+  'La mayor parte se añade al acero. Los aceros al cromo-molibdeno son resistentes y ligeros, y se usan en cuadros de bicicleta, tuberías de centrales térmicas y piezas de motor.',
+  'El disulfuro de molibdeno (MoS<sub>2</sub>) forma láminas que se deslizan unas sobre otras, como el grafito, y por eso es un excelente lubricante sólido para piezas que trabajan a alta temperatura o en el vacío.'],
+ ['Aceros de alta resistencia', 'Lubricantes sólidos (disulfuro de molibdeno)', 'Catalizadores para eliminar el azufre del petróleo', 'Fertilizantes en micronutrientes'],
+ 'La enzima con la que algunas bacterias fijan el nitrógeno del aire, la nitrogenasa, tiene molibdeno en su centro. Sin ella, las plantas no tendrían el nitrógeno que necesitan para crecer.')
+el('Zr', 'Un metal casi invisible para los neutrones, por eso envuelve el combustible de las centrales nucleares.',
+ ['Es un metal de transición del grupo 4, debajo del titanio, con el que se parece mucho: es resistente a la corrosión gracias a una capa de óxido protectora.',
+  'Absorbe muy pocos neutrones, así que no frena la reacción en cadena. Por eso las vainas que contienen las pastillas de uranio en los reactores son de aleaciones de circonio.',
+  'Su óxido, la circona (ZrO<sub>2</sub>), es una cerámica muy dura y resistente. Se usa en coronas e implantes dentales, cuchillos cerámicos y, en su forma cúbica, como imitación barata del diamante (la circonita).'],
+ ['Vainas del combustible nuclear', 'Coronas e implantes dentales de circona', 'Joyería de imitación (circonita)', 'Cerámicas resistentes al calor y a la corrosión'],
+ 'Los minerales más antiguos encontrados en la Tierra son pequeños cristales de circón de Australia que tienen unos 4400 millones de años.')
+el('Nb', 'Un metal que se vuelve superconductor y forma los imanes de las resonancias magnéticas y de los aceleradores de partículas.',
+ ['Es un metal de transición del grupo 5, gris y blando cuando está muy puro. Durante décadas se confundió con el tántalo, porque aparecen juntos en los mismos minerales y se parecen muchísimo.',
+  'Las aleaciones de niobio y titanio se vuelven superconductoras al enfriarlas con helio líquido: conducen la corriente sin ninguna resistencia. Con ellas se fabrican los imanes de las máquinas de resonancia magnética y del Gran Colisionador de Hadrones del CERN.',
+  'Su uso principal, sin embargo, es más cotidiano: unas pocas centésimas de niobio en el acero lo hacen mucho más resistente, y así se fabrican gasoductos, puentes y coches más ligeros.'],
+ ['Aceros microaleados para gasoductos, puentes y coches', 'Imanes superconductores', 'Superaleaciones para motores a reacción', 'Joyería y piercings de colores (por anodizado)'],
+ 'Brasil produce alrededor del 90 % del niobio del mundo, casi todo en una sola zona minera.')
+el('Ta', 'Un metal casi inmune a los ácidos que el cuerpo tolera sin problemas y que está dentro de casi todos los móviles.',
+ ['Es un metal de transición del grupo 5, gris azulado, muy denso y con uno de los puntos de fusión más altos, unos 3000 °C. Una capa de óxido lo protege de casi todos los ácidos.',
+  'Esa capa de óxido es tan fina y tan buena aislante que permite fabricar condensadores muy pequeños y fiables, presentes en móviles, ordenadores y coches.',
+  'Se extrae sobre todo del coltán, un mineral cuya explotación en algunas zonas del este de la República Democrática del Congo ha financiado conflictos armados. Por eso la Unión Europea obliga a muchas empresas a comprobar su origen.'],
+ ['Condensadores de electrónica', 'Implantes y material quirúrgico', 'Superaleaciones para turbinas', 'Equipos resistentes a ácidos en la industria química'],
+ 'Mezclado con hafnio y carbono forma uno de los materiales con el punto de fusión más alto que se conocen, cerca de 4000 °C.')

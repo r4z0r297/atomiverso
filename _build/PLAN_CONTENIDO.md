@@ -104,5 +104,5 @@ Título tipo: «Hierro (Fe): propiedades, usos y configuración electrónica».
 - [x] Tanda 1: 12 fichas (Be, B, Ne, Ar, Ti, Cr, Mn, Co, Ni, Sn, Pt, I) y 3 guías (enlace, propiedades periódicas y molaridad)
 - [x] Tanda 2: 12 fichas (Br, Ba, Sr, Kr, Xe, Rn, W, Ra, Pu, Cs, Se, As) y 2 guías de formulación → 85 páginas
 - [x] Tanda 3: 12 fichas (Ga, Ge, Pd, Cd, Sb, Bi, Nd, Ir, Rb, V, In, Th) y guías de modelos atómicos y números cuánticos → 99 páginas
-- [ ] Tanda 4: estequiometría y reactivo limitante, ácidos y bases (pH), redox y 12 fichas
+- [x] Tanda 4: 12 fichas (Po, Fr, Os, Te, Tl, Ce, Eu, Gd, Mo, Zr, Nb, Ta) y guías de estequiometría, pH y redox → 114 páginas
 - [ ] Sección de ejercicios resueltos
