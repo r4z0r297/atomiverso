@@ -295,3 +295,77 @@ el('As', 'El veneno más famoso de la historia es también un ingrediente de los
   'Combinado con galio forma el arseniuro de galio, un semiconductor más rápido que el silicio que se usa en chips de radiofrecuencia de los móviles, LED y células solares de satélites.'],
  ['Semiconductores de arseniuro de galio', 'Tratamiento de la leucemia promielocítica aguda (trióxido de arsénico)', 'Antiguamente, conservantes de madera y pesticidas', 'Aleaciones de plomo'],
  'En 1836 el químico James Marsh ideó una prueba capaz de detectar cantidades mínimas de arsénico en un cadáver, y acabó con su fama de «veneno indetectable».')
+
+# ---------- Tanda 3 del plan de contenido (diciembre de 2026) ----------
+el('Ga', 'Un metal que se derrite en la palma de la mano, a unos 30 °C, y que está en los LED azules y blancos de casi todas las pantallas y bombillas.',
+ ['Está en el grupo 13, debajo del aluminio. Funde a 29,8 °C pero no hierve hasta unos 2400 °C, así que se mantiene líquido en un intervalo de temperaturas enorme. Como el agua, se dilata al solidificarse.',
+  'El galio líquido se mete entre los granos del aluminio y lo vuelve quebradizo: una lata de aluminio con una gota de galio se puede romper con los dedos. Por eso está prohibido llevarlo en los aviones.',
+  'Su gran uso está en los semiconductores. El nitruro de galio (GaN) hizo posibles los LED azules, y con ellos los LED blancos, un avance premiado con el Nobel de Física de 2014. Hoy también está en los cargadores rápidos más pequeños.'],
+ ['LED azules y blancos (nitruro de galio)', 'Chips de radiofrecuencia y células solares (arseniuro de galio)', 'Cargadores y electrónica de potencia', 'Termómetros sin mercurio (aleación galinstán)'],
+ 'Una broma clásica de laboratorio es fabricar cucharillas de galio: parecen de metal normal, pero se derriten al remover un té caliente.')
+el('Ge', 'El semiconductor con el que se fabricó el primer transistor y que hoy deja pasar la luz infrarroja en las cámaras térmicas.',
+ ['Es un metaloide del grupo 14, entre el silicio y el estaño. Tiene aspecto metálico, gris y brillante, pero es frágil y conduce la electricidad como un semiconductor.',
+  'El primer transistor, construido en los Laboratorios Bell en 1947, era de germanio. Después lo sustituyó el silicio, más barato y abundante, pero el germanio sigue usándose donde se necesitan prestaciones especiales.',
+  'Es opaco a la luz visible pero transparente al infrarrojo, por eso las lentes de las cámaras térmicas y de visión nocturna son de germanio. En las fibras ópticas, el óxido de germanio se añade al núcleo de vidrio para guiar la luz.'],
+ ['Lentes de cámaras térmicas', 'Fibra óptica', 'Células solares de alta eficiencia en satélites', 'Detectores de radiación'],
+ 'Las células solares de muchos satélites se fabrican sobre una base de germanio y apilan varias capas de semiconductores para aprovechar más colores de la luz.')
+el('Pd', 'Un metal precioso capaz de absorber cientos de veces su volumen de hidrógeno, como una esponja.',
+ ['Es un metal de transición del grupo 10, de la familia del platino, plateado y muy resistente a la corrosión, aunque más ligero y algo más reactivo que el platino.',
+  'Su propiedad más llamativa es su relación con el hidrógeno: a temperatura ambiente puede absorber hasta unas 900 veces su propio volumen de este gas, que se cuela entre sus átomos. Por eso se usan membranas de paladio para purificar hidrógeno.',
+  'Es un catalizador excelente. La mayor parte del paladio se usa en los catalizadores de los coches de gasolina, y en química orgánica permite unir átomos de carbono de forma muy controlada para fabricar medicamentos.'],
+ ['Catalizadores de automóviles', 'Síntesis de medicamentos y materiales', 'Componentes electrónicos (condensadores)', 'Joyería y odontología'],
+ 'El Nobel de Química de 2010 premió a tres químicos por las reacciones de acoplamiento catalizadas por paladio, que se usan hoy para fabricar fármacos y pantallas OLED.')
+el('Cd', 'Un metal tóxico que se acumula en el cuerpo, pero cuyos pigmentos dieron los amarillos y rojos más brillantes de la pintura.',
+ ['Es un metal de transición del grupo 12, debajo del zinc, con el que aparece siempre en la naturaleza. Es blando, plateado y de bajo punto de fusión.',
+  'Es muy tóxico: el cuerpo lo elimina muy despacio y se acumula sobre todo en los riñones y los huesos. En Japón, a principios del siglo XX, la contaminación de los arrozales por una mina causó la enfermedad de itai-itai («duele, duele»), que debilitaba los huesos. El humo del tabaco es una de las principales vías de exposición.',
+  'Por su toxicidad, su uso está muy restringido en la Unión Europea: las pilas recargables de níquel-cadmio casi han desaparecido de los aparatos de consumo.'],
+ ['Células solares de telururo de cadmio', 'Barras de control de reactores (absorbe neutrones)', 'Pigmentos amarillos, naranjas y rojos', 'Antiguamente, pilas de níquel-cadmio'],
+ 'Pintores impresionistas como Monet aprovecharon los nuevos amarillos de cadmio, mucho más luminosos y estables que los pigmentos anteriores.')
+el('Sb', 'Un metaloide que protege del fuego a plásticos y tejidos y que endurece el plomo de las baterías.',
+ ['Está en el grupo 15, entre el arsénico y el bismuto. Su forma estable es un sólido gris plateado, brillante y quebradizo, que conduce mal el calor y la electricidad para lo metálico que parece.',
+  'Su principal uso es el trióxido de antimonio, que se añade a plásticos, tejidos y cables junto con compuestos halogenados para que ardan con mucha más dificultad.',
+  'Como el agua, se expande ligeramente al solidificarse. Por eso las aleaciones de plomo, estaño y antimonio rellenaban perfectamente los moldes y se usaron durante siglos para fabricar los tipos de imprenta.'],
+ ['Retardantes de llama en plásticos y textiles', 'Aleaciones de plomo para baterías', 'Catalizador en la fabricación del plástico PET', 'Semiconductores y detectores de infrarrojo'],
+ 'En la Edad Media se vendían «píldoras eternas» de antimonio como purgante: se tragaban, se expulsaban casi intactas y se volvían a usar, a veces durante generaciones.')
+el('Bi', 'Un metal pesado sorprendentemente poco tóxico, tanto que se usa en un medicamento para el estómago.',
+ ['Está en el grupo 15, debajo del antimonio. Es un metal frágil, de color plateado con reflejos rosados, y de bajo punto de fusión. Como el agua y el antimonio, se dilata al solidificarse.',
+  'A diferencia de sus vecinos, el plomo y el polonio, el bismuto y muchos de sus compuestos son muy poco tóxicos. Por eso sustituye al plomo en perdigones, soldaduras y latones para tuberías de agua potable.',
+  'Es el metal más diamagnético: un imán lo repele débilmente. Con imanes potentes se puede hacer levitar un trozo pequeño.'],
+ ['Medicamentos para el estómago (subsalicilato de bismuto)', 'Sustituto del plomo en soldaduras y perdigones', 'Aleaciones de bajo punto de fusión para fusibles y rociadores contra incendios', 'Cosméticos con brillo nacarado'],
+ 'Durante mucho tiempo se creyó estable, pero en 2003 se comprobó que el bismuto-209 es radiactivo. Su periodo de semidesintegración es más de mil millones de veces la edad del universo, así que en la práctica no emite nada apreciable.')
+el('Nd', 'Una «tierra rara» que no es tan rara y sin la que no existirían los motores eléctricos pequeños y potentes.',
+ ['Es un lantánido, uno de los elementos del bloque f. A pesar de pertenecer a las llamadas tierras raras, en la corteza terrestre es más abundante que el plomo; lo difícil es encontrarlo concentrado y separarlo de los demás lantánidos, que se parecen muchísimo químicamente.',
+  'Los imanes de neodimio-hierro-boro son los imanes permanentes más potentes que se fabrican. Gracias a ellos hay motores eléctricos y generadores pequeños y ligeros en coches eléctricos, aerogeneradores, auriculares y discos duros.',
+  'Un cristal dopado con neodimio (Nd:YAG) emite el láser infrarrojo que se usa para cortar metal, en cirugía y en tratamientos estéticos.'],
+ ['Imanes permanentes de motores y aerogeneradores', 'Láseres Nd:YAG', 'Vidrios de colores y filtros para gafas de soldador', 'Altavoces y auriculares'],
+ 'El vidrio con neodimio cambia de color según la luz que le llegue: puede verse lila con luz de día y azulado con algunas lámparas fluorescentes.')
+el('Ir', 'El metal más resistente a la corrosión que se conoce y uno de los dos más densos de toda la tabla periódica.',
+ ['Es un metal de transición del grupo 9, de la familia del platino. Es durísimo, quebradizo y tan denso como el osmio: un litro de iridio pesaría unos 22,5 kilos.',
+  'Ni siquiera el agua regia, que disuelve el oro y el platino, lo ataca a temperatura ambiente. Por eso se usa en piezas que trabajan en condiciones extremas, como los electrodos de las bujías de larga duración o los crisoles en los que se fabrican cristales para láseres.',
+  'Ciertos compuestos de iridio emiten luz de forma muy eficiente y se usan en algunas pantallas OLED.'],
+ ['Bujías de larga duración', 'Crisoles para fabricar cristales a alta temperatura', 'Puntas de plumas estilográficas', 'Pantallas OLED y catalizadores'],
+ 'La red de satélites de telefonía Iridium se llamó así porque iba a tener 77 satélites, el número atómico del iridio.')
+el('Rb', 'Un metal alcalino que funde a 39 °C y con el que se consiguió por primera vez un nuevo estado de la materia.',
+ ['Es un metal alcalino (grupo 1), entre el potasio y el cesio. Es blando, plateado y extremadamente reactivo: arde al contacto con el aire y reacciona con violencia con el agua.',
+  'Sus átomos tienen transiciones muy estables, por eso se usan en relojes atómicos compactos, como los que llevan a bordo los satélites de navegación.',
+  'Uno de sus isótopos, el rubidio-87, es radiactivo y se transforma muy lentamente en estroncio. Midiendo ambos se calcula la edad de rocas muy antiguas (datación rubidio-estroncio).'],
+ ['Relojes atómicos de satélites y telecomunicaciones', 'Datación de rocas', 'Investigación en física cuántica', 'Células fotoeléctricas'],
+ 'En 1995 se obtuvo el primer condensado de Bose-Einstein enfriando átomos de rubidio a menos de una millonésima de grado sobre el cero absoluto: miles de átomos se comportaban como uno solo.')
+el('V', 'Un metal que endurece el acero de las herramientas y que puede almacenar energía en baterías del tamaño de un contenedor.',
+ ['Es un metal de transición del grupo 5, duro y gris. Casi todo el vanadio se añade al acero, en forma de ferrovanadio: pequeñas cantidades lo hacen mucho más resistente y tenaz, ideal para herramientas, muelles y llaves.',
+  'Sus iones cambian de color según su estado de oxidación: violeta (+2), verde (+3), azul (+4) y amarillo (+5). Esa facilidad para cambiar de estado se aprovecha en las baterías de flujo redox de vanadio, que almacenan energía de parques solares y eólicos.',
+  'El pentóxido de vanadio es el catalizador del proceso de contacto, con el que se fabrica la mayor parte del ácido sulfúrico del mundo.'],
+ ['Aceros de alta resistencia para herramientas y estructuras', 'Baterías de flujo para almacenar energía renovable', 'Catalizador en la fabricación de ácido sulfúrico', 'Aleaciones de titanio para aviones'],
+ 'Algunos animales marinos llamados ascidias acumulan en su sangre vanadio en concentraciones millones de veces mayores que las del agua de mar, y todavía no se sabe bien para qué.')
+el('In', 'Un metal tan blando que se raya con la uña y sin el que no funcionarían las pantallas táctiles.',
+ ['Está en el grupo 13, entre el galio y el talio. Es un metal plateado, muy blando y maleable, que al doblarse cruje como el estaño.',
+  'Su uso más importante es el óxido de indio y estaño (ITO), un material casi transparente que conduce la electricidad. Una capa finísima de ITO forma los electrodos invisibles de las pantallas táctiles, los televisores LCD y muchas células solares.',
+  'El indio fundido moja el vidrio y se adhiere a él, y se mantiene blando a temperaturas muy bajas, por eso se usa para hacer juntas herméticas en equipos de criogenia.'],
+ ['Pantallas táctiles y LCD (óxido de indio y estaño)', 'Soldaduras de bajo punto de fusión', 'Juntas herméticas en criogenia', 'Semiconductores y LED'],
+ 'No se extrae en minas propias: casi todo el indio se obtiene como subproducto al refinar minerales de zinc.')
+el('Th', 'Un metal radiactivo tres veces más abundante que el uranio que podría ser un combustible nuclear del futuro.',
+ ['Es un actínido. Su isótopo natural, el torio-232, tiene un periodo de semidesintegración de unos 14 000 millones de años, parecido a la edad del universo, así que es muy poco radiactivo y sigue abundando en la corteza terrestre.',
+  'No sirve directamente como combustible, pero es fértil: al absorber un neutrón en un reactor se convierte en uranio-233, que sí se fisiona. Varios países, como la India, investigan reactores que aprovechen este «ciclo del torio».',
+  'Su óxido, el ThO<sub>2</sub>, tiene uno de los puntos de fusión más altos de todos los óxidos, más de 3000 °C.'],
+ ['Investigación en reactores nucleares', 'Electrodos de soldadura TIG', 'Antiguamente, camisas de lámparas de gas', 'Antiguamente, lentes ópticas de alta calidad'],
+ 'Las camisas de las lámparas de gas de acampada se fabricaron durante décadas con óxido de torio, que brilla con una luz blanca muy intensa al calentarse.')

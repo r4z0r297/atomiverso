@@ -422,3 +422,99 @@ G.append(dict(slug='formulacion-hidroxidos-oxoacidos-oxisales', icono='🧾', mi
 <li>Simplificar una oxisal como si fuera binaria: el anión es un bloque y no se toca.</li></ul>
 <p>Para practicar, calcula la masa molar de cualquiera de estas sales en la <a href="/herramientas/masa-molar/">calculadora</a>, que admite paréntesis, y ajusta sus reacciones con el <a href="/herramientas/ajustar-ecuaciones/">ajustador de ecuaciones</a>.</p>
 ''', fuentes=[IUPAC_RED, WIKI_OXOAC, WIKI_NOMEN]))
+
+# ---------- Tanda 3 del plan de contenido (diciembre de 2026) ----------
+WIKI_MODELOS = ('Wikipedia · modelo atómico', 'https://es.wikipedia.org/wiki/Modelo_at%C3%B3mico')
+WIKI_RUTH = ('Wikipedia · experimento de Rutherford (de la lámina de oro)', 'https://es.wikipedia.org/wiki/Experimento_de_Rutherford')
+WIKI_BOHR = ('Wikipedia · modelo atómico de Bohr', 'https://es.wikipedia.org/wiki/Modelo_at%C3%B3mico_de_Bohr')
+WIKI_NQ = ('Wikipedia · número cuántico', 'https://es.wikipedia.org/wiki/N%C3%BAmero_cu%C3%A1ntico')
+WIKI_PAULI = ('Wikipedia · principio de exclusión de Pauli', 'https://es.wikipedia.org/wiki/Principio_de_exclusi%C3%B3n_de_Pauli')
+
+G.append(dict(slug='modelos-atomicos', icono='⚛️', min=8,
+ titulo='Modelos atómicos: de Dalton a Schrödinger, explicados',
+ desc='Cómo cambió la idea del átomo con los modelos de Dalton, Thomson, Rutherford, Bohr y el modelo cuántico: qué experimento llevó a cada uno, qué explicaba y en qué fallaba.',
+ cuerpo='''
+<p>Nadie ha «visto» un átomo como vemos una pelota. Lo que conocemos de él se ha deducido con experimentos, y cada vez que un experimento no encajaba con la idea anterior, hubo que cambiar de modelo. Entender por qué se pasó de uno a otro es lo que más se pregunta en los exámenes.</p>
+<h2>1. Dalton (1808): el átomo como esfera indivisible</h2>
+<p>John Dalton recuperó la idea griega de átomo para explicar las leyes de las proporciones en las reacciones químicas. Sus ideas principales:</p>
+<ul><li>La materia está formada por átomos indivisibles.</li>
+<li>Los átomos de un mismo elemento son iguales entre sí y distintos de los de otros elementos.</li>
+<li>Los compuestos se forman al unirse átomos en proporciones de números enteros sencillos.</li></ul>
+<p><strong>Qué falló:</strong> el átomo sí se puede dividir. Además, hoy sabemos que hay átomos de un mismo elemento con distinta masa (los isótopos).</p>
+<h2>2. Thomson (1904): el «pudin de pasas»</h2>
+<p>En 1897 J. J. Thomson descubrió el <strong>electrón</strong> estudiando los rayos catódicos: partículas con carga negativa mucho más ligeras que cualquier átomo. Si el átomo es neutro, tenía que haber también carga positiva. Thomson lo imaginó como una esfera de carga positiva con los electrones incrustados, como las pasas en un bizcocho.</p>
+<p><strong>Qué falló:</strong> no superó el experimento de Rutherford.</p>
+<h2>3. Rutherford (1911): el núcleo</h2>
+<p>Hans Geiger y Ernest Marsden, bajo la dirección de Ernest Rutherford, lanzaron partículas alfa (positivas) contra una lámina de oro finísima. Casi todas la atravesaban sin desviarse, pero alrededor de una de cada ocho mil rebotaba hacia atrás. Rutherford dijo que era como disparar un proyectil contra un papel de seda y que volviera.</p>
+<p>La conclusión: casi toda la masa y toda la carga positiva están concentradas en un <strong>núcleo</strong> diminuto, y los electrones giran a su alrededor en un espacio enorme y casi vacío. Si el átomo fuera un estadio de fútbol, el núcleo sería del tamaño de una canica en el centro.</p>
+<p><strong>Qué falló:</strong> según la física clásica, un electrón que gira alrededor del núcleo debería perder energía emitiendo radiación y caer en espiral sobre él. Los átomos serían inestables, y no lo son. Tampoco explicaba los espectros de los elementos.</p>
+<h2>4. Bohr (1913): las órbitas permitidas</h2>
+<p>Niels Bohr propuso que el electrón solo puede moverse en ciertas <strong>órbitas permitidas</strong>, cada una con una energía fija. Mientras está en una de ellas no pierde energía. Solo absorbe o emite energía al saltar de una órbita a otra, y lo hace en forma de un fotón con una energía exacta: la diferencia entre las dos órbitas.</p>
+<p>Así explicó por qué el hidrógeno solo emite luz de unos colores concretos (su espectro de líneas) y calculó esos colores con gran precisión. Es el modelo que usamos en los <a href="/elementos/">átomos en 3D de Elementa</a>, porque permite ver de un vistazo cuántos electrones hay en cada capa.</p>
+<p><strong>Qué falló:</strong> solo funcionaba bien con el hidrógeno y con iones de un solo electrón. Con átomos de varios electrones sus predicciones no coincidían con los espectros.</p>
+<h2>5. El modelo cuántico (1926): orbitales, no órbitas</h2>
+<p>Varias ideas nuevas cambiaron por completo la imagen del átomo:</p>
+<ul><li><strong>Louis de Broglie (1924):</strong> los electrones también se comportan como ondas.</li>
+<li><strong>Erwin Schrödinger (1926):</strong> escribió la ecuación que describe esas ondas. Sus soluciones son los <strong>orbitales</strong>.</li>
+<li><strong>Werner Heisenberg (1927):</strong> principio de incertidumbre. No se puede conocer a la vez con exactitud la posición y la velocidad de un electrón.</li></ul>
+<p>Por eso ya no se habla de órbitas con una trayectoria fija, sino de <strong>orbitales</strong>: regiones del espacio donde la probabilidad de encontrar al electrón es alta. Cada orbital se describe con unos <a href="/guias/numeros-cuanticos/">números cuánticos</a> y se van llenando según la <a href="/guias/configuracion-electronica-paso-a-paso/">configuración electrónica</a>.</p>
+<p>En 1932 James Chadwick descubrió el <strong>neutrón</strong>, la partícula sin carga del núcleo, lo que completó la imagen que se estudia en el instituto.</p>
+<h2>Resumen</h2>
+<table class="tabla"><thead><tr><th>Modelo</th><th>Año</th><th>Idea clave</th><th>Experimento o motivo</th></tr></thead><tbody>
+<tr><td>Dalton</td><td>1808</td><td>Átomos indivisibles</td><td>Leyes de las proporciones</td></tr>
+<tr><td>Thomson</td><td>1904</td><td>Esfera positiva con electrones</td><td>Descubrimiento del electrón (1897)</td></tr>
+<tr><td>Rutherford</td><td>1911</td><td>Núcleo pequeño y denso</td><td>Lámina de oro</td></tr>
+<tr><td>Bohr</td><td>1913</td><td>Órbitas con energía fija</td><td>Espectro del hidrógeno</td></tr>
+<tr><td>Cuántico</td><td>1926</td><td>Orbitales de probabilidad</td><td>Comportamiento ondulatorio del electrón</td></tr>
+</tbody></table>
+<h2>Pregunta típica de examen</h2>
+<p><strong>¿Por qué el experimento de Rutherford descartó el modelo de Thomson?</strong> Si la carga positiva estuviera repartida por todo el átomo, ninguna partícula alfa podría rebotar hacia atrás: la repulsión sería demasiado débil. Que algunas rebotaran demuestra que la carga positiva está concentrada en un núcleo muy pequeño.</p>
+''', fuentes=[WIKI_MODELOS, WIKI_RUTH, WIKI_BOHR]))
+
+G.append(dict(slug='numeros-cuanticos', icono='🔢', min=7,
+ titulo='Números cuánticos: n, l, m y s explicados con ejemplos',
+ desc='Qué significan los cuatro números cuánticos, qué valores pueden tomar, cómo se relacionan con los orbitales s, p, d y f y cómo saber si un conjunto de números cuánticos es posible.',
+ cuerpo='''
+<p>En el <a href="/guias/modelos-atomicos/">modelo cuántico</a>, cada electrón de un átomo se describe con cuatro números. Los tres primeros indican en qué orbital está y el cuarto, su espín. Funcionan como una dirección postal: nivel, subnivel, orbital y «sentido de giro».</p>
+<h2>1. Número cuántico principal: n</h2>
+<ul><li><strong>Valores:</strong> 1, 2, 3, 4…</li>
+<li><strong>Qué indica:</strong> el nivel de energía y el tamaño del orbital. Cuanto mayor es n, más lejos del núcleo está el electrón y más energía tiene.</li></ul>
+<p>Coincide con el número de la capa y con el período de la tabla periódica en el que empieza a llenarse.</p>
+<h2>2. Número cuántico secundario o azimutal: l</h2>
+<ul><li><strong>Valores:</strong> desde 0 hasta n − 1.</li>
+<li><strong>Qué indica:</strong> el subnivel y la <strong>forma</strong> del orbital.</li></ul>
+<table class="tabla"><thead><tr><th>l</th><th>Letra</th><th>Forma</th></tr></thead><tbody>
+<tr><td>0</td><td>s</td><td>Esférica</td></tr><tr><td>1</td><td>p</td><td>Dos lóbulos (forma de pesa)</td></tr>
+<tr><td>2</td><td>d</td><td>Cuatro lóbulos, en la mayoría</td></tr><tr><td>3</td><td>f</td><td>Formas más complejas</td></tr>
+</tbody></table>
+<p>Así, en el nivel n = 1 solo hay l = 0 (orbital 1s); en n = 2 hay l = 0 y 1 (2s y 2p); en n = 3, l = 0, 1 y 2 (3s, 3p y 3d).</p>
+<h2>3. Número cuántico magnético: m<sub>l</sub></h2>
+<ul><li><strong>Valores:</strong> los números enteros desde −l hasta +l, incluido el 0.</li>
+<li><strong>Qué indica:</strong> la <strong>orientación</strong> del orbital en el espacio. El número de valores posibles es el número de orbitales del subnivel.</li></ul>
+<table class="tabla"><thead><tr><th>Subnivel</th><th>l</th><th>Valores de m<sub>l</sub></th><th>Orbitales</th><th>Electrones máximos</th></tr></thead><tbody>
+<tr><td>s</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>p</td><td>1</td><td>−1, 0, +1</td><td>3</td><td>6</td></tr>
+<tr><td>d</td><td>2</td><td>−2, −1, 0, +1, +2</td><td>5</td><td>10</td></tr>
+<tr><td>f</td><td>3</td><td>de −3 a +3</td><td>7</td><td>14</td></tr>
+</tbody></table>
+<h2>4. Número cuántico de espín: m<sub>s</sub></h2>
+<ul><li><strong>Valores:</strong> +½ o −½.</li>
+<li><strong>Qué indica:</strong> una propiedad del propio electrón, el espín, que se suele representar con una flecha hacia arriba o hacia abajo.</li></ul>
+<h2>El principio de exclusión de Pauli</h2>
+<p>En un mismo átomo <strong>no puede haber dos electrones con los cuatro números cuánticos iguales</strong>. Como un orbital queda definido por n, l y m<sub>l</sub>, en cada orbital caben como máximo dos electrones, y con espines opuestos.</p>
+<p>De ahí salen dos fórmulas útiles: en el nivel n hay <strong>n²</strong> orbitales y caben como máximo <strong>2n²</strong> electrones. El nivel 3, por ejemplo, tiene 9 orbitales (uno 3s, tres 3p y cinco 3d) y admite hasta 18 electrones.</p>
+<h2>Regla de Hund</h2>
+<p>Cuando varios orbitales de un subnivel tienen la misma energía, los electrones se colocan primero uno en cada orbital, con el mismo espín, y solo después se emparejan. Por eso el nitrógeno (2p<sup>3</sup>) tiene tres electrones desapareados, uno en cada orbital 2p.</p>
+<h2>¿Es posible este conjunto? Ejemplos resueltos</h2>
+<table class="tabla"><thead><tr><th>(n, l, m<sub>l</sub>, m<sub>s</sub>)</th><th>¿Posible?</th><th>Por qué</th></tr></thead><tbody>
+<tr><td>(2, 1, 0, +½)</td><td>Sí</td><td>Es un electrón de un orbital 2p</td></tr>
+<tr><td>(2, 2, 0, +½)</td><td>No</td><td>l debe ser menor que n: con n = 2, l solo puede ser 0 o 1</td></tr>
+<tr><td>(3, 1, −2, −½)</td><td>No</td><td>Con l = 1, m<sub>l</sub> solo puede ser −1, 0 o +1</td></tr>
+<tr><td>(4, 0, 0, −½)</td><td>Sí</td><td>Es un electrón de un orbital 4s</td></tr>
+<tr><td>(3, 2, +2, 0)</td><td>No</td><td>m<sub>s</sub> solo puede valer +½ o −½</td></tr>
+</tbody></table>
+<h2>Los números cuánticos del último electrón</h2>
+<p><strong>Ejemplo con el sodio (Z = 11):</strong> su configuración es 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>1</sup>. El último electrón está en el orbital 3s, así que n = 3, l = 0, m<sub>l</sub> = 0, y como está solo en el orbital, por convenio m<sub>s</sub> = +½: <strong>(3, 0, 0, +½)</strong>.</p>
+<p><strong>Ejemplo con el oxígeno (Z = 8):</strong> 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>. Los tres primeros electrones 2p ocupan un orbital cada uno (regla de Hund) y el cuarto se empareja en el primero, con espín contrario: <strong>(2, 1, −1, −½)</strong>, si se empieza a llenar por m<sub>l</sub> = −1. Algunos libros empiezan por +1; lo importante es explicar el convenio que usas.</p>
+<p>Puedes obtener la configuración de cualquier elemento con la <a href="/herramientas/configuracion-electronica/">calculadora de configuración electrónica</a> y repasar el orden de llenado en la guía de <a href="/guias/configuracion-electronica-paso-a-paso/">configuración electrónica paso a paso</a>.</p>
+''', fuentes=[WIKI_NQ, WIKI_PAULI, IUPAC_TP]))
