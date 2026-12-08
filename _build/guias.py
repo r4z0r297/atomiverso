@@ -271,3 +271,154 @@ G.append(dict(slug='molaridad-y-concentracion', icono='🧪', min=7,
 <li>Confundir molaridad (por litro de disolución) con molalidad (por kilo de disolvente).</li></ul>
 <p>Si necesitas repasar cómo pasar de gramos a moles, lo tienes en la guía de <a href="/guias/masa-molar-y-mol/">masa molar y mol</a>.</p>
 ''', fuentes=[IUPAC_GOLD_CONC, WIKI_CONC, BIPM_MOL]))
+
+# ---------- Tanda 2 del plan de contenido (diciembre de 2026) ----------
+IUPAC_RED = ('IUPAC · Nomenclatura de química inorgánica (Recomendaciones de 2005, «Libro Rojo»)', 'https://iupac.org/what-we-do/books/redbook/')
+WIKI_NOMEN = ('Wikipedia · nomenclatura química de los compuestos inorgánicos', 'https://es.wikipedia.org/wiki/Nomenclatura_qu%C3%ADmica_de_los_compuestos_inorg%C3%A1nicos')
+WIKI_OXOAC = ('Wikipedia · oxoácido', 'https://es.wikipedia.org/wiki/Ox%C3%A1cido')
+
+G.append(dict(slug='formulacion-inorganica-compuestos-binarios', icono='✏️', min=9,
+ titulo='Formulación inorgánica: óxidos, peróxidos, hidruros y sales binarias',
+ desc='Cómo formular y nombrar los compuestos binarios según la IUPAC de 2005: óxidos, peróxidos, hidruros, hidrácidos y sales binarias, con la nomenclatura de composición y la de números de oxidación.',
+ cuerpo='''
+<p>Los compuestos binarios están formados por <strong>dos elementos</strong>. Son los primeros que se aprenden a formular y la base de todo lo demás. Aquí seguimos las recomendaciones de la IUPAC de 2005, que son las que se usan en ESO y bachillerato.</p>
+<h2>Paso 1: los números de oxidación</h2>
+<p>Para formular hay que saber con qué número de oxidación actúa cada elemento. Los más usados:</p>
+<table class="tabla"><thead><tr><th>Elementos</th><th>Números de oxidación habituales</th></tr></thead><tbody>
+<tr><td>Grupo 1 (Li, Na, K…) y plata</td><td>+1</td></tr>
+<tr><td>Grupo 2 (Be, Mg, Ca, Sr, Ba) y zinc</td><td>+2</td></tr>
+<tr><td>Aluminio</td><td>+3</td></tr>
+<tr><td>Hierro, cobalto, níquel</td><td>+2, +3</td></tr>
+<tr><td>Cobre</td><td>+1, +2</td></tr>
+<tr><td>Hidrógeno</td><td>+1 (con no metales), −1 (con metales)</td></tr>
+<tr><td>Oxígeno</td><td>−2 (−1 en los peróxidos)</td></tr>
+<tr><td>Halógenos (F, Cl, Br, I)</td><td>−1 en los compuestos binarios con metales e hidrógeno</td></tr>
+<tr><td>S, Se, Te</td><td>−2 con metales e hidrógeno</td></tr>
+</tbody></table>
+<p>La regla de oro: <strong>la suma de los números de oxidación de un compuesto neutro es cero</strong>. Por eso en el Fe<sub>2</sub>O<sub>3</sub> el hierro actúa con +3: 2·(+3) + 3·(−2) = 0.</p>
+<h2>Paso 2: el orden de los elementos</h2>
+<p>Se escribe primero el elemento menos electronegativo (normalmente el metal) y a la derecha el más electronegativo. Pero <strong>se nombra al revés</strong>: primero el de la derecha, terminado en <em>-uro</em> (salvo el oxígeno, que da «óxido»), y luego el de la izquierda. NaCl es cloruro de sodio.</p>
+<p>Entre dos no metales, la IUPAC establece este orden: <strong>B, Si, C, Sb, As, P, N, H, Te, Se, S, O, I, Br, Cl, F</strong>. Se escribe primero el que aparece antes en la lista. Fíjate en que el oxígeno va <strong>antes</strong> que los halógenos: por eso los compuestos de oxígeno y cloro se escriben OCl<sub>2</sub> y se llaman «dicloruro de oxígeno», no «óxido de dicloro», como en la nomenclatura antigua.</p>
+<h2>Las dos nomenclaturas que debes saber</h2>
+<ul><li><strong>De composición (con prefijos):</strong> indica cuántos átomos hay de cada elemento con mono-, di-, tri-, tetra-, penta-, hexa-, hepta-… El prefijo mono- solo se usa cuando hace falta para no confundir (monóxido de carbono). Ejemplo: Fe<sub>2</sub>O<sub>3</sub>, trióxido de dihierro.</li>
+<li><strong>Con números de oxidación:</strong> se indica el número de oxidación del metal en números romanos entre paréntesis, sin espacio. Si el metal solo tiene uno, no se pone. Ejemplo: Fe<sub>2</sub>O<sub>3</sub>, óxido de hierro(III); Na<sub>2</sub>O, óxido de sodio.</li></ul>
+<h2>Óxidos: elemento + oxígeno (−2)</h2>
+<p>Se intercambian los números de oxidación como subíndices y se simplifica si se puede.</p>
+<table class="tabla"><thead><tr><th>Fórmula</th><th>Composición</th><th>Números de oxidación</th></tr></thead><tbody>
+<tr><td>Na<sub>2</sub>O</td><td>óxido de disodio</td><td>óxido de sodio</td></tr>
+<tr><td>CaO</td><td>óxido de calcio</td><td>óxido de calcio</td></tr>
+<tr><td>FeO</td><td>monóxido de hierro</td><td>óxido de hierro(II)</td></tr>
+<tr><td>Fe<sub>2</sub>O<sub>3</sub></td><td>trióxido de dihierro</td><td>óxido de hierro(III)</td></tr>
+<tr><td>Al<sub>2</sub>O<sub>3</sub></td><td>trióxido de dialuminio</td><td>óxido de aluminio</td></tr>
+<tr><td>CO<sub>2</sub></td><td>dióxido de carbono</td><td>óxido de carbono(IV)</td></tr>
+<tr><td>SO<sub>3</sub></td><td>trióxido de azufre</td><td>óxido de azufre(VI)</td></tr>
+<tr><td>N<sub>2</sub>O<sub>5</sub></td><td>pentaóxido de dinitrógeno</td><td>óxido de nitrógeno(V)</td></tr>
+</tbody></table>
+<p>Con los no metales se usa casi siempre la nomenclatura de composición: «dióxido de carbono» es como lo llama todo el mundo. Puedes ver el <a href="/moleculas/dioxido-de-carbono/">CO<sub>2</sub> en 3D</a>.</p>
+<h2>Peróxidos: el ion O<sub>2</sub><sup>2−</sup></h2>
+<p>Tienen dos oxígenos unidos entre sí, cada uno con número de oxidación −1. Como O<sub>2</sub><sup>2−</sup> es un grupo, <strong>el subíndice 2 del oxígeno no se simplifica</strong>.</p>
+<ul><li>H<sub>2</sub>O<sub>2</sub>: peróxido de hidrógeno o dióxido de dihidrógeno (el agua oxigenada).</li>
+<li>Na<sub>2</sub>O<sub>2</sub>: peróxido de sodio o dióxido de disodio.</li>
+<li>BaO<sub>2</sub>: peróxido de bario o dióxido de bario.</li></ul>
+<h2>Hidruros metálicos: metal + hidrógeno (−1)</h2>
+<ul><li>NaH: hidruro de sodio.</li><li>CaH<sub>2</sub>: dihidruro de calcio o hidruro de calcio.</li><li>AlH<sub>3</sub>: trihidruro de aluminio o hidruro de aluminio.</li></ul>
+<h2>Hidruros de los grupos 13, 14 y 15: nombres propios</h2>
+<p>Estos compuestos de hidrógeno con no metales tienen nombres especiales aceptados por la IUPAC:</p>
+<table class="tabla"><thead><tr><th>Fórmula</th><th>Nombre</th></tr></thead><tbody>
+<tr><td>BH<sub>3</sub></td><td>borano</td></tr><tr><td>CH<sub>4</sub></td><td><a href="/moleculas/metano/">metano</a></td></tr>
+<tr><td>SiH<sub>4</sub></td><td>silano</td></tr><tr><td>NH<sub>3</sub></td><td>azano, aunque se acepta y se usa <a href="/moleculas/amoniaco/">amoníaco</a></td></tr>
+<tr><td>PH<sub>3</sub></td><td>fosfano</td></tr><tr><td>AsH<sub>3</sub></td><td>arsano</td></tr>
+</tbody></table>
+<h2>Hidrácidos: hidrógeno + halógeno o grupo 16</h2>
+<p>El hidrógeno se escribe delante. Como sustancias puras se nombran con <em>-uro de hidrógeno</em>; disueltas en agua se comportan como ácidos y se nombran como <em>ácido …hídrico</em>:</p>
+<table class="tabla"><thead><tr><th>Fórmula</th><th>Sustancia pura</th><th>En disolución acuosa</th></tr></thead><tbody>
+<tr><td>HF</td><td>fluoruro de hidrógeno</td><td>ácido fluorhídrico</td></tr>
+<tr><td>HCl</td><td><a href="/moleculas/cloruro-de-hidrogeno/">cloruro de hidrógeno</a></td><td>ácido clorhídrico</td></tr>
+<tr><td>HBr</td><td>bromuro de hidrógeno</td><td>ácido bromhídrico</td></tr>
+<tr><td>H<sub>2</sub>S</td><td>sulfuro de dihidrógeno</td><td>ácido sulfhídrico</td></tr>
+</tbody></table>
+<h2>Sales binarias</h2>
+<p><strong>Metal + no metal:</strong> el no metal termina en <em>-uro</em>.</p>
+<ul><li>NaCl: cloruro de sodio. <a href="/moleculas/cloruro-de-sodio/">Ver su red cristalina en 3D</a>.</li>
+<li>CaF<sub>2</sub>: difluoruro de calcio o fluoruro de calcio.</li>
+<li>FeCl<sub>3</sub>: tricloruro de hierro o cloruro de hierro(III).</li>
+<li>Ag<sub>2</sub>S: sulfuro de diplata o sulfuro de plata.</li></ul>
+<p><strong>No metal + no metal:</strong> se usa la nomenclatura de composición.</p>
+<ul><li>BF<sub>3</sub>: <a href="/moleculas/trifluoruro-de-boro/">trifluoruro de boro</a>.</li>
+<li>SF<sub>6</sub>: <a href="/moleculas/hexafluoruro-de-azufre/">hexafluoruro de azufre</a>.</li>
+<li>PCl<sub>5</sub>: pentacloruro de fósforo.</li>
+<li>CS<sub>2</sub>: disulfuro de carbono.</li></ul>
+<h2>Errores típicos</h2>
+<ul><li>Simplificar los peróxidos: Na<sub>2</sub>O<sub>2</sub> no es «NaO».</li>
+<li>Poner espacio entre el elemento y el número romano: se escribe «hierro(III)», junto.</li>
+<li>Usar «óxido de dicloro» para el Cl<sub>2</sub>O: con la IUPAC de 2005 es OCl<sub>2</sub>, dicloruro de oxígeno.</li>
+<li>Olvidar que la masa de un compuesto se calcula con la fórmula completa: puedes comprobarla en la <a href="/herramientas/masa-molar/">calculadora de masa molar</a>.</li></ul>
+<p>Cuando domines estos, el siguiente paso son los compuestos ternarios: lo explicamos en la guía de <a href="/guias/formulacion-hidroxidos-oxoacidos-oxisales/">hidróxidos, oxoácidos y oxisales</a>.</p>
+''', fuentes=[IUPAC_RED, WIKI_NOMEN, IUPAC_TP]))
+
+G.append(dict(slug='formulacion-hidroxidos-oxoacidos-oxisales', icono='🧾', min=9,
+ titulo='Formulación inorgánica: hidróxidos, oxoácidos y oxisales',
+ desc='Cómo formular y nombrar hidróxidos, oxoácidos y oxisales (incluidas las sales ácidas), con el método para sacar la fórmula de cualquier oxoácido y tablas de los más usados.',
+ cuerpo='''
+<p>Los compuestos ternarios tienen <strong>tres elementos</strong>. Parecen difíciles, pero casi todos se forman con unas pocas reglas. Antes de empezar conviene dominar los <a href="/guias/formulacion-inorganica-compuestos-binarios/">compuestos binarios</a> y los números de oxidación.</p>
+<h2>Hidróxidos: metal + grupo OH<sup>−</sup></h2>
+<p>El ion hidróxido, OH<sup>−</sup>, tiene carga −1. Se pone tantas veces como indique el número de oxidación del metal; si son dos o más, va entre paréntesis.</p>
+<table class="tabla"><thead><tr><th>Fórmula</th><th>Composición</th><th>Números de oxidación</th></tr></thead><tbody>
+<tr><td>NaOH</td><td>hidróxido de sodio</td><td>hidróxido de sodio</td></tr>
+<tr><td>Ca(OH)<sub>2</sub></td><td>dihidróxido de calcio</td><td>hidróxido de calcio</td></tr>
+<tr><td>Fe(OH)<sub>3</sub></td><td>trihidróxido de hierro</td><td>hidróxido de hierro(III)</td></tr>
+<tr><td>Al(OH)<sub>3</sub></td><td>trihidróxido de aluminio</td><td>hidróxido de aluminio</td></tr>
+</tbody></table>
+<h2>Oxoácidos: hidrógeno + no metal + oxígeno</h2>
+<p>Tienen la forma H<sub>a</sub>X<sub>b</sub>O<sub>c</sub>. La IUPAC acepta sus <strong>nombres tradicionales</strong>, que son los que se usan en clase, y propone también una nomenclatura de hidrógeno (por ejemplo, el H<sub>2</sub>SO<sub>4</sub> es «dihidrogeno(tetraoxidosulfato)»). Lo importante es saber los tradicionales.</p>
+<h3>Los prefijos y sufijos</h3>
+<p>El sufijo indica el número de oxidación del no metal: <em>-oso</em> para el menor e <em>-ico</em> para el mayor. Cuando hay cuatro posibilidades, como con los halógenos, se añaden <em>hipo-…-oso</em> (el más bajo) y <em>per-…-ico</em> (el más alto).</p>
+<table class="tabla"><thead><tr><th>Número de oxidación del cloro</th><th>Fórmula</th><th>Nombre</th></tr></thead><tbody>
+<tr><td>+1</td><td>HClO</td><td>ácido hipocloroso</td></tr>
+<tr><td>+3</td><td>HClO<sub>2</sub></td><td>ácido cloroso</td></tr>
+<tr><td>+5</td><td>HClO<sub>3</sub></td><td>ácido clórico</td></tr>
+<tr><td>+7</td><td>HClO<sub>4</sub></td><td>ácido perclórico</td></tr>
+</tbody></table>
+<h3>Método para sacar la fórmula de cualquier oxoácido</h3>
+<p>Un oxoácido se puede ver como un óxido del no metal más agua. Ejemplo con el <strong>ácido nítrico</strong> (nitrógeno +5):</p>
+<ol><li>Óxido del nitrógeno con +5: N<sub>2</sub>O<sub>5</sub>.</li>
+<li>Se le suma una molécula de agua: N<sub>2</sub>O<sub>5</sub> + H<sub>2</sub>O → H<sub>2</sub>N<sub>2</sub>O<sub>6</sub>.</li>
+<li>Se simplifica: <strong>HNO<sub>3</sub></strong>.</li></ol>
+<p>Y al revés, para saber el número de oxidación del no metal en un oxoácido, se usa que la suma es cero: en el H<sub>2</sub>SO<sub>4</sub>, 2·(+1) + x + 4·(−2) = 0, así que el azufre actúa con <strong>+6</strong>.</p>
+<h3>Los oxoácidos más usados</h3>
+<table class="tabla"><thead><tr><th>Fórmula</th><th>Nombre</th><th>No metal</th></tr></thead><tbody>
+<tr><td>H<sub>2</sub>CO<sub>3</sub></td><td>ácido carbónico</td><td>C +4</td></tr>
+<tr><td>HNO<sub>2</sub></td><td>ácido nitroso</td><td>N +3</td></tr>
+<tr><td>HNO<sub>3</sub></td><td>ácido nítrico</td><td>N +5</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>3</sub></td><td>ácido sulfuroso</td><td>S +4</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>4</sub></td><td>ácido sulfúrico</td><td>S +6</td></tr>
+<tr><td>H<sub>3</sub>PO<sub>4</sub></td><td>ácido fosfórico</td><td>P +5</td></tr>
+<tr><td>HClO<sub>4</sub></td><td>ácido perclórico</td><td>Cl +7</td></tr>
+</tbody></table>
+<p>El fosfórico es especial: se forma con tres moléculas de agua. P<sub>2</sub>O<sub>5</sub> + 3 H<sub>2</sub>O → H<sub>6</sub>P<sub>2</sub>O<sub>8</sub>, que se simplifica a H<sub>3</sub>PO<sub>4</sub>.</p>
+<h2>Oxisales: un metal sustituye a los hidrógenos</h2>
+<p>Al quitar los hidrógenos a un oxoácido queda un anión. Su nombre cambia la terminación del ácido:</p>
+<p style="text-align:center"><strong>-oso → -ito</strong> &nbsp;&nbsp;·&nbsp;&nbsp; <strong>-ico → -ato</strong></p>
+<p>La carga del anión es igual al número de hidrógenos que se han quitado. Luego se combina con el metal como en cualquier compuesto iónico, con paréntesis si el anión se repite.</p>
+<table class="tabla"><thead><tr><th>Ácido</th><th>Anión</th><th>Ejemplo de sal</th></tr></thead><tbody>
+<tr><td>HClO, ácido hipocloroso</td><td>ClO<sup>−</sup>, hipoclorito</td><td>NaClO, hipoclorito de sodio (la lejía)</td></tr>
+<tr><td>HNO<sub>2</sub>, ácido nitroso</td><td>NO<sub>2</sub><sup>−</sup>, nitrito</td><td>NaNO<sub>2</sub>, nitrito de sodio</td></tr>
+<tr><td>HNO<sub>3</sub>, ácido nítrico</td><td>NO<sub>3</sub><sup>−</sup>, nitrato</td><td>KNO<sub>3</sub>, nitrato de potasio</td></tr>
+<tr><td>H<sub>2</sub>CO<sub>3</sub>, ácido carbónico</td><td>CO<sub>3</sub><sup>2−</sup>, carbonato</td><td>CaCO<sub>3</sub>, carbonato de calcio (la caliza)</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>4</sub>, ácido sulfúrico</td><td>SO<sub>4</sub><sup>2−</sup>, sulfato</td><td>CuSO<sub>4</sub>, sulfato de cobre(II)</td></tr>
+<tr><td>H<sub>2</sub>SO<sub>4</sub>, ácido sulfúrico</td><td>SO<sub>4</sub><sup>2−</sup>, sulfato</td><td>Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, sulfato de hierro(III)</td></tr>
+<tr><td>H<sub>3</sub>PO<sub>4</sub>, ácido fosfórico</td><td>PO<sub>4</sub><sup>3−</sup>, fosfato</td><td>Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>, fosfato de calcio</td></tr>
+<tr><td>HMnO<sub>4</sub>, ácido permangánico</td><td>MnO<sub>4</sub><sup>−</sup>, permanganato</td><td>KMnO<sub>4</sub>, permanganato de potasio</td></tr>
+</tbody></table>
+<h2>Sales ácidas: quedan hidrógenos</h2>
+<p>Si el ácido tiene varios hidrógenos y solo se sustituyen algunos, la sal conserva el resto. Se nombran con el prefijo <em>hidrogeno-</em> (o dihidrogeno-):</p>
+<ul><li>NaHCO<sub>3</sub>: hidrogenocarbonato de sodio, el bicarbonato de la cocina.</li>
+<li>KHSO<sub>4</sub>: hidrogenosulfato de potasio.</li>
+<li>NaH<sub>2</sub>PO<sub>4</sub>: dihidrogenofosfato de sodio.</li></ul>
+<h2>Errores típicos</h2>
+<ul><li>Escribir Ca(OH) en lugar de Ca(OH)<sub>2</sub>: el calcio es +2, así que necesita dos hidróxidos.</li>
+<li>Olvidar el paréntesis cuando el anión se repite: Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, no Fe<sub>2</sub>SO<sub>43</sub>.</li>
+<li>Confundir nitrito y nitrato, o sulfito y sulfato: recuerda que <em>-ito</em> viene de <em>-oso</em> (menor número de oxidación).</li>
+<li>Simplificar una oxisal como si fuera binaria: el anión es un bloque y no se toca.</li></ul>
+<p>Para practicar, calcula la masa molar de cualquiera de estas sales en la <a href="/herramientas/masa-molar/">calculadora</a>, que admite paréntesis, y ajusta sus reacciones con el <a href="/herramientas/ajustar-ecuaciones/">ajustador de ecuaciones</a>.</p>
+''', fuentes=[IUPAC_RED, WIKI_OXOAC, WIKI_NOMEN]))

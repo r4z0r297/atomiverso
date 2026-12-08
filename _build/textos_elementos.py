@@ -221,3 +221,77 @@ el('I', 'Un halógeno que es sólido, de color negro violáceo, y que el cuerpo 
   'Con el almidón forma un complejo de color azul oscuro casi negro, una prueba muy usada en el laboratorio escolar para detectar almidón en los alimentos.'],
  ['Sal yodada', 'Antisépticos como la povidona yodada', 'Contrastes para radiografías', 'Medicina nuclear (yodo-131)'],
  'Las algas marinas concentran el yodo del agua de mar muchísimas veces. Durante buena parte del siglo XIX fueron la principal fuente de yodo del mundo.')
+
+# ---------- Tanda 2 del plan de contenido (diciembre de 2026) ----------
+el('Br', 'Uno de los dos únicos elementos que son líquidos a temperatura ambiente: un líquido rojo oscuro que desprende vapores pardos y corrosivos.',
+ ['Es un halógeno (grupo 17), entre el cloro y el yodo, y sus propiedades están a medio camino entre ambos: el cloro es un gas, el bromo un líquido y el yodo un sólido. El otro elemento líquido a temperatura ambiente es el mercurio, un metal.',
+  'Como todos los halógenos, tiene siete electrones de valencia y tiende a ganar uno para formar el ion bromuro, Br<sup>−</sup>. Es muy reactivo y tóxico: su vapor irrita los ojos y las vías respiratorias, y el líquido produce quemaduras en la piel.',
+  'No aparece libre en la naturaleza. Se extrae de salmueras y aguas muy saladas, como las del mar Muerto, donde los bromuros están mucho más concentrados que en el mar normal.'],
+ ['Retardantes de llama en plásticos y textiles', 'Bromuro de plata en la fotografía analógica', 'Desinfección del agua de piscinas y spas', 'Síntesis de medicamentos y tintes'],
+ 'El púrpura de Tiro, el tinte más caro de la Antigüedad, que vestían los emperadores romanos, es un compuesto con bromo que se sacaba de caracoles marinos.')
+el('Ba', 'Sus sales solubles son tóxicas, pero una de ellas, el sulfato de bario, se bebe sin peligro antes de algunas radiografías.',
+ ['Es un metal alcalinotérreo (grupo 2), blando y plateado. Es tan reactivo que se oxida rápidamente al aire y reacciona con el agua, por lo que se guarda bajo aceite.',
+  'Los iones Ba<sup>2+</sup> disueltos son tóxicos. Sin embargo, el sulfato de bario (BaSO<sub>4</sub>) es prácticamente insoluble: pasa por el tubo digestivo sin absorberse. Como el bario es un átomo pesado que frena mucho los rayos X, la «papilla de bario» hace visibles el esófago, el estómago y el intestino en una radiografía.',
+  'Su mineral más común es la barita, que es muy densa. La mayor parte de la barita extraída se usa para dar peso a los lodos con los que se perforan los pozos de petróleo y gas.'],
+ ['Contraste para radiografías del aparato digestivo', 'Lodos de perforación de pozos', 'Color verde de los fuegos artificiales', 'Vidrios especiales y componentes electrónicos'],
+ 'Algunos superconductores de «alta temperatura», descubiertos en 1987, son óxidos de itrio, bario y cobre que conducen sin resistencia a −180 °C, una temperatura que se alcanza con nitrógeno líquido.')
+el('Sr', 'El metal que pone el rojo intenso en los fuegos artificiales y las bengalas, y que hace funcionar algunos de los relojes más precisos del mundo.',
+ ['Es un metal alcalinotérreo (grupo 2), entre el calcio y el bario. Sus compuestos tiñen la llama de un rojo carmín muy intenso, por eso se usan en pirotecnia y en las bengalas de señales de emergencia.',
+  'Químicamente se parece mucho al calcio. Por eso el isótopo radiactivo estroncio-90, que se forma en la fisión nuclear, es peligroso: el cuerpo lo confunde con el calcio y lo acumula en los huesos.',
+  'Los relojes atómicos ópticos de estroncio miden el tiempo usando las oscilaciones de sus átomos atrapados con láseres. Son tan estables que, funcionando sin parar, no se desviarían un segundo en miles de millones de años.'],
+ ['Fuegos artificiales y bengalas de señales', 'Imanes de ferrita de los altavoces', 'Relojes atómicos ópticos', 'Pastas de dientes para la sensibilidad dental'],
+ 'Los objetos que brillan en la oscuridad durante horas, como algunas señales de evacuación, suelen llevar aluminato de estroncio, que acumula la luz y la va soltando poco a poco.')
+el('Kr', 'Un gas noble escaso en el aire que llegó a definir el metro y que hoy está en láseres y ventanas aislantes.',
+ ['Es un gas noble (grupo 18) incoloro e inodoro. En el aire hay apenas una parte por millón, y se obtiene destilando aire líquido.',
+  'Aunque se le llama «noble», no es totalmente inerte: con el flúor, el elemento más reactivo, forma el difluoruro de kriptón (KrF<sub>2</sub>), un compuesto que se descompone con facilidad.',
+  'Al pasar una descarga eléctrica emite una luz blanca muy brillante, por eso se usa en algunas lámparas y flashes. Mezclado con flúor genera la luz de los láseres de excímero que se usan para fabricar chips y en algunas operaciones de ojos.'],
+ ['Láseres de excímero para fabricar chips', 'Relleno aislante de ventanas de triple acristalamiento', 'Lámparas de alta intensidad y flashes', 'Investigación en física'],
+ 'Entre 1960 y 1983 el metro se definió como un número exacto de longitudes de onda de la luz naranja que emite el kriptón-86.')
+el('Xe', 'El gas noble que dejó de ser «inerte» en 1962 y que hoy impulsa naves espaciales con motores iónicos.',
+ ['Es un gas noble (grupo 18), muy escaso en el aire y caro de obtener. Su átomo es grande y sus electrones externos están lejos del núcleo, así que es el gas noble estable que más fácilmente reacciona.',
+  'En 1962 Neil Bartlett obtuvo el primer compuesto de un gas noble, a partir de xenón y hexafluoruro de platino. Hasta entonces se pensaba que era imposible. Hoy se conocen fluoruros y óxidos de xenón, como el XeF<sub>2</sub> y el XeF<sub>4</sub>.',
+  'En los motores iónicos de algunas sondas y satélites, los átomos de xenón se ionizan y se aceleran con un campo eléctrico. El empuje es pequeñísimo, pero dura meses y consume muy poco combustible.'],
+ ['Propulsión iónica de naves espaciales', 'Faros de xenón de coches y lámparas de proyectores de cine', 'Anestésico en medicina', 'Detectores de partículas'],
+ 'Como anestésico tiene pocos efectos secundarios, pero se usa poco porque es carísimo: en el aire hay menos de una parte de xenón por cada diez millones.')
+el('Rn', 'Un gas radiactivo e invisible que sale del suelo y puede acumularse en sótanos y plantas bajas: es la segunda causa de cáncer de pulmón tras el tabaco.',
+ ['Es el gas noble más pesado que se encuentra en la naturaleza y es radiactivo. Se forma continuamente en el suelo por la desintegración del uranio y el radio que contienen rocas como el granito.',
+  'Su isótopo más común, el radón-222, tiene un periodo de semidesintegración de unos 3,8 días. Al respirarlo, él y los átomos en que se transforma emiten radiación alfa dentro de los pulmones, lo que aumenta el riesgo de cáncer, sobre todo en fumadores.',
+  'Al aire libre se diluye y no es un problema, pero puede acumularse en espacios cerrados en contacto con el terreno. Ventilar y sellar las grietas del suelo reduce mucho su concentración. En España, el Código Técnico de la Edificación incluye desde 2019 medidas de protección frente al radón en los municipios de mayor riesgo.'],
+ ['Medición del riesgo en viviendas y lugares de trabajo', 'Trazador para estudiar aguas subterráneas y la atmósfera', 'Investigación geológica', 'Antiguamente, radioterapia'],
+ 'El Consejo de Seguridad Nuclear publica un mapa del potencial de radón de España: las zonas graníticas de Galicia, el oeste de Castilla y León, Extremadura y Madrid son las de mayor potencial.')
+el('W', 'El metal con el punto de fusión más alto de todos, unos 3400 °C: por eso fue durante un siglo el filamento de las bombillas.',
+ ['Es un metal de transición del grupo 6, gris y durísimo. Su punto de fusión es el más alto de todos los metales y su densidad, de unos 19,3 g/cm³, es casi idéntica a la del oro.',
+  'Combinado con carbono forma el carburo de wolframio, uno de los materiales más duros que existen. Con él se fabrican las puntas de brocas, fresas y herramientas de corte, y también las bolas de muchos bolígrafos.',
+  'En España su nombre oficial es wolframio, aunque «tungsteno» también se admite; su símbolo, W, viene precisamente de wolframio.'],
+ ['Herramientas de corte y brocas (carburo de wolframio)', 'Filamentos de bombillas incandescentes y electrodos de soldadura TIG', 'Contrapesos y blindaje frente a radiación', 'Contactos eléctricos y componentes de alta temperatura'],
+ 'Como pesa casi lo mismo que el oro, se han descubierto lingotes falsos con un núcleo de wolframio recubierto de oro, imposibles de detectar solo pesándolos.')
+el('Ra', 'Un metal radiactivo que brilla en la oscuridad y que, antes de conocerse sus peligros, se añadía a pinturas, cremas y hasta bebidas.',
+ ['Es el alcalinotérreo más pesado (grupo 2). Todos sus isótopos son radiactivos; el más común, el radio-226, tiene un periodo de semidesintegración de unos 1600 años y aparece en los minerales de uranio.',
+  'Sus sales emiten un brillo azulado tenue. En los años veinte se usaba pintura con radio para que las agujas de los relojes se vieran de noche. Muchas de las trabajadoras que las pintaban, conocidas como las «chicas del radio», enfermaron gravemente, y su caso impulsó las primeras leyes de seguridad laboral frente a la radiación.',
+  'Se comporta químicamente como el calcio, así que el cuerpo lo deposita en los huesos. Hoy esa propiedad se aprovecha en medicina: el radio-223 se usa para tratar metástasis óseas de cáncer de próstata.'],
+ ['Tratamiento de metástasis óseas (radio-223)', 'Antiguamente, pinturas luminiscentes', 'Antiguamente, radioterapia', 'Fuente de radón para investigación'],
+ 'La antigua unidad de radiactividad, el curio, se definió como la actividad de un gramo de radio-226: unos 37 000 millones de desintegraciones por segundo.')
+el('Pu', 'Un elemento casi totalmente artificial que alimenta reactores, armas nucleares y las sondas espaciales que viajan lejos del Sol.',
+ ['Es un actínido radiactivo. En la naturaleza solo hay trazas: casi todo el plutonio se fabrica en los reactores nucleares, cuando el uranio-238 absorbe neutrones.',
+  'El plutonio-239 es fisible, como el uranio-235. Por eso puede usarse como combustible, mezclado con uranio en el llamado combustible MOX, y por desgracia también en armas nucleares.',
+  'El plutonio-238 no sirve para reactores, pero se calienta solo al desintegrarse. Ese calor se convierte en electricidad en los generadores de radioisótopos de sondas y vehículos como las Voyager o los rovers marcianos Curiosity y Perseverance, donde los paneles solares no bastan.'],
+ ['Combustible nuclear (MOX)', 'Generadores eléctricos de sondas espaciales (plutonio-238)', 'Armamento nuclear', 'Investigación'],
+ 'Las sondas Voyager, lanzadas en 1977, siguen enviando datos desde más allá del sistema solar gracias al calor de su plutonio-238.')
+el('Cs', 'Un metal tan blando que funde con el calor de un día de verano y que marca el ritmo del tiempo: el segundo se define con átomos de cesio.',
+ ['Es un metal alcalino (grupo 1), de color dorado pálido. Funde a unos 28 °C y es uno de los elementos menos electronegativos (0,79 en la escala de Pauling): cede su único electrón de valencia con muchísima facilidad.',
+  'Reacciona de forma explosiva con el agua, incluso con agua fría, y arde espontáneamente al aire. Por eso se guarda en ampollas selladas sin aire.',
+  'El isótopo radiactivo cesio-137 se forma en la fisión nuclear y fue uno de los principales contaminantes tras los accidentes de Chernóbil y Fukushima.'],
+ ['Relojes atómicos y sistemas de navegación por satélite', 'Fluidos de perforación de alta densidad (formiato de cesio)', 'Células fotoeléctricas', 'Fuentes de radiación en medicina e industria (cesio-137)'],
+ 'Desde 1967 un segundo es, por definición, el tiempo de 9 192 631 770 oscilaciones de la radiación de un átomo de cesio-133.')
+el('Se', 'Un no metal que conduce mejor la electricidad cuando le da la luz: gracias a eso nacieron las fotocopiadoras.',
+ ['Está en el grupo 16, debajo del azufre, con el que comparte muchas propiedades. Su forma más estable es gris y tiene una propiedad curiosa: es fotoconductor, es decir, conduce mucho mejor la electricidad cuando está iluminado.',
+  'Esa propiedad se usó en los tambores de las primeras fotocopiadoras e impresoras láser y en los fotómetros de las cámaras antiguas. Hoy forma parte de algunas células solares de capa fina.',
+  'Es un nutriente esencial en cantidades muy pequeñas: forma parte de enzimas que protegen a las células frente a la oxidación. Pero la diferencia entre la dosis necesaria y la tóxica es pequeña, así que no conviene abusar de los suplementos.'],
+ ['Fabricación de vidrio (para decolorarlo o teñirlo de rojo)', 'Células solares de capa fina', 'Suplementos y piensos', 'Antiguamente, fotocopiadoras y fotómetros'],
+ 'Las nueces de Brasil son tan ricas en selenio que una o dos al día cubren las necesidades de un adulto.')
+el('As', 'El veneno más famoso de la historia es también un ingrediente de los chips de los móviles y de un tratamiento contra la leucemia.',
+ ['Es un metaloide del grupo 15, debajo del fósforo. Su forma más estable es gris y con brillo metálico, y al calentarse sublima, pasando directamente de sólido a gas.',
+  'Muchos de sus compuestos son muy tóxicos porque interfieren en la producción de energía de las células. En algunas regiones del mundo, como Bangladés, el agua de pozos subterráneos contiene arsénico de forma natural y es un grave problema de salud pública.',
+  'Combinado con galio forma el arseniuro de galio, un semiconductor más rápido que el silicio que se usa en chips de radiofrecuencia de los móviles, LED y células solares de satélites.'],
+ ['Semiconductores de arseniuro de galio', 'Tratamiento de la leucemia promielocítica aguda (trióxido de arsénico)', 'Antiguamente, conservantes de madera y pesticidas', 'Aleaciones de plomo'],
+ 'En 1836 el químico James Marsh ideó una prueba capaz de detectar cantidades mínimas de arsénico en un cadáver, y acabó con su fama de «veneno indetectable».')
