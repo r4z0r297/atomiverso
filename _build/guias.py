@@ -185,7 +185,7 @@ G.append(dict(slug='tipos-de-enlace-quimico', icono='🔗', min=8,
 ''', fuentes=[WIKI_ENLACE, IUPAC_GOLD_EN, PUBCHEM_TP]))
 
 G.append(dict(slug='propiedades-periodicas', icono='📈', min=8,
- titulo='Propiedades periódicas: radio atómico, energía de ionización y electronegatividad',
+ titulo='Propiedades periódicas: radio, ionización y electronegatividad',
  desc='Cómo cambian el radio atómico, la energía de ionización, la afinidad electrónica, la electronegatividad y el carácter metálico en la tabla, y por qué.',
  cuerpo='''
 <p>Muchas propiedades de los elementos cambian de forma regular al recorrer la tabla periódica. No hace falta memorizarlas una a una: todas se explican con dos ideas sencillas.</p>
@@ -617,7 +617,7 @@ G.append(dict(slug='acidos-y-bases-ph', icono='🍋', min=8,
 ''', fuentes=[WIKI_PH, WIKI_BRONSTED, IUPAC_TP]))
 
 G.append(dict(slug='reacciones-redox', icono='🔋', min=9,
- titulo='Reacciones redox: oxidación, reducción y ajuste por el método del ion-electrón',
+ titulo='Reacciones redox: oxidación, reducción y método del ion-electrón',
  desc='Oxidación y reducción, números de oxidación, oxidante y reductor, ajuste redox por el método del ion-electrón y cómo funciona una pila, con ejemplos.',
  cuerpo='''
 <p>En una reacción redox, unos átomos <strong>pierden electrones</strong> y otros los <strong>ganan</strong>. Son las reacciones de las pilas y baterías, de la corrosión del hierro, de la combustión y de la respiración de las células.</p>
