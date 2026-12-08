@@ -15,7 +15,9 @@ La web ya está generada y con su primer commit. Estos son los pasos que faltan,
 
 ## 2. Rellena tus datos legales
 
-En `_build/config.py`, rellena `titular`, `nif` y `domicilio`. Son obligatorios por la LSSI porque la web tendrá ingresos, y aparecerán en el aviso legal y en la política de privacidad.
+En `_build/config.py`, rellena `titular` y `nif` (y tu `email`). Aparecerán en el aviso legal y en la política de privacidad.
+
+El `domicilio` es opcional por ahora: si lo dejas vacío, no se muestra. La LSSI pide un domicilio a efectos de notificaciones cuando la web tiene ingresos; para no publicar tu casa puedes contratar un **domicilio virtual** (10–30 €/mes) o usar el de tu gestoría, y ponerlo aquí cuando lo tengas.
 
 ## 3. Regenera y comprueba
 
@@ -73,7 +75,7 @@ Elementa es una web **informativa**: se financia solo con anuncios de AdSense. N
 - **Al poner tu ID de AdSense:** se añaden solos el código de AdSense, la etiqueta de verificación del sitio, el `ads.txt` y los textos legales de la publicidad.
 
 ### Lo que tienes que hacer tú, en este orden
-1. **Datos reales en `config.py`:** `titular`, `nif`, `domicilio` y un `email` que revises de verdad (mejor uno del propio dominio).
+1. **Datos reales en `config.py`:** `titular`, `nif` y un `email` que revises de verdad (el `domicilio`, cuando tengas uno virtual o de tu gestoría) (mejor uno del propio dominio).
 2. **Publicar y esperar a que Google la indexe.** No pidas AdSense nada más publicar: es lo que provocó el rechazo de AppQuickUtils. Espera hasta que Search Console → **Páginas** muestre la mayoría como indexadas (normalmente 2–4 semanas).
 3. **Pedir la revisión:** en AdSense → **Sitios → Añadir sitio**, escribe tu dominio. Te dará tu ID `ca-pub-…`.
 4. **Pon el ID** en `adsense='ca-pub-…'`, ejecuta `py _build/build.py` y `py _build/calidad.py --externos --publicar` (debe terminar en TODO CORRECTO ✓) y sube los cambios con GitHub Desktop.

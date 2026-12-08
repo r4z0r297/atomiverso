@@ -7,7 +7,7 @@ GOOGLE_PRIV = 'https://policies.google.com/privacy?hl=es'
 
 def paginas_legales(S, E, fuentes_todas=''):
     N, mail = E(S['name']), E(S['email'])
-    tit, nif, dom = E(S['titular'] or '[PENDIENTE: titular]'), E(S['nif'] or '[PENDIENTE: NIF]'), E(S['domicilio'] or '[PENDIENTE: domicilio]')
+    tit, nif, dom = E(S['titular'] or '[PENDIENTE: titular]'), E(S['nif'] or '[PENDIENTE: NIF]'), E(S.get('domicilio') or '')
     act = f"<p class=\"sub\">Última actualización: {S['updated']}.</p>"
     ads = bool(S.get('adsense'))
     gestionar = ('<p><button class="btn" type="button" onclick="window.googlefc&&googlefc.callbackQueue.push(googlefc.showRevocationMessage)">Cambiar mis preferencias de cookies</button></p>' if ads else '')
@@ -15,7 +15,7 @@ def paginas_legales(S, E, fuentes_todas=''):
     # ---------- Aviso legal ----------
     sec = []
     sec.append(f'''<h2>Datos del titular</h2><p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de esta web:</p>
-<ul><li><strong>Titular:</strong> {tit}</li><li><strong>NIF:</strong> {nif}</li><li><strong>Domicilio:</strong> {dom}</li><li><strong>Correo electrónico:</strong> <a href="mailto:{mail}">{mail}</a></li><li><strong>Sitio web:</strong> {E(S['domain'])}</li></ul>''')
+<ul><li><strong>Titular:</strong> {tit}</li><li><strong>NIF:</strong> {nif}</li>{f'<li><strong>Domicilio a efectos de notificaciones:</strong> {dom}</li>' if dom else ''}<li><strong>Correo electrónico:</strong> <a href="mailto:{mail}">{mail}</a></li><li><strong>Sitio web:</strong> {E(S['domain'])}</li></ul>''')
     sec.append(f'<h2>Objeto y condiciones de uso</h2><p>{E(S.get("objeto", "Esta web ofrece información divulgativa."))} El usuario se compromete a hacer un uso adecuado de los contenidos y a no emplearlos para actividades ilícitas.</p>')
     sec.append('<h2>Exactitud de la información</h2><p>Los datos proceden de fuentes públicas que se citan en cada página y se revisan periódicamente. Aun así, la información tiene carácter divulgativo y orientativo: para usos profesionales, académicos oficiales o de seguridad, consulta siempre la fuente original. El titular no se hace responsable de los daños derivados de un uso indebido de la información.</p>')
     sec.append('<h2>Enlaces externos</h2><p>Esta web contiene enlaces a sitios de terceros. El titular no controla ni es responsable de sus contenidos ni de sus políticas de privacidad.</p>')
@@ -30,7 +30,7 @@ def paginas_legales(S, E, fuentes_todas=''):
     if ads: datos.append(f'<li><strong>Publicidad de Google AdSense:</strong> Google, como responsable independiente, puede usar cookies e identificadores del dispositivo para mostrar anuncios, medir su rendimiento y, si lo aceptas, personalizarlos. Base legal: tu consentimiento, que se pide mediante la plataforma de consentimiento certificada de Google antes de instalar cookies publicitarias (art. 6.1.a RGPD). Puedes retirarlo en cualquier momento desde la <a href="/cookies/">política de cookies</a>. Google está adherida al Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="{GOOGLE_PRIV}" target="_blank" rel="noopener">política de privacidad de Google</a>.</li>')
     resumen = ('no tiene formularios, registro de usuarios, comentarios ni herramientas de analítica' + ('' if ads else ', y no instala cookies'))
     priv = f'''{act}
-<h2>1. Responsable del tratamiento</h2><p>{tit} · NIF {nif} · {dom} · <a href="mailto:{mail}">{mail}</a>.</p>
+<h2>1. Responsable del tratamiento</h2><p>{tit} · NIF {nif}{f' · {dom}' if dom else ''} · <a href="mailto:{mail}">{mail}</a>.</p>
 <h2>2. Qué datos tratamos</h2><p>{N} <strong>{resumen}</strong>. Solo tratamos datos en estos casos:</p><ul>{''.join(datos)}</ul>
 <h2>3. Destinatarios</h2><p>No cedemos datos a terceros salvo obligación legal. El proveedor de alojamiento{', Google (publicidad)' if ads else ''} actúan según lo indicado en el apartado anterior.</p>
 <h2>4. Enlaces externos</h2><p>Al pulsar un enlace a otra web sales de este sitio y se aplican la política de privacidad y de cookies de esa web.</p>

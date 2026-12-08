@@ -8,7 +8,7 @@ SITE = dict(
     # --- Datos legales obligatorios (LSSI art. 10 y RGPD) ---
     titular='',                              # nombre y apellidos (o razón social)
     nif='',                                  # NIF/DNI
-    domicilio='',                            # domicilio (calle, CP, ciudad)
+    domicilio='',                            # opcional por ahora: domicilio a efectos de notificaciones (p. ej. un domicilio virtual)
 
     # ================= MONETIZACIÓN =================
     # Web informativa: solo AdSense, sin tienda ni afiliados. Se activa al rellenarlo; después: py _build/build.py
