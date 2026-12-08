@@ -20,7 +20,7 @@ E = lambda s: html.escape(str(s), quote=True)
 D = SITE['domain'].rstrip('/'); N = SITE['name']
 ELS = cargar(); BYS = {e['s']: e for e in ELS}
 for e in ELS: e['url'] = f"/elementos/{e['slug']}/" if e['s'] in TEXTOS else ''
-FIJAS = ['tienda', 'elementos', 'moleculas', 'herramientas', 'guias', 'sobre', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
+FIJAS = ['elementos', 'moleculas', 'herramientas', 'guias', 'sobre', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
 PAGES = []
 PUBCHEM_DATOS = ('PubChem (NIH) · tabla periódica: datos de los 118 elementos', 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/')
 TINTA = {cid: f'var(--{cid}-i)' for _, cid in CATEGORIAS.values()}
@@ -38,8 +38,7 @@ def bohr(e, tam=200, anim=False): return svg.bohr(e['capas'], e['s'], '#0b4f7c',
 def visor_atom(e): return f'<div class="visor" data-tipo="atom" data-capas="{",".join(map(str, e["capas"]))}" data-color="#{e["color"]}"><div class="fb">{bohr(e, 220)}</div><span class="hint">Arrástralo para girarlo</span></div>'
 def visor_mol(m): return f'<div class="visor" data-tipo="mol" data-mol="{m["slug"]}"><div class="fb">{svg.molecula(m)}</div><span class="hint">Arrástrala para girarla</span></div>'
 
-PIE_AVISO = (('Esta web muestra anuncios de Google AdSense, que usan cookies solo si das tu consentimiento. ' if SITE.get('adsense') else 'Esta web no usa cookies ni carga recursos de terceros. ')
-             + ('Algunos enlaces son de afiliado de Amazon. ' if SITE.get('amazon_tag') else ''))
+PIE_AVISO = (('Esta web muestra anuncios de Google AdSense, que usan cookies solo si das tu consentimiento. ' if SITE.get('adsense') else 'Esta web no usa cookies ni carga recursos de terceros. '))
 
 def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='website', sitemap=True, visor=False):
     visor_tag = f'<script type="module" src="{V("/assets/visor3d.js")}"></script>' if visor else ''
@@ -73,8 +72,8 @@ def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='w
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/">{logo}</a><p>{E(SITE['tagline'])}. Datos de los elementos de PubChem (NIH) y explicaciones propias, con las fuentes citadas en cada página. Revisado en {SITE['updated']}.</p></div>
 <div><strong>Explorar</strong><a href="/">Tabla periódica</a><a href="/elementos/">Lista de elementos</a><a href="/moleculas/">Moléculas 3D</a><a href="/herramientas/">Herramientas</a><a href="/guias/">Guías</a></div>
-<div><strong>Sobre la web</strong>{'<a href="/tienda/">Tienda</a>' if MON.tienda_activa(SITE) else ''}<a href="/sobre/">Quiénes somos</a><a href="/fuentes/">Fuentes y método</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></div>
-</div><p class="afi">{PIE_AVISO} Datos de los elementos: PubChem, National Library of Medicine (EE. UU.).</p>{MON.kofi(SITE)}</div></footer>
+<div><strong>Sobre la web</strong><a href="/sobre/">Quiénes somos</a><a href="/fuentes/">Fuentes y método</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></div>
+</div><p class="afi">{PIE_AVISO} Datos de los elementos: PubChem, National Library of Medicine (EE. UU.).</p></div></footer>
 <script src="{V('/assets/datos.js')}" defer></script><script src="{V('/assets/app.js')}" defer></script>{visor_tag}
 </body></html>
 '''
@@ -183,8 +182,8 @@ def build():
 <h2>Curiosidad</h2><p>{t['curiosidad']}</p>
 <h2>Su átomo, explicado</h2><p>El modelo muestra sus {e['z']} electrones repartidos en {len(e['capas'])} {'capa' if len(e['capas']) == 1 else 'capas'} ({' · '.join(map(str, e['capas']))}). La última capa tiene {e['capas'][-1]} {'electrón' if e['capas'][-1] == 1 else 'electrones'}, que son los que participan en sus enlaces. Su configuración electrónica abreviada es <strong>{E(e['conf'])}</strong>; puedes ver cómo se obtiene paso a paso en la <a href="/herramientas/configuracion-electronica/">calculadora de configuración electrónica</a>.</p>
 {('<h2>Elementos relacionados</h2><div class="grid">' + ''.join(card_el(x) for x in vec) + '</div>') if vec else ''}
-{MON.anuncio('articulo', SITE)}{fuentes_html([pubchem_el(e), rsc(e), PUBCHEM_DATOS])}{MON.kofi(SITE)}</main>
-<aside class="side"><div class="box"><h3>Ficha técnica</h3><dl class="datos" style="grid-template-columns:1fr">{''.join(f'<div><dt>{k}</dt><dd>{E(v)}</dd></div>' for k, v in datos)}</dl><p class="nota-afi">Datos de PubChem (NIH).</p></div>{MON.amazon('elemento', SITE)}{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
+{MON.anuncio('articulo', SITE)}{fuentes_html([pubchem_el(e), rsc(e), PUBCHEM_DATOS])}</main>
+<aside class="side"><div class="box"><h3>Ficha técnica</h3><dl class="datos" style="grid-template-columns:1fr">{''.join(f'<div><dt>{k}</dt><dd>{E(v)}</dd></div>' for k, v in datos)}</dl><p class="nota-afi">Datos de PubChem (NIH).</p></div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
         page(e['url'], f"{e['n']} ({e['s']}): propiedades, átomo 3D y usos", f"{e['n']}, elemento {e['z']} de la tabla periódica: masa atómica, configuración electrónica, propiedades, usos y su átomo en 3D. Con fuentes.", body, nav='elementos', crumbs=c, tipo='article', visor=True)
 
     # ---------- Moléculas ----------
@@ -205,9 +204,9 @@ def build():
 <h2>Curiosidad</h2><p>{m['curiosidad']}</p>
 <h2>Cómo leer el modelo</h2><p>Cada esfera es un átomo con su color convencional (CPK): blanco el hidrógeno, gris oscuro el carbono, rojo el oxígeno, azul el nitrógeno, verde el cloro. Las varillas son enlaces; los dobles y triples se dibujan con dos o tres varillas. Arrastra el modelo para verlo desde cualquier ángulo.</p>
 <h2>Otras moléculas</h2><div class="grid">{''.join(card_mol(x) for x in otras)}</div>
-{MON.anuncio('articulo', SITE)}{fuentes_html(m['fuentes'])}{MON.kofi(SITE)}</main>
+{MON.anuncio('articulo', SITE)}{fuentes_html(m['fuentes'])}</main>
 <aside class="side"><div class="box"><h3>Datos</h3><dl class="datos" style="grid-template-columns:1fr">{''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in datos)}</dl><p class="nota-afi">Fórmula y masa molar verificadas en PubChem (CID {m['cid']}).</p>
-<a class="btn" href="/herramientas/masa-molar/" style="width:100%">Calcular otra masa molar</a></div>{MON.amazon('molecula', SITE)}{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
+<a class="btn" href="/herramientas/masa-molar/" style="width:100%">Calcular otra masa molar</a></div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
         page(f"/moleculas/{m['slug']}/", f"{m['nombre']} en 3D: geometría y propiedades", f"{m['nombre']} ({re.sub('<[^>]+>', '', m['formula'])}) en 3D: geometría {m['geom'].lower()}, ángulo de enlace, polaridad, masa molar y curiosidades. Modelo interactivo.", body, nav='moleculas', crumbs=c, tipo='article', visor=True)
 
     # ---------- Herramientas ----------
@@ -220,8 +219,8 @@ def build():
         body = f'''<div class="page"><div class="wrap">{crumbs_html(c)}<h1>{E(t['h1'])}</h1><p class="lead">{t['lead']}</p>
 <div class="panel" style="margin-top:18px"><form id="{t['id']}-form" class="tool-in"><input id="{t['id']}-in" value="{E(t['ejemplos'][0])}" aria-label="{E(t['label'])}" autocomplete="off" spellcheck="false"><button class="btn btn-p" type="submit">{E(t['boton'])}</button></form>
 <p class="sub" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center">Prueba con: {ejs}</p><div class="resultado" id="{t['id']}-out" aria-live="polite"></div></div>
-<div class="art" style="margin-top:26px"><main class="prose">{t['cuerpo']}{MON.anuncio('articulo', SITE)}{fuentes_html(t['fuentes'])}{MON.kofi(SITE)}</main>
-<aside class="side"><div class="box"><h3>Aprende el método</h3><p><a href="/guias/{t['guia']}/">{E(next(g['titulo'] for g in G if g['slug'] == t['guia']))}</a></p></div>{MON.amazon('herramienta', SITE)}{MON.anuncio('lateral', SITE)}</aside></div></div></div>{FICHA_OV if t['id'] == 'ce' else ''}'''
+<div class="art" style="margin-top:26px"><main class="prose">{t['cuerpo']}{MON.anuncio('articulo', SITE)}{fuentes_html(t['fuentes'])}</main>
+<aside class="side"><div class="box"><h3>Aprende el método</h3><p><a href="/guias/{t['guia']}/">{E(next(g['titulo'] for g in G if g['slug'] == t['guia']))}</a></p></div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>{FICHA_OV if t['id'] == 'ce' else ''}'''
         page(t['url'], t['h1'], t['desc'], body, nav='herramientas', crumbs=c)
 
     # ---------- Guías ----------
@@ -233,9 +232,9 @@ def build():
         cuerpo = re.sub(r'(<table class="tabla">.*?</table>)', r'<div class="tabla-scroll">\1</div>', g['cuerpo'], flags=re.S).replace('/#tabla">vista en relieve 3D de la tabla</a>: elige «Electronegatividad» o «Radio atómico» y observa cómo suben y bajan las columnas', '/#tabla">tabla periódica interactiva</a>: abre los elementos de un mismo grupo y compara su radio y su electronegatividad en la ficha')
         ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": g['titulo'], "description": g['desc'], "dateModified": SITE['updated_iso'], "author": {"@type": "Organization", "name": N}, "inLanguage": "es"}, ensure_ascii=False) + '</script>'
         body = f'''<div class="page"><div class="wrap">{crumbs_html(c)}<div class="art"><main><span class="tag">{g['min']} min de lectura · actualizada en {SITE['updated']}</span><h1>{E(g['titulo'])}</h1><p class="lead">{E(g['desc'])}</p>
-<div class="prose">{cuerpo}</div>{MON.anuncio('articulo', SITE)}{fuentes_html(g['fuentes'])}{MON.kofi(SITE)}</main>
+<div class="prose">{cuerpo}</div>{MON.anuncio('articulo', SITE)}{fuentes_html(g['fuentes'])}</main>
 <aside class="side"><div class="box"><h3>Practica</h3>{''.join(f'<p><a href="{t["url"]}">{t["icono"]} {E(t["nombre"])}</a></p>' for t in TOOLS)}</div>
-<div class="box"><h3>Más guías</h3>{''.join(f'<p><a href="/guias/{x["slug"]}/">{x["icono"]} {E(x["titulo"])}</a></p>' for x in G if x is not g)}</div>{MON.amazon('guia', SITE)}{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
+<div class="box"><h3>Más guías</h3>{''.join(f'<p><a href="/guias/{x["slug"]}/">{x["icono"]} {E(x["titulo"])}</a></p>' for x in G if x is not g)}</div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
         page(f"/guias/{g['slug']}/", g['titulo'], g['desc'], body, nav='guias', crumbs=c, head_extra=ld, tipo='article')
 
     # ---------- Institucionales ----------
@@ -267,10 +266,6 @@ def build():
         c = [('Inicio', '/'), (t, path)]
         page(path, t, d, f'<div class="page"><div class="wrap">{crumbs_html(c)}<div class="art solo"><main><h1>{E(t)}</h1><div class="prose">{b}</div></main></div></div></div>', crumbs=c)
 
-    if MON.tienda_activa(SITE):
-        c = [('Inicio', '/'), ('Tienda', '/tienda/')]
-        page('/tienda/', 'Tienda: tabla periódica para imprimir y fichas de ejercicios', 'Póster de la tabla periódica para imprimir en A3 y A2 y fichas de ejercicios de química con soluciones, en PDF.',
-             f'<div class="page"><div class="wrap">{crumbs_html(c)}<h1>Tienda</h1>{MON.pagina_tienda(SITE)}</div></div>', crumbs=c)
     page('/404.html', 'Página no encontrada', 'La página que buscas no existe. Vuelve a la tabla periódica interactiva o consulta la lista de los 118 elementos químicos.',
          '<div class="page"><div class="wrap" style="text-align:center;padding:60px 0"><h1>Esta página no existe</h1><p class="lead" style="margin:auto">Puede que el enlace esté mal escrito.</p><p style="margin-top:22px"><a class="btn btn-p" href="/">Ir a la tabla periódica</a> <a class="btn" href="/elementos/">Lista de elementos</a></p></div></div>', sitemap=False)
     open('robots.txt', 'w', encoding='utf-8', newline='\n').write(f'User-agent: *\nAllow: /\n\nSitemap: {D}/sitemap.xml\n')

@@ -268,18 +268,3 @@ footer .afi{margin-top:20px;font-size:.82rem;border-top:1px solid rgba(255,255,2
 .anuncio{margin:26px 0;padding:10px 0 0;border-top:1px dashed var(--line2);min-height:290px}
 .side .anuncio{min-height:620px;margin:0;border:0}
 .anuncio-etq{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-.recomendado ul{list-style:none;padding:0;margin:0}
-.recomendado li{padding:10px 0;border-bottom:1px solid var(--line)}
-.recomendado li:last-child{border-bottom:0}
-.recomendado li a{display:block}
-.recomendado li span{display:block;font-size:.86rem;color:var(--muted);margin-top:2px}
-.kofi{margin-top:22px;background:linear-gradient(120deg,#fff4ec,#fff);border-color:#ffc9a8}
-footer .kofi{display:inline-flex;margin-top:14px;color:var(--ink)}
-.tienda{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:22px;max-width:1320px;margin-left:auto;margin-right:auto}
-.producto{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
-.producto img{width:100%;height:auto;aspect-ratio:700/495;object-fit:cover;object-position:50% 0;background:#eef6f9;border-bottom:1px solid var(--line)}
-.producto .cuerpo{padding:22px;display:flex;flex-direction:column;gap:6px;flex:1}
-.producto h2{margin:0;font-size:1.35rem}
-.producto ul{margin:6px 0;padding-left:18px;color:var(--muted)}
-.producto .precio{font-family:var(--tit);font-size:1.6rem;font-weight:700;color:var(--azul);margin:auto 0 8px}
-.producto .btn[aria-disabled]{opacity:.6;cursor:default}
