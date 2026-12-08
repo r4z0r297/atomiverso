@@ -244,7 +244,17 @@ def build():
      '/sobre/': ('Quiénes somos', f'{N} es un proyecto de divulgación de química: tabla periódica interactiva, átomos y moléculas en 3D y herramientas explicadas paso a paso.', f'''
 <p>{E(N)} nace de una idea sencilla: la química se entiende mucho mejor cuando puedes <strong>ver</strong> los átomos y las moléculas, en lugar de imaginarlos a partir de un dibujo plano.</p>
 <p>Por eso cada elemento tiene su átomo animado, cada molécula se puede girar y cada herramienta enseña el procedimiento, no solo el resultado. Está pensado para estudiantes de ESO, bachillerato y FP, y para cualquiera con curiosidad.</p>
-<p>Escríbenos a <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a> si encuentras un error o quieres proponer un contenido.</p>'''),
+<h2>Qué vas a encontrar</h2>
+<ul><li><a href="/elementos/">Los 118 elementos</a>, cada uno con sus datos, su átomo en 3D y la historia de quién lo descubrió.</li>
+<li><a href="/moleculas/">{len(M)} moléculas en 3D</a> con su geometría y sus ángulos de enlace reales.</li>
+<li><a href="/herramientas/">{len(TOOLS)} herramientas</a> que resuelven los ejercicios y explican cada paso.</li>
+<li><a href="/guias/">{len(G)} guías</a> para entender los temas que más cuestan en clase.</li></ul>
+<h2>Quién está detrás</h2>
+<p>{(f'{E(N)} es un proyecto personal de <strong>{E(SITE["titular"])}</strong>.' if SITE.get('titular') else f'{E(N)} es un proyecto personal e independiente.')} No trabajamos para ninguna editorial ni empresa química, y ningún anunciante decide qué se publica.</p>
+<h2>Cómo escribimos y revisamos</h2>
+<p>Todos los textos son propios. Los datos se contrastan con fuentes de referencia (PubChem, IUPAC y la Royal Society of Chemistry) y cada página enlaza a las suyas. Los resultados de las herramientas se comprueban con casos resueltos a mano. Puedes ver el detalle en <a href="/fuentes/">Fuentes y método</a>.</p>
+<h2>Errores y sugerencias</h2>
+<p>Si encuentras un error, escríbenos a <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a> indicando la página. Lo revisamos y, si tienes razón, lo corregimos y actualizamos la fecha de revisión. También puedes proponer un elemento, una molécula o una guía que eches en falta.</p>'''),
      '/fuentes/': ('Fuentes y método', f'De dónde salen los datos de {N}, cómo se construyen los modelos 3D y cómo revisamos que todo sea correcto.', f'''
 <h2>Datos de los elementos</h2><p>Los datos numéricos de los 118 elementos (masa atómica, configuración electrónica, electronegatividad, radios, puntos de fusión y ebullición, densidad y año de descubrimiento) proceden del conjunto de datos oficial de la tabla periódica de <strong>PubChem</strong>, mantenido por la Biblioteca Nacional de Medicina de EE. UU. (NIH). Las temperaturas se convierten de kelvin a grados Celsius.</p>
 <h2>Textos</h2><p>Las explicaciones, usos y curiosidades están escritos por nosotros y se contrastan con PubChem, la Royal Society of Chemistry y la IUPAC. No copiamos textos de otras webs: resumimos y citamos.</p>
