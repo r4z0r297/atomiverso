@@ -176,7 +176,7 @@ def build():
                  ('Estados de oxidación', e['ox'] or '—'), ('Descubrimiento', e['anio'] or '—')]
         body = f'''<div class="page cat-{e['catid']}"><div class="wrap">{crumbs_html(c)}
 <div class="prod-hero">{visor_atom(e)}<div><span class="tag">{E(e['cat'])} · grupo {e['grupo'] or 'f'} · período {e['periodo']}</span>
-<h1>{E(e['n'])} ({e['s']}): propiedades, átomo 3D y usos</h1><p class="lead">{t['intro']}</p></div></div>
+<h1>{E(e['n'])} ({e['s']}): propiedades, usos y configuración electrónica</h1><p class="lead">{t['intro']}</p></div></div>
 <div class="art"><main class="prose">{''.join(f'<p>{p}</p>' for p in t['parrafos'])}
 {retratos_util.seccion(HISTORIA.get(s), E, retratos_util.foto(s, FOTO))}<h2>Para qué se usa</h2><ul>{''.join(f'<li>{u}</li>' for u in t['usos'])}</ul>
 <h2>Curiosidad</h2><p>{t['curiosidad']}</p>
@@ -184,7 +184,7 @@ def build():
 {('<h2>Elementos relacionados</h2><div class="grid">' + ''.join(card_el(x) for x in vec) + '</div>') if vec else ''}
 {MON.anuncio('articulo', SITE)}{fuentes_html([pubchem_el(e), rsc(e), PUBCHEM_DATOS])}</main>
 <aside class="side"><div class="box"><h3>Ficha técnica</h3><dl class="datos" style="grid-template-columns:1fr">{''.join(f'<div><dt>{k}</dt><dd>{E(v)}</dd></div>' for k, v in datos)}</dl><p class="nota-afi">Datos de PubChem (NIH).</p></div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
-        page(e['url'], f"{e['n']} ({e['s']}): propiedades, átomo 3D y usos", f"{e['n']}, elemento {e['z']} de la tabla periódica: masa atómica, configuración electrónica, propiedades, usos y su átomo en 3D. Con fuentes.", body, nav='elementos', crumbs=c, tipo='article', visor=True)
+        page(e['url'], f"{e['n']} ({e['s']}): propiedades, usos y configuración electrónica", f"{e['n']}, elemento {e['z']} de la tabla periódica: masa atómica, configuración electrónica, propiedades, usos y su átomo en 3D. Con fuentes.", body, nav='elementos', crumbs=c, tipo='article', visor=True)
 
     # ---------- Moléculas ----------
     c = [('Inicio', '/'), ('Moléculas 3D', '/moleculas/')]

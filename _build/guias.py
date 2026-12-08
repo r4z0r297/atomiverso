@@ -136,3 +136,138 @@ G.append(dict(slug='masa-molar-y-mol', icono='🧮', min=6,
 <h2>Un truco para no equivocarte</h2>
 <p>Escribe siempre las unidades y comprueba que se simplifican: g ÷ (g/mol) = mol. Si te queda una unidad rara, has dividido donde tocaba multiplicar.</p>
 ''', fuentes=[BIPM_MOL, PUBCHEM_TP, IUPAC_TP]))
+
+# ---------- Tanda 1 del plan de contenido (diciembre de 2026) ----------
+WIKI_ENLACE = ('Wikipedia · enlace químico', 'https://es.wikipedia.org/wiki/Enlace_qu%C3%ADmico')
+IUPAC_GOLD_EN = ('Wikipedia · electronegatividad', 'https://es.wikipedia.org/wiki/Electronegatividad')
+WIKI_PERIOD = ('Wikipedia · propiedades periódicas', 'https://es.wikipedia.org/wiki/Propiedades_peri%C3%B3dicas')
+IUPAC_GOLD_IE = ('Wikipedia · energía de ionización', 'https://es.wikipedia.org/wiki/Energ%C3%ADa_de_ionizaci%C3%B3n')
+IUPAC_GOLD_CONC = ('Wikipedia · concentración molar', 'https://es.wikipedia.org/wiki/Concentraci%C3%B3n_molar')
+WIKI_CONC = ('Wikipedia · concentración', 'https://es.wikipedia.org/wiki/Concentraci%C3%B3n')
+
+G.append(dict(slug='tipos-de-enlace-quimico', icono='🔗', min=8,
+ titulo='Tipos de enlace químico: iónico, covalente y metálico',
+ desc='Qué es un enlace químico, en qué se diferencian el enlace iónico, el covalente y el metálico, cómo saber cuál se forma con la electronegatividad y qué propiedades tiene cada sustancia.',
+ cuerpo='''
+<p>Los átomos se unen porque juntos son más estables que por separado. La forma en que comparten o se ceden los electrones de su última capa decide el tipo de enlace, y el tipo de enlace explica por qué la sal se disuelve en agua, por qué el cobre conduce la electricidad o por qué el agua es líquida a temperatura ambiente.</p>
+<h2>La idea clave: los electrones de valencia</h2>
+<p>Solo participan en los enlaces los electrones de la capa más externa, los <strong>electrones de valencia</strong>. Muchos átomos tienden a quedarse con ocho electrones en esa capa, como los gases nobles: es la <strong>regla del octeto</strong>. Es una regla orientativa con excepciones (el hidrógeno se queda con dos y el boro, en el BF<sub>3</sub>, con seis), pero sirve para la mayoría de los ejercicios.</p>
+<h2>Enlace iónico: un átomo cede y otro acepta</h2>
+<p>Se forma entre un <strong>metal</strong>, que pierde electrones con facilidad, y un <strong>no metal</strong>, que los gana. El sodio cede su único electrón de valencia y queda como Na<sup>+</sup>; el cloro lo acepta y queda como Cl<sup>−</sup>. Los iones de carga opuesta se atraen y se ordenan en una red cristalina, como la del <a href="/moleculas/cloruro-de-sodio/">cloruro de sodio</a>.</p>
+<p>En un compuesto iónico no hay moléculas sueltas: la fórmula NaCl solo indica la proporción 1:1 entre iones.</p>
+<h2>Enlace covalente: los átomos comparten</h2>
+<p>Se forma entre <strong>no metales</strong>, que tienen una tendencia parecida a ganar electrones. En lugar de cederlos, comparten pares de electrones. En la <a href="/moleculas/agua/">molécula de agua</a>, el oxígeno comparte un par con cada hidrógeno.</p>
+<ul><li><strong>Simple, doble o triple:</strong> según se compartan uno, dos o tres pares. El <a href="/moleculas/metano/">metano</a> tiene enlaces simples; el <a href="/moleculas/etileno/">etileno</a>, uno doble; el <a href="/moleculas/acetileno/">acetileno</a>, uno triple.</li>
+<li><strong>Apolar o polar:</strong> si los dos átomos atraen los electrones igual, el par queda en el centro (enlace apolar, como en el O<sub>2</sub>). Si uno atrae más, el par se desplaza hacia él y aparecen cargas parciales (enlace polar, como el O–H del agua).</li></ul>
+<h2>Enlace metálico: un mar de electrones</h2>
+<p>Se da entre átomos de <strong>metales</strong>. Cada átomo suelta sus electrones de valencia, que quedan libres moviéndose entre todos los cationes. Ese «mar de electrones» mantiene unida la red y explica por qué los metales conducen la electricidad y el calor, tienen brillo y se pueden doblar sin romperse.</p>
+<h2>Cómo saber qué enlace se forma: la electronegatividad</h2>
+<p>La <strong>electronegatividad</strong> mide cuánto atrae un átomo los electrones de un enlace. En la escala de Pauling, el más electronegativo es el flúor (3,98) y de los menos, el cesio (0,79). La diferencia entre los dos átomos da una pista del tipo de enlace:</p>
+<table class="tabla"><thead><tr><th>Diferencia de electronegatividad</th><th>Tipo de enlace (orientativo)</th><th>Ejemplo</th></tr></thead><tbody>
+<tr><td>Menor de 0,4</td><td>Covalente apolar</td><td>H–H (0) · C–H (0,35)</td></tr>
+<tr><td>Entre 0,4 y 1,7</td><td>Covalente polar</td><td>O–H (1,24) · H–Cl (0,96)</td></tr>
+<tr><td>Mayor de 1,7</td><td>Iónico</td><td>Na–Cl (2,23) · Na–F (3,05)</td></tr>
+</tbody></table>
+<p>Los límites no son exactos: el paso de covalente a iónico es gradual. Si en el examen te piden razonarlo, basta con decir que cuanto mayor es la diferencia, más carácter iónico tiene el enlace. Los valores de cada elemento están en su ficha de la <a href="/">tabla periódica interactiva</a>.</p>
+<h2>Propiedades según el tipo de enlace</h2>
+<table class="tabla"><thead><tr><th></th><th>Iónicas</th><th>Covalentes moleculares</th><th>Metálicas</th></tr></thead><tbody>
+<tr><td>Ejemplo</td><td>NaCl, CaO</td><td>H<sub>2</sub>O, CO<sub>2</sub>, CH<sub>4</sub></td><td>Fe, Cu, Al</td></tr>
+<tr><td>Estado a 25 °C</td><td>Sólidos</td><td>Gases, líquidos o sólidos blandos</td><td>Sólidos (salvo el mercurio)</td></tr>
+<tr><td>Puntos de fusión</td><td>Altos</td><td>Bajos</td><td>Variables, en general altos</td></tr>
+<tr><td>Conductividad</td><td>Solo fundidos o disueltos</td><td>Casi nula</td><td>Buena en sólido</td></tr>
+<tr><td>Solubilidad en agua</td><td>Muchas se disuelven</td><td>Las polares sí, las apolares no</td><td>No se disuelven</td></tr>
+</tbody></table>
+<p>Hay un cuarto grupo que conviene conocer: los <strong>sólidos covalentes</strong> como el diamante o el cuarzo, en los que todos los átomos están unidos por enlaces covalentes formando una red gigante. Son durísimos y tienen puntos de fusión altísimos.</p>
+<h2>Errores típicos en los exámenes</h2>
+<ul><li>Decir que el NaCl está formado por «moléculas». Es una red de iones.</li>
+<li>Confundir un enlace polar con una molécula polar: el CO<sub>2</sub> tiene enlaces polares, pero es una <a href="/moleculas/dioxido-de-carbono/">molécula lineal</a> y los dos efectos se anulan. Lo explicamos en la guía de <a href="/guias/geometria-molecular/">geometría molecular</a>.</li>
+<li>Pensar que todos los compuestos con metal son iónicos: hay excepciones con bastante carácter covalente, como el cloruro de berilio.</li></ul>
+''', fuentes=[WIKI_ENLACE, IUPAC_GOLD_EN, PUBCHEM_TP]))
+
+G.append(dict(slug='propiedades-periodicas', icono='📈', min=8,
+ titulo='Propiedades periódicas: radio atómico, energía de ionización y electronegatividad',
+ desc='Cómo cambian el radio atómico, la energía de ionización, la afinidad electrónica, la electronegatividad y el carácter metálico a lo largo de la tabla periódica, y por qué.',
+ cuerpo='''
+<p>Muchas propiedades de los elementos cambian de forma regular al recorrer la tabla periódica. No hace falta memorizarlas una a una: todas se explican con dos ideas sencillas.</p>
+<h2>Las dos ideas que lo explican todo</h2>
+<ol><li><strong>Al bajar en un grupo</strong>, cada período añade una capa de electrones nueva. Los electrones externos están cada vez más lejos del núcleo y más «tapados» por las capas interiores (efecto pantalla), así que el núcleo los atrae menos.</li>
+<li><strong>Al avanzar en un período</strong> (hacia la derecha), el número de capas no cambia, pero el núcleo tiene cada vez más protones. La carga nuclear efectiva aumenta y los electrones externos están más sujetos.</li></ol>
+<h2>Radio atómico</h2>
+<p>Es, aproximadamente, la distancia entre el núcleo y los electrones más externos.</p>
+<ul><li><strong>Aumenta al bajar en un grupo</strong>, porque hay más capas.</li>
+<li><strong>Disminuye hacia la derecha en un período</strong>, porque el núcleo atrae con más fuerza a una nube que sigue teniendo las mismas capas.</li></ul>
+<p>Por eso los átomos más grandes están abajo a la izquierda (cesio, francio) y los más pequeños arriba a la derecha (helio, flúor). Los iones siguen otra regla: un catión es más pequeño que su átomo (pierde electrones) y un anión es más grande (gana electrones).</p>
+<h2>Energía de ionización</h2>
+<p>Es la energía necesaria para arrancar el electrón más externo de un átomo en estado gaseoso. Cuanto más sujeto está el electrón, más energía hace falta.</p>
+<ul><li><strong>Disminuye al bajar en un grupo</strong>: el electrón está más lejos.</li>
+<li><strong>Aumenta hacia la derecha</strong>: el electrón está más sujeto.</li></ul>
+<p>El helio tiene la mayor de todas (unos 2372 kJ/mol) y los metales alcalinos, las más bajas: por eso forman cationes con tanta facilidad. Hay pequeñas irregularidades que suelen caer en bachillerato, como que el oxígeno tenga una energía de ionización algo menor que el nitrógeno: en el oxígeno, el electrón que se arranca está emparejado en un orbital p y la repulsión entre los dos lo hace más fácil de quitar.</p>
+<h2>Afinidad electrónica</h2>
+<p>Es la energía que se intercambia cuando un átomo gaseoso gana un electrón. De forma general, los halógenos son los que más energía liberan al captar un electrón, porque así completan su octeto. La tendencia es menos regular que la de las demás propiedades, así que en los exámenes suele bastar con la idea general: aumenta (en valor absoluto) hacia la derecha y hacia arriba, con excepciones.</p>
+<h2>Electronegatividad</h2>
+<p>Mide cuánto atrae un átomo los electrones de un enlace. Sigue la misma tendencia que la energía de ionización:</p>
+<ul><li><strong>Disminuye al bajar en un grupo.</strong></li>
+<li><strong>Aumenta hacia la derecha en un período</strong> (sin contar los gases nobles, que casi no forman enlaces).</li></ul>
+<p>El flúor es el elemento más electronegativo (3,98 en la escala de Pauling), seguido del oxígeno (3,44). La diferencia de electronegatividad entre dos átomos indica qué tipo de enlace forman, como explicamos en la guía de <a href="/guias/tipos-de-enlace-quimico/">tipos de enlace químico</a>.</p>
+<h2>Carácter metálico</h2>
+<p>Es la tendencia a perder electrones y formar cationes. Es la propiedad «contraria» a la electronegatividad: <strong>aumenta al bajar en un grupo y hacia la izquierda</strong>. Por eso los metales ocupan la mayor parte de la tabla, los no metales están arriba a la derecha y los semimetales (boro, silicio, germanio, arsénico…) forman la frontera diagonal entre ambos.</p>
+<h2>Resumen en una tabla</h2>
+<table class="tabla"><thead><tr><th>Propiedad</th><th>Al bajar en un grupo</th><th>Hacia la derecha en un período</th></tr></thead><tbody>
+<tr><td>Radio atómico</td><td>Aumenta ↑</td><td>Disminuye ↓</td></tr>
+<tr><td>Energía de ionización</td><td>Disminuye ↓</td><td>Aumenta ↑</td></tr>
+<tr><td>Afinidad electrónica (en valor absoluto)</td><td>Disminuye ↓ (con excepciones)</td><td>Aumenta ↑ (con excepciones)</td></tr>
+<tr><td>Electronegatividad</td><td>Disminuye ↓</td><td>Aumenta ↑</td></tr>
+<tr><td>Carácter metálico</td><td>Aumenta ↑</td><td>Disminuye ↓</td></tr>
+</tbody></table>
+<h2>Ejemplo de examen</h2>
+<p><strong>Ordena de menor a mayor radio: Na, Mg, K.</strong> El sodio y el magnesio están en el período 3; el magnesio está más a la derecha, así que es más pequeño. El potasio está debajo del sodio y tiene una capa más. Orden: <strong>Mg &lt; Na &lt; K</strong>.</p>
+<p><strong>¿Quién tiene mayor energía de ionización, el flúor o el yodo?</strong> Los dos son halógenos, pero el flúor está arriba: su electrón externo está más cerca del núcleo y más sujeto. La tiene mayor el <strong>flúor</strong>.</p>
+<p>Puedes comprobar los radios y las electronegatividades de cada elemento abriendo su ficha en la <a href="/">tabla periódica interactiva</a>, y repasar el origen de estas tendencias en la guía de <a href="/guias/como-leer-la-tabla-periodica/">cómo leer la tabla periódica</a>.</p>
+''', fuentes=[WIKI_PERIOD, IUPAC_GOLD_IE, IUPAC_GOLD_EN, RSC]))
+
+G.append(dict(slug='molaridad-y-concentracion', icono='🧪', min=7,
+ titulo='Molaridad y concentración de disoluciones, con ejemplos resueltos',
+ desc='Qué es la molaridad, cómo se calcula, cómo preparar una disolución y cómo hacer diluciones, además de otras formas de expresar la concentración: g/L, % en masa y molalidad.',
+ cuerpo='''
+<p>Una disolución es una mezcla homogénea de un <strong>soluto</strong> (lo que se disuelve, como la sal) en un <strong>disolvente</strong> (normalmente agua). La concentración dice cuánto soluto hay en una cantidad de disolución, y la forma más usada en química es la molaridad.</p>
+<h2>Qué es la molaridad</h2>
+<p>La <strong>molaridad (M)</strong> es el número de moles de soluto por cada litro de disolución:</p>
+<p style="text-align:center;font-size:1.15em"><strong>M = n / V</strong> &nbsp;&nbsp;(n en moles, V en litros de disolución)</p>
+<p>Su unidad es mol/L, que también se escribe «M». Una disolución 0,5 M de NaCl tiene 0,5 moles de NaCl en cada litro. Fíjate en que el volumen es el de la <strong>disolución</strong> completa, no el del agua que añades.</p>
+<h2>Ejemplo 1: calcular la molaridad</h2>
+<p><strong>Se disuelven 5,85 g de NaCl en agua hasta tener 250 mL de disolución. ¿Cuál es la molaridad?</strong></p>
+<ol><li>Masa molar del NaCl: 22,99 + 35,45 = 58,44 g/mol (puedes comprobarla con la <a href="/herramientas/masa-molar/">calculadora de masa molar</a>).</li>
+<li>Moles: n = 5,85 / 58,44 ≈ 0,100 mol.</li>
+<li>Volumen en litros: 250 mL = 0,250 L.</li>
+<li>Molaridad: M = 0,100 / 0,250 = <strong>0,40 M</strong>.</li></ol>
+<h2>Ejemplo 2: preparar una disolución</h2>
+<p><strong>¿Cuántos gramos de NaOH hacen falta para preparar 500 mL de disolución 0,1 M?</strong></p>
+<ol><li>Moles necesarios: n = M · V = 0,1 · 0,500 = 0,050 mol.</li>
+<li>Masa molar del NaOH: 22,99 + 16,00 + 1,008 ≈ 40,00 g/mol.</li>
+<li>Masa: m = n · M = 0,050 · 40,00 = <strong>2,00 g</strong>.</li></ol>
+<p>En el laboratorio se pesan los 2,00 g, se disuelven en un poco de agua, se pasan a un matraz aforado de 500 mL y se completa con agua hasta la marca.</p>
+<h2>Diluciones: C<sub>1</sub>·V<sub>1</sub> = C<sub>2</sub>·V<sub>2</sub></h2>
+<p>Al añadir agua, el número de moles de soluto no cambia; solo aumenta el volumen. Por eso se cumple que la concentración por el volumen antes es igual que después.</p>
+<p><strong>Si tomas 50 mL de HCl 2 M y añades agua hasta 250 mL, ¿qué concentración queda?</strong> C<sub>2</sub> = (2 · 50) / 250 = <strong>0,4 M</strong>. Puedes usar los volúmenes en mL siempre que uses la misma unidad en los dos lados.</p>
+<h2>Ejemplo 3: de % en masa y densidad a molaridad</h2>
+<p><strong>El ácido clorhídrico comercial tiene un 37 % en masa de HCl y una densidad de 1,19 g/mL. ¿Cuál es su molaridad?</strong></p>
+<ol><li>Tomamos 1 L de disolución: su masa es 1000 mL · 1,19 g/mL = 1190 g.</li>
+<li>El 37 % es HCl: 1190 · 0,37 ≈ 440 g de HCl.</li>
+<li>Moles: 440 / 36,46 ≈ 12,1 mol.</li>
+<li>Como era 1 L, la molaridad es <strong>≈ 12,1 M</strong>.</li></ol>
+<p>Este tipo de ejercicio cae mucho en bachillerato: el truco es suponer siempre <strong>1 litro</strong> de disolución.</p>
+<h2>Otras formas de expresar la concentración</h2>
+<table class="tabla"><thead><tr><th>Forma</th><th>Fórmula</th><th>Cuándo se usa</th></tr></thead><tbody>
+<tr><td>Gramos por litro (g/L)</td><td>masa de soluto (g) / volumen de disolución (L)</td><td>Etiquetas, análisis de aguas</td></tr>
+<tr><td>% en masa</td><td>(masa de soluto / masa de disolución) · 100</td><td>Reactivos comerciales</td></tr>
+<tr><td>% en volumen</td><td>(volumen de soluto / volumen de disolución) · 100</td><td>Grado alcohólico de las bebidas</td></tr>
+<tr><td>Molaridad (M)</td><td>moles de soluto / litros de disolución</td><td>Laboratorio y reacciones</td></tr>
+<tr><td>Molalidad (m)</td><td>moles de soluto / kg de disolvente</td><td>Cuando cambia la temperatura, porque no depende del volumen</td></tr>
+<tr><td>Fracción molar (χ)</td><td>moles de un componente / moles totales</td><td>Mezclas de gases y presiones de vapor</td></tr>
+</tbody></table>
+<h2>Errores típicos</h2>
+<ul><li>Usar los mL directamente en M = n/V: el volumen va en <strong>litros</strong>.</li>
+<li>Usar el volumen de agua en lugar del volumen total de disolución.</li>
+<li>Confundir molaridad (por litro de disolución) con molalidad (por kilo de disolvente).</li></ul>
+<p>Si necesitas repasar cómo pasar de gramos a moles, lo tienes en la guía de <a href="/guias/masa-molar-y-mol/">masa molar y mol</a>.</p>
+''', fuentes=[IUPAC_GOLD_CONC, WIKI_CONC, BIPM_MOL]))

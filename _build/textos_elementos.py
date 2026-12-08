@@ -147,3 +147,77 @@ el('U', 'El elemento natural más pesado en cantidades apreciables y el combusti
   'Lo identificó Martin Heinrich Klaproth en 1789 y lo nombró en honor al planeta Urano, descubierto pocos años antes.'],
  ['Combustible nuclear', 'Datación de rocas', 'Antiguamente, esmaltes y vidrios de color', 'Investigación'],
  'Henri Becquerel descubrió la radiactividad en 1896 al ver que unas sales de uranio velaban placas fotográficas guardadas en un cajón.')
+
+# ---------- Tanda 1 del plan de contenido (diciembre de 2026) ----------
+el('Be', 'Un metal muy ligero y rígido que deja pasar los rayos X casi como si no estuviera: por eso forma las ventanas de los tubos de rayos X.',
+ ['Es el primer alcalinotérreo (grupo 2). Tiene dos electrones de valencia en el orbital 2s, pero su átomo es tan pequeño que los retiene con fuerza; por eso muchos de sus compuestos, como el BeCl<sub>2</sub>, tienen bastante carácter covalente en lugar de ser iónicos puros.',
+  'Es muy poco denso (menos que el aluminio) y a la vez muy rígido, una combinación rara que lo hace valioso en piezas de satélites y telescopios. Los espejos del telescopio espacial James Webb son de berilio recubierto de una fina capa de oro.',
+  'Aparece en el mineral berilo, cuyas variedades verde y azul son las esmeraldas y las aguamarinas. Su polvo es tóxico si se inhala y puede causar una enfermedad pulmonar llamada beriliosis, por lo que se trabaja con medidas de protección.'],
+ ['Ventanas de tubos de rayos X y detectores', 'Aleaciones de cobre-berilio para muelles y herramientas que no producen chispas', 'Espejos y estructuras de telescopios y satélites', 'Componentes de electrónica que deben disipar calor'],
+ 'Durante años se llamó «glucinio» porque sus sales tienen sabor dulce, algo que hoy nadie debe comprobar: son tóxicas.')
+el('B', 'Un metaloide con solo tres electrones de valencia que no cumple la regla del octeto y está en el vidrio de cocina que aguanta el horno.',
+ ['Está en el grupo 13, justo en la frontera entre metales y no metales. El boro puro es un sólido negro y muy duro que conduce mal la electricidad a temperatura ambiente, como un semiconductor.',
+  'Con solo tres electrones de valencia, en compuestos como el trifluoruro de boro (BF<sub>3</sub>) se queda con seis electrones a su alrededor en lugar de ocho. Ese «hueco» le hace aceptar pares de electrones de otras moléculas: es un ejemplo clásico de ácido de Lewis.',
+  'El isótopo boro-10 absorbe muy bien los neutrones, por eso se usa en las barras de control de los reactores nucleares. Además, las plantas lo necesitan en pequeñas cantidades para crecer.'],
+ ['Vidrio de borosilicato, resistente a los cambios bruscos de temperatura', 'Imanes de neodimio-hierro-boro de motores y auriculares', 'Ácido bórico y bórax en detergentes, antisépticos y esmaltes', 'Control de reactores nucleares'],
+ 'Sus compuestos tiñen la llama de verde intenso: es uno de los colores de los fuegos artificiales.')
+el('Ne', 'El gas noble de los rótulos luminosos: dentro de un tubo con descarga eléctrica brilla con un rojo anaranjado inconfundible.',
+ ['Su configuración 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> tiene las dos primeras capas completamente llenas. Por eso es extremadamente estable y no se le conoce ningún compuesto estable: es uno de los elementos menos reactivos de la tabla.',
+  'En el aire hay muy poco, unas 18 partes por millón. Se obtiene destilando aire líquido, igual que el oxígeno, el nitrógeno y el argón.',
+  'Cuando una corriente eléctrica atraviesa neón a baja presión, sus electrones se excitan y al volver a su estado normal emiten luz de colores muy concretos. Ese espectro de líneas es la «huella» del elemento. Los rótulos de «neón» de otros colores usan en realidad otros gases o tubos pintados por dentro.'],
+ ['Rótulos y letreros luminosos', 'Láseres de helio-neón', 'Refrigerante criogénico (neón líquido)', 'Indicadores y tubos de alta tensión'],
+ 'Es uno de los elementos más abundantes del universo, pero en la Tierra es escaso: como no forma compuestos, no quedó atrapado en las rocas y se escapó al espacio cuando se formó el planeta.')
+el('Ar', 'El gas que respiras sin notarlo: casi un 1 % del aire es argón, más que todo el dióxido de carbono de la atmósfera.',
+ ['Es un gas noble con la capa externa completa (3s<sup>2</sup> 3p<sup>6</sup>), así que casi no reacciona. Es el tercer gas más abundante del aire, por detrás del nitrógeno y el oxígeno, con alrededor del 0,93 %.',
+  'Casi todo ese argón procede de la desintegración radiactiva del potasio-40 de las rocas a lo largo de miles de millones de años. Midiendo la proporción entre ambos se puede calcular la edad de algunas rocas (datación potasio-argón).',
+  'Al ser inerte y más barato que el helio, se usa para crear atmósferas protectoras: impide que el oxígeno del aire reaccione con un metal fundido o con el filamento caliente de una bombilla.'],
+ ['Gas de protección en soldadura (TIG y MIG)', 'Relleno de bombillas incandescentes', 'Cámara aislante de ventanas de doble acristalamiento', 'Atmósfera inerte en la fabricación de semiconductores'],
+ 'Como es más denso que el aire, algunos bodegueros lo usan para cubrir el vino de las barricas y botellas abiertas: forma una capa que impide que el oxígeno lo estropee.')
+el('Ti', 'Tan resistente como muchos aceros pero casi la mitad de denso, y además el cuerpo humano lo tolera: es el metal de las prótesis y los implantes dentales.',
+ ['Es un metal de transición del grupo 4. Su gran ventaja es la relación entre resistencia y peso, por eso se usa en aviones, cohetes y bicicletas de alta gama.',
+  'Al aire se cubre enseguida de una capa finísima de dióxido de titanio que lo protege de la corrosión, incluso en agua de mar. Esa misma capa lo hace biocompatible: el hueso crece pegado a él sin rechazo.',
+  'La mayor parte del titanio no se usa como metal, sino como dióxido de titanio (TiO<sub>2</sub>), un pigmento blanco muy cubriente que está en pinturas, papel, plásticos y cremas solares. Obtener el metal puro es caro porque requiere un proceso en varias etapas (el proceso Kroll).'],
+ ['Aeronáutica y estructuras ligeras', 'Prótesis de cadera e implantes dentales', 'Pigmento blanco TiO<sub>2</sub> en pinturas y cremas solares', 'Monturas de gafas, relojes y material deportivo'],
+ 'El Museo Guggenheim de Bilbao está recubierto por unas 33 000 placas de titanio de medio milímetro de grosor.')
+el('Cr', 'El metal que hace inoxidable al acero y el que da su color tanto al rubí rojo como a la esmeralda verde.',
+ ['Es un metal de transición del grupo 6, duro, brillante y gris acerado. Es famoso en clase porque su configuración electrónica es una excepción: es [Ar] 3d<sup>5</sup> 4s<sup>1</sup> y no 3d<sup>4</sup> 4s<sup>2</sup>, ya que tener los cinco orbitales d semillenos es más estable.',
+  'Un acero con al menos un 10,5 % de cromo se vuelve inoxidable: el cromo forma en la superficie una capa invisible de óxido que se regenera sola si se raya y frena la corrosión.',
+  'Sus compuestos tienen colores muy variados: rojos, naranjas, amarillos, verdes y violetas. Hay que distinguir sus formas: el cromo(III) es un nutriente en trazas, mientras que el cromo(VI) es tóxico y cancerígeno.'],
+ ['Acero inoxidable', 'Cromado de grifos y piezas de coche', 'Pigmentos como el amarillo de cromo', 'Curtido del cuero'],
+ 'El color de los autobuses escolares de Estados Unidos se bautizó en 1939 como «National School Bus Chrome» por el pigmento amarillo de cromo con el que se pintaban.')
+el('Mn', 'Casi todo el manganeso acaba dentro del acero, pero también está en las pilas alcalinas y en el corazón de la fotosíntesis.',
+ ['Es un metal de transición del grupo 7, duro y quebradizo. Puede presentar muchos estados de oxidación, desde +2 hasta +7, y cada uno tiene un color: el permanganato (MnO<sub>4</sub><sup>−</sup>, +7) es de un violeta intenso.',
+  'Alrededor del 90 % se usa en siderurgia: elimina el oxígeno y el azufre del hierro fundido y hace el acero más duro y resistente al desgaste.',
+  'Es esencial para los seres vivos. En las plantas, un grupo de cuatro átomos de manganeso y uno de calcio es el que rompe las moléculas de agua durante la fotosíntesis y libera el oxígeno que respiramos.'],
+ ['Fabricación de acero', 'Dióxido de manganeso en pilas alcalinas', 'Permanganato de potasio como oxidante y desinfectante', 'Fertilizantes y piensos'],
+ 'El fondo de los océanos está salpicado de «nódulos» del tamaño de una patata ricos en manganeso, que crecen unos pocos milímetros cada millón de años.')
+el('Co', 'El responsable del azul del vidrio y la porcelana desde la Antigüedad y una pieza importante de muchas baterías de iones de litio.',
+ ['Es un metal de transición del grupo 9, duro y de color gris azulado. Junto con el hierro y el níquel, es uno de los pocos elementos ferromagnéticos a temperatura ambiente: puede imantarse de forma permanente.',
+  'El óxido de cobalto en los cátodos de las baterías de iones de litio ayuda a almacenar mucha energía en poco espacio. Su extracción se concentra en pocos países, lo que la ha convertido en una materia prima estratégica.',
+  'Es imprescindible para nosotros en pequeñísimas cantidades: está en el centro de la vitamina B<sub>12</sub>. Su isótopo radiactivo cobalto-60 se usa en radioterapia y para esterilizar material médico.'],
+ ['Cátodos de baterías de iones de litio', 'Superaleaciones para turbinas de avión', 'Pigmento azul en vidrio y cerámica', 'Imanes permanentes y radioterapia (cobalto-60)'],
+ 'El cloruro de cobalto es azul cuando está seco y rosa cuando absorbe agua. Por eso se usó durante décadas como indicador de humedad en las bolsitas de gel de sílice.')
+el('Ni', 'Un metal resistente a la corrosión que está en el acero inoxidable, en las monedas de euro y en muchas baterías.',
+ ['Es un metal de transición del grupo 10, plateado y ferromagnético. Se cree que el núcleo de la Tierra está formado sobre todo por una aleación de hierro y níquel.',
+  'Cerca de dos tercios del níquel se destina al acero inoxidable, donde aporta resistencia a la corrosión y facilidad para darle forma. También se usa en baterías recargables de níquel-hidruro metálico y en cátodos de baterías de coches eléctricos.',
+  'Es un buen catalizador: en la industria alimentaria se usa níquel finamente dividido para añadir hidrógeno a aceites vegetales. Es también una causa frecuente de alergia de contacto en bisutería y botones metálicos.'],
+ ['Acero inoxidable', 'Monedas, como las de 1 y 2 euros', 'Baterías recargables', 'Niquelado y catalizadores de hidrogenación'],
+ 'La moneda de 5 centavos de Estados Unidos se llama «nickel», aunque en realidad lleva un 75 % de cobre y solo un 25 % de níquel.')
+el('Sn', 'El metal que, mezclado con cobre, dio nombre a toda una época: sin estaño no habría habido Edad del Bronce.',
+ ['Está en el grupo 14, debajo del silicio y el germanio. Es un metal blando y de bajo punto de fusión (unos 232 °C), con estados de oxidación +2 y +4.',
+  'Tiene dos formas sólidas: el estaño blanco, metálico y maleable, y el estaño gris, frágil. Por debajo de unos 13 °C el blanco puede transformarse muy lentamente en gris y desmoronarse; a este fenómeno se le llamó «peste del estaño».',
+  'Al doblar una barra de estaño se oye un crujido característico, el «grito del estaño», producido por el roce de sus cristales al deformarse.'],
+ ['Soldaduras de electrónica', 'Hojalata de las latas de conserva (acero recubierto de estaño)', 'Bronce, peltre y aleaciones', 'Fabricación de vidrio plano sobre estaño fundido'],
+ 'Su símbolo, Sn, viene del latín <em>stannum</em>.')
+el('Pt', 'Un metal noble más escaso que el oro que limpia los gases de los coches y sirvió durante más de un siglo para definir el kilogramo.',
+ ['Es un metal de transición del grupo 10, muy denso (unos 21,4 g/cm³) y casi inalterable: no se oxida al aire y solo lo disuelve el agua regia, una mezcla de ácido nítrico y clorhídrico.',
+  'Su gran uso es como catalizador: acelera reacciones sin gastarse. En los catalizadores de los coches convierte el monóxido de carbono y los hidrocarburos en dióxido de carbono y agua. También es clave en las pilas de combustible y en la industria química.',
+  'Un compuesto de platino, el cisplatino, es uno de los fármacos de quimioterapia más usados contra varios tipos de cáncer.'],
+ ['Catalizadores de automóviles', 'Joyería', 'Electrodos, sensores y pilas de combustible', 'Medicamentos contra el cáncer (cisplatino)'],
+ 'El kilogramo patrón internacional, que definió el kilo de 1889 a 2019, era un pequeño cilindro de un 90 % de platino y un 10 % de iridio guardado cerca de París.')
+el('I', 'Un halógeno que es sólido, de color negro violáceo, y que el cuerpo necesita para fabricar las hormonas de la tiroides.',
+ ['Está en el grupo 17, con los halógenos. A diferencia del flúor y el cloro, que son gases, el yodo es un sólido brillante que al calentarse pasa con facilidad a vapor violeta (sublima). De ese color viene su nombre, del griego <em>iodes</em>, «violeta».',
+  'Es el elemento más pesado que necesita el cuerpo humano: la glándula tiroides lo usa para fabricar la tiroxina, una hormona que regula el metabolismo. Por eso se añade yodo a la sal de mesa en muchos países.',
+  'Con el almidón forma un complejo de color azul oscuro casi negro, una prueba muy usada en el laboratorio escolar para detectar almidón en los alimentos.'],
+ ['Sal yodada', 'Antisépticos como la povidona yodada', 'Contrastes para radiografías', 'Medicina nuclear (yodo-131)'],
+ 'Las algas marinas concentran el yodo del agua de mar muchísimas veces. Durante buena parte del siglo XIX fueron la principal fuente de yodo del mundo.')
