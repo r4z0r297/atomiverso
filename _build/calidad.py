@@ -98,6 +98,25 @@ for raiz, _, fs in os.walk('.'):
         if f.lower().endswith('.pdf'): aviso('pdf', f'hay un PDF dentro de la web ({os.path.join(raiz, f)})')
 if 'kitestudiante.es' in SITE['email'] and SITE['email'].startswith('contacto@'): aviso('config', f'revisa que el correo {SITE["email"]} exista de verdad')
 
+# ---------- Preparación para la revisión de AdSense ----------
+for req in ('sobre', 'contacto', 'fuentes', 'aviso-legal', 'privacidad', 'cookies'):
+    if not os.path.exists(f'{req}/index.html'): err('adsense-revision', f'falta la página /{req}/ (AdSense valora quién está detrás y cómo contactar)')
+pie = open('index.html', encoding='utf-8').read()
+for req in ('/sobre/', '/contacto/', '/aviso-legal/', '/privacidad/', '/cookies/'):
+    if f'href="{req}"' not in pie: err('adsense-revision', f'el pie de página no enlaza a {req}')
+rob = open('robots.txt', encoding='utf-8').read()
+if re.search(r'(?im)^disallow:\s*/\s*$', rob): err('adsense-revision', 'robots.txt bloquea todo el sitio: Google no podría revisarlo')
+if 'sitemap:' not in rob.lower(): aviso('adsense-revision', 'robots.txt no indica el sitemap')
+contenido = [p for p in paginas if re.match(r'(elementos|guias|moleculas|herramientas)[\\/][^\\/]+[\\/]index\.html$', p)]
+if len(contenido) < 80: aviso('adsense-revision', f'solo hay {len(contenido)} páginas de contenido; para pedir AdSense conviene tener 80 o más')
+sin_autor = [p for p in paginas if p.startswith(('elementos', 'guias')) and '"Article"' in open(p, encoding='utf-8').read() and '"author"' not in open(p, encoding='utf-8').read()]
+if sin_autor: err('adsense-revision', f'{len(sin_autor)} artículos sin autor en los datos estructurados')
+if PUBLICAR:
+    dom = urlparse(SITE['domain']).netloc
+    if os.path.exists('CNAME') and open('CNAME', encoding='utf-8').read().strip() != dom: err('dominio', 'el archivo CNAME no coincide con el dominio de config.py: vuelve a ejecutar build.py')
+    if dom.split('.')[-2:] != SITE['email'].split('@')[-1].split('.')[-2:]: aviso('dominio', f'el correo {SITE["email"]} no es del dominio {dom}: asegúrate de que existe y lo revisas')
+print(f'Páginas de contenido: {len(contenido)}')
+
 if '--externos' in sys.argv:
     def comprobar(u):
         for metodo in ('HEAD', 'GET'):

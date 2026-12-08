@@ -57,19 +57,37 @@ Tarda entre unos minutos y 24 horas. Cuando funcione, vuelve a **Settings → Pa
 ## 7. Date de alta en Google Search Console
 
 1. Entra en search.google.com/search-console y añade tu dominio.
-2. Verifícalo con el registro TXT que te indique.
+2. Verifícalo con el registro TXT que te indique (en el panel del dominio). También puedes usar la etiqueta HTML: copia su código en `search_console='…'` en `config.py`, regenera y sube.
 3. En **Sitemaps**, envía `https://tu-dominio/sitemap.xml`.
+4. En **Inspección de URLs**, pide la indexación de la portada, `/elementos/`, `/guias/` y de 5 o 6 guías.
 
-## 8. Activar la monetización (solo AdSense)
+## 8. AdSense: cómo pasar la revisión a la primera
 
-Elementa es una web **informativa**: se financia solo con anuncios de AdSense. No tiene tienda, ni enlaces de afiliado, ni donaciones. El control de calidad bloquea la publicación si aparece algún enlace de compra.
+Elementa es una web **informativa**: se financia solo con anuncios de AdSense. No tiene tienda, ni afiliados, ni donaciones (el control de calidad lo impide).
 
-Cuando Google haya indexado la web (unas 2–4 semanas):
-1. En AdSense, añade el sitio con tu cuenta de siempre.
-2. Activa **Privacidad y mensajes → Mensaje del RGPD**: es el aviso de consentimiento certificado que exige la ley en Europa. Sin él, no actives los anuncios.
-3. Pon tu ID en `adsense='ca-pub-…'` en `_build/config.py`. Se añaden solos el script, el archivo `ads.txt`, los textos legales y el botón para cambiar las preferencias de cookies.
-4. Opcional: crea en AdSense dos **bloques de anuncios** («display», adaptables) y pon sus ID en `adsense_bloques`. Si los dejas vacíos, activa los **anuncios automáticos** en AdSense.
-5. `py _build/build.py`, `py _build/calidad.py --externos --publicar` y súbelo con GitHub Desktop.
+### Lo que ya está hecho
+- **Contenido propio y abundante:** más de 100 páginas de contenido (72 fichas, 15 guías, 13 moléculas y 3 herramientas), cada una con más de 300 palabras útiles y fuentes citadas.
+- **Páginas de confianza:** quiénes somos, contacto, fuentes y método, aviso legal, privacidad y cookies, todas enlazadas en el pie.
+- **Autoría:** al rellenar `titular`, las fichas y guías muestran «Escrito y revisado por…» y lo indican en los datos estructurados.
+- **Técnica:** sitemap, robots.txt abierto, web adaptada al móvil, rápida y sin enlaces rotos (lo comprueba `calidad.py`).
+- **Al poner tu ID de AdSense:** se añaden solos el código de AdSense, la etiqueta de verificación del sitio, el `ads.txt` y los textos legales de la publicidad.
+
+### Lo que tienes que hacer tú, en este orden
+1. **Datos reales en `config.py`:** `titular`, `nif`, `domicilio` y un `email` que revises de verdad (mejor uno del propio dominio).
+2. **Publicar y esperar a que Google la indexe.** No pidas AdSense nada más publicar: es lo que provocó el rechazo de AppQuickUtils. Espera hasta que Search Console → **Páginas** muestre la mayoría como indexadas (normalmente 2–4 semanas).
+3. **Pedir la revisión:** en AdSense → **Sitios → Añadir sitio**, escribe tu dominio. Te dará tu ID `ca-pub-…`.
+4. **Pon el ID** en `adsense='ca-pub-…'`, ejecuta `py _build/build.py` y `py _build/calidad.py --externos --publicar` (debe terminar en TODO CORRECTO ✓) y sube los cambios con GitHub Desktop.
+5. **En AdSense, marca la verificación** con el fragmento de código o la etiqueta meta (las dos ya están puestas) y pulsa **Solicitar revisión**.
+6. **Activa el mensaje del RGPD:** AdSense → **Privacidad y mensajes → Europa** → crea y publica el mensaje de consentimiento. Es obligatorio en Europa.
+7. **Espera sin tocar la web a lo loco.** La revisión suele tardar entre unos días y 2–4 semanas. Puedes seguir añadiendo contenido, pero no cambies el dominio ni quites páginas.
+
+### Cuando la aprueben
+- Activa los **anuncios automáticos** en AdSense o crea dos bloques adaptables y pon sus ID en `adsense_bloques`.
+- **Nunca** pinches en tus propios anuncios ni pidas a nadie que lo haga, y no pongas textos del tipo «haz clic en los anuncios»: es motivo de baja de la cuenta.
+- Vigila en Search Console los errores y el rendimiento, y sigue publicando según `_build/PLAN_CONTENIDO.md`.
+
+### Si la rechazan
+Lee el motivo exacto, corrígelo, espera unas semanas a que Google vuelva a rastrear la web y solo entonces vuelve a solicitarla.
 
 ### Hacienda
 Los ingresos de AdSense se declaran en la renta; si son habituales, Hacienda puede exigir darse de alta como autónomo. Consúltalo con una gestoría antes de empezar a vender.

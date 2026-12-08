@@ -22,6 +22,9 @@ SITE = dict(
     },                                       # si los dejas vacíos, se usan los «anuncios automáticos»
 
 
+    # Google Search Console (opcional): el código de la etiqueta «google-site-verification» si verificas con etiqueta HTML.
+    search_console='',
+
     updated='diciembre de 2026',
     updated_iso='2026-12-06',
 )

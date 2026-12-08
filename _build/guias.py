@@ -147,7 +147,7 @@ WIKI_CONC = ('Wikipedia · concentración', 'https://es.wikipedia.org/wiki/Conce
 
 G.append(dict(slug='tipos-de-enlace-quimico', icono='🔗', min=8,
  titulo='Tipos de enlace químico: iónico, covalente y metálico',
- desc='Qué es un enlace químico, en qué se diferencian el enlace iónico, el covalente y el metálico, cómo saber cuál se forma con la electronegatividad y qué propiedades tiene cada sustancia.',
+ desc='Enlace iónico, covalente y metálico: en qué se diferencian, cómo saber cuál se forma con la electronegatividad y qué propiedades da a cada sustancia.',
  cuerpo='''
 <p>Los átomos se unen porque juntos son más estables que por separado. La forma en que comparten o se ceden los electrones de su última capa decide el tipo de enlace, y el tipo de enlace explica por qué la sal se disuelve en agua, por qué el cobre conduce la electricidad o por qué el agua es líquida a temperatura ambiente.</p>
 <h2>La idea clave: los electrones de valencia</h2>
@@ -186,7 +186,7 @@ G.append(dict(slug='tipos-de-enlace-quimico', icono='🔗', min=8,
 
 G.append(dict(slug='propiedades-periodicas', icono='📈', min=8,
  titulo='Propiedades periódicas: radio atómico, energía de ionización y electronegatividad',
- desc='Cómo cambian el radio atómico, la energía de ionización, la afinidad electrónica, la electronegatividad y el carácter metálico a lo largo de la tabla periódica, y por qué.',
+ desc='Cómo cambian el radio atómico, la energía de ionización, la afinidad electrónica, la electronegatividad y el carácter metálico en la tabla, y por qué.',
  cuerpo='''
 <p>Muchas propiedades de los elementos cambian de forma regular al recorrer la tabla periódica. No hace falta memorizarlas una a una: todas se explican con dos ideas sencillas.</p>
 <h2>Las dos ideas que lo explican todo</h2>
@@ -227,7 +227,7 @@ G.append(dict(slug='propiedades-periodicas', icono='📈', min=8,
 
 G.append(dict(slug='molaridad-y-concentracion', icono='🧪', min=7,
  titulo='Molaridad y concentración de disoluciones, con ejemplos resueltos',
- desc='Qué es la molaridad, cómo se calcula, cómo preparar una disolución y cómo hacer diluciones, además de otras formas de expresar la concentración: g/L, % en masa y molalidad.',
+ desc='Qué es la molaridad, cómo se calcula, cómo preparar una disolución y hacer diluciones, y otras formas de concentración: g/L, % en masa y molalidad.',
  cuerpo='''
 <p>Una disolución es una mezcla homogénea de un <strong>soluto</strong> (lo que se disuelve, como la sal) en un <strong>disolvente</strong> (normalmente agua). La concentración dice cuánto soluto hay en una cantidad de disolución, y la forma más usada en química es la molaridad.</p>
 <h2>Qué es la molaridad</h2>
@@ -279,7 +279,7 @@ WIKI_OXOAC = ('Wikipedia · oxoácido', 'https://es.wikipedia.org/wiki/Ox%C3%A1c
 
 G.append(dict(slug='formulacion-inorganica-compuestos-binarios', icono='✏️', min=9,
  titulo='Formulación inorgánica: óxidos, peróxidos, hidruros y sales binarias',
- desc='Cómo formular y nombrar los compuestos binarios según la IUPAC de 2005: óxidos, peróxidos, hidruros, hidrácidos y sales binarias, con la nomenclatura de composición y la de números de oxidación.',
+ desc='Cómo formular y nombrar óxidos, peróxidos, hidruros, hidrácidos y sales binarias según la IUPAC de 2005, con tablas y errores típicos.',
  cuerpo='''
 <p>Los compuestos binarios están formados por <strong>dos elementos</strong>. Son los primeros que se aprenden a formular y la base de todo lo demás. Aquí seguimos las recomendaciones de la IUPAC de 2005, que son las que se usan en ESO y bachillerato.</p>
 <h2>Paso 1: los números de oxidación</h2>
@@ -358,7 +358,7 @@ G.append(dict(slug='formulacion-inorganica-compuestos-binarios', icono='✏️',
 
 G.append(dict(slug='formulacion-hidroxidos-oxoacidos-oxisales', icono='🧾', min=9,
  titulo='Formulación inorgánica: hidróxidos, oxoácidos y oxisales',
- desc='Cómo formular y nombrar hidróxidos, oxoácidos y oxisales (incluidas las sales ácidas), con el método para sacar la fórmula de cualquier oxoácido y tablas de los más usados.',
+ desc='Cómo formular y nombrar hidróxidos, oxoácidos, oxisales y sales ácidas, con el método para sacar la fórmula de cualquier oxoácido y tablas.',
  cuerpo='''
 <p>Los compuestos ternarios tienen <strong>tres elementos</strong>. Parecen difíciles, pero casi todos se forman con unas pocas reglas. Antes de empezar conviene dominar los <a href="/guias/formulacion-inorganica-compuestos-binarios/">compuestos binarios</a> y los números de oxidación.</p>
 <h2>Hidróxidos: metal + grupo OH<sup>−</sup></h2>
@@ -432,7 +432,7 @@ WIKI_PAULI = ('Wikipedia · principio de exclusión de Pauli', 'https://es.wikip
 
 G.append(dict(slug='modelos-atomicos', icono='⚛️', min=8,
  titulo='Modelos atómicos: de Dalton a Schrödinger, explicados',
- desc='Cómo cambió la idea del átomo con los modelos de Dalton, Thomson, Rutherford, Bohr y el modelo cuántico: qué experimento llevó a cada uno, qué explicaba y en qué fallaba.',
+ desc='Los modelos atómicos de Dalton, Thomson, Rutherford, Bohr y el cuántico: qué experimento llevó a cada uno, qué explicaba y en qué fallaba.',
  cuerpo='''
 <p>Nadie ha «visto» un átomo como vemos una pelota. Lo que conocemos de él se ha deducido con experimentos, y cada vez que un experimento no encajaba con la idea anterior, hubo que cambiar de modelo. Entender por qué se pasó de uno a otro es lo que más se pregunta en los exámenes.</p>
 <h2>1. Dalton (1808): el átomo como esfera indivisible</h2>
@@ -473,7 +473,7 @@ G.append(dict(slug='modelos-atomicos', icono='⚛️', min=8,
 
 G.append(dict(slug='numeros-cuanticos', icono='🔢', min=7,
  titulo='Números cuánticos: n, l, m y s explicados con ejemplos',
- desc='Qué significan los cuatro números cuánticos, qué valores pueden tomar, cómo se relacionan con los orbitales s, p, d y f y cómo saber si un conjunto de números cuánticos es posible.',
+ desc='Qué significan los números cuánticos n, l, m y s, qué valores toman, cómo se relacionan con los orbitales y cómo saber si un conjunto es posible.',
  cuerpo='''
 <p>En el <a href="/guias/modelos-atomicos/">modelo cuántico</a>, cada electrón de un átomo se describe con cuatro números. Los tres primeros indican en qué orbital está y el cuarto, su espín. Funcionan como una dirección postal: nivel, subnivel, orbital y «sentido de giro».</p>
 <h2>1. Número cuántico principal: n</h2>
@@ -529,7 +529,7 @@ WIKI_PILA = ('Wikipedia · pila Daniell', 'https://es.wikipedia.org/wiki/Pila_Da
 
 G.append(dict(slug='estequiometria-reactivo-limitante', icono='⚗️', min=9,
  titulo='Estequiometría y reactivo limitante: cálculos paso a paso',
- desc='Cómo hacer cálculos estequiométricos con moles, masas y volúmenes de gases, cómo encontrar el reactivo limitante y en exceso y cómo calcular el rendimiento y la pureza, con ejemplos resueltos.',
+ desc='Cálculos estequiométricos paso a paso: cómo encontrar el reactivo limitante y en exceso y calcular el rendimiento y la pureza, con ejemplos resueltos.',
  cuerpo='''
 <p>La estequiometría permite responder a preguntas como «¿cuánto producto obtengo?» o «¿cuánto reactivo necesito?». Todo se basa en una idea: <strong>los coeficientes de una ecuación ajustada indican la proporción en moles</strong> en la que reaccionan y se forman las sustancias.</p>
 <h2>El método en cuatro pasos</h2>
@@ -573,7 +573,7 @@ G.append(dict(slug='estequiometria-reactivo-limitante', icono='⚗️', min=9,
 
 G.append(dict(slug='acidos-y-bases-ph', icono='🍋', min=8,
  titulo='Ácidos y bases: qué es el pH y cómo se calcula',
- desc='Qué son los ácidos y las bases según Arrhenius y Brønsted-Lowry, qué mide el pH, cómo calcular el pH y el pOH de ácidos y bases fuertes y débiles, y el pH de sustancias cotidianas.',
+ desc='Qué son los ácidos y las bases, qué mide el pH y cómo calcular el pH y el pOH de ácidos y bases fuertes y débiles, con ejemplos y el pH de sustancias cotidianas.',
  cuerpo='''
 <p>El limón, el vinagre y el zumo gástrico son ácidos; la lejía, el bicarbonato y el jabón son básicos. El pH es la escala que mide cuánto de ácida o de básica es una disolución.</p>
 <h2>Qué es un ácido y qué es una base</h2>
@@ -618,7 +618,7 @@ G.append(dict(slug='acidos-y-bases-ph', icono='🍋', min=8,
 
 G.append(dict(slug='reacciones-redox', icono='🔋', min=9,
  titulo='Reacciones redox: oxidación, reducción y ajuste por el método del ion-electrón',
- desc='Qué son la oxidación y la reducción, cómo se calculan los números de oxidación, qué son el oxidante y el reductor, cómo se ajusta una reacción redox en medio ácido y cómo funciona una pila.',
+ desc='Oxidación y reducción, números de oxidación, oxidante y reductor, ajuste redox por el método del ion-electrón y cómo funciona una pila, con ejemplos.',
  cuerpo='''
 <p>En una reacción redox, unos átomos <strong>pierden electrones</strong> y otros los <strong>ganan</strong>. Son las reacciones de las pilas y baterías, de la corrosión del hierro, de la combustión y de la respiración de las células.</p>
 <h2>Oxidación y reducción</h2>

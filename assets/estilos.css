@@ -268,3 +268,6 @@ footer .afi{margin-top:20px;font-size:.82rem;border-top:1px solid rgba(255,255,2
 .anuncio{margin:26px 0;padding:10px 0 0;border-top:1px dashed var(--line2);min-height:290px}
 .side .anuncio{min-height:620px;margin:0;border:0}
 .anuncio-etq{display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+
+.firma{margin-top:10px;font-size:.88rem;color:var(--muted)}
+.firma a{font-weight:600}

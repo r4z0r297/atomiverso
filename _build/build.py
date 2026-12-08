@@ -20,7 +20,7 @@ E = lambda s: html.escape(str(s), quote=True)
 D = SITE['domain'].rstrip('/'); N = SITE['name']
 ELS = cargar(); BYS = {e['s']: e for e in ELS}
 for e in ELS: e['url'] = f"/elementos/{e['slug']}/" if e['s'] in TEXTOS else ''
-FIJAS = ['elementos', 'moleculas', 'herramientas', 'guias', 'sobre', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
+FIJAS = ['elementos', 'moleculas', 'herramientas', 'guias', 'sobre', 'contacto', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
 PAGES = []
 PUBCHEM_DATOS = ('PubChem (NIH) · tabla periódica: datos de los 118 elementos', 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/')
 TINTA = {cid: f'var(--{cid}-i)' for _, cid in CATEGORIAS.values()}
@@ -40,10 +40,19 @@ def visor_mol(m): return f'<div class="visor" data-tipo="mol" data-mol="{m["slug
 
 PIE_AVISO = (('Esta web muestra anuncios de Google AdSense, que usan cookies solo si das tu consentimiento. ' if SITE.get('adsense') else 'Esta web no usa cookies ni carga recursos de terceros. '))
 
+def autor_ld():
+    return ({"@type": "Person", "name": SITE['titular'], "url": D + '/sobre/'} if SITE.get('titular') else {"@type": "Organization", "name": N, "url": D + '/'})
+
+def firma():
+    return (f"Escrito y revisado por <a href=\"/sobre/\">{E(SITE['titular'])}</a>" if SITE.get('titular') else f"Por el equipo de <a href=\"/sobre/\">{E(N)}</a>")
+
 def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='website', sitemap=True, visor=False):
     visor_tag = f'<script type="module" src="{V("/assets/visor3d.js")}"></script>' if visor else ''
     url = D + path
-    ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={E(SITE["adsense"])}" crossorigin="anonymous"></script>' if SITE['adsense'] else '')
+    ads = (f'<meta name="google-adsense-account" content="{E(SITE["adsense"])}"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={E(SITE["adsense"])}" crossorigin="anonymous"></script>' if SITE['adsense'] else '')
+    if SITE.get('search_console'): ads = f'<meta name="google-site-verification" content="{E(SITE["search_console"])}">' + ads
+    if tipo == 'article' and '"Article"' not in head_extra:
+        head_extra += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": SITE['updated_iso'], "author": autor_ld(), "publisher": {"@type": "Organization", "name": N, "url": D + '/'}, "mainEntityOfPage": D + path, "inLanguage": "es"}, ensure_ascii=False) + '</script>'
     navs = [('/', 'Tabla periódica', 'tabla'), ('/elementos/', 'Elementos', 'elementos'), ('/moleculas/', 'Moléculas 3D', 'moleculas'), ('/herramientas/', 'Herramientas', 'herramientas'), ('/guias/', 'Guías', 'guias')]
     navhtml = ''.join(f'<a href="{h}"{" aria-current=page" if k == nav else ""}>{t}</a>' for h, t, k in navs)
     ld = ''
@@ -72,7 +81,7 @@ def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='w
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/">{logo}</a><p>{E(SITE['tagline'])}. Datos de los elementos de PubChem (NIH) y explicaciones propias, con las fuentes citadas en cada página. Revisado en {SITE['updated']}.</p></div>
 <div><strong>Explorar</strong><a href="/">Tabla periódica</a><a href="/elementos/">Lista de elementos</a><a href="/moleculas/">Moléculas 3D</a><a href="/herramientas/">Herramientas</a><a href="/guias/">Guías</a></div>
-<div><strong>Sobre la web</strong><a href="/sobre/">Quiénes somos</a><a href="/fuentes/">Fuentes y método</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></div>
+<div><strong>Sobre la web</strong><a href="/sobre/">Quiénes somos</a><a href="/contacto/">Contacto</a><a href="/fuentes/">Fuentes y método</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></div>
 </div><p class="afi">{PIE_AVISO} Datos de los elementos: PubChem, National Library of Medicine (EE. UU.).</p></div></footer>
 <script src="{V('/assets/datos.js')}" defer></script><script src="{V('/assets/app.js')}" defer></script>{visor_tag}
 </body></html>
@@ -176,7 +185,7 @@ def build():
                  ('Estados de oxidación', e['ox'] or '—'), ('Descubrimiento', e['anio'] or '—')]
         body = f'''<div class="page cat-{e['catid']}"><div class="wrap">{crumbs_html(c)}
 <div class="prod-hero">{visor_atom(e)}<div><span class="tag">{E(e['cat'])} · grupo {e['grupo'] or 'f'} · período {e['periodo']}</span>
-<h1>{E(e['n'])} ({e['s']}): propiedades, usos y configuración electrónica</h1><p class="lead">{t['intro']}</p></div></div>
+<h1>{E(e['n'])} ({e['s']}): propiedades, usos y configuración electrónica</h1><p class="lead">{t['intro']}</p><p class="firma">{firma()} · Revisado en {SITE['updated']}</p></div></div>
 <div class="art"><main class="prose">{''.join(f'<p>{p}</p>' for p in t['parrafos'])}
 {retratos_util.seccion(HISTORIA.get(s), E, retratos_util.foto(s, FOTO))}<h2>Para qué se usa</h2><ul>{''.join(f'<li>{u}</li>' for u in t['usos'])}</ul>
 <h2>Curiosidad</h2><p>{t['curiosidad']}</p>
@@ -225,13 +234,13 @@ def build():
 
     # ---------- Guías ----------
     c = [('Inicio', '/'), ('Guías', '/guias/')]
-    page('/guias/', 'Guías de química explicadas paso a paso', 'Guías de química con ejemplos resueltos: cómo leer la tabla periódica, configuración electrónica, geometría molecular, ajuste de ecuaciones y masa molar.',
+    page('/guias/', 'Guías de química explicadas paso a paso', f'{len(G)} guías de química con ejemplos resueltos: enlace químico, formulación, estequiometría, pH, redox, configuración electrónica, modelos atómicos y más.',
          f'<div class="page"><div class="wrap">{crumbs_html(c)}<h1>Guías de química</h1><p class="lead">Explicaciones originales con ejemplos resueltos y enlaces a los modelos 3D y a las herramientas para practicar.</p><div class="grid" style="margin-top:22px">{"".join(card_guia(g) for g in G)}</div></div></div>', nav='guias', crumbs=c)
     for g in G:
         c = [('Inicio', '/'), ('Guías', '/guias/'), (g['titulo'], f"/guias/{g['slug']}/")]
         cuerpo = re.sub(r'(<table class="tabla">.*?</table>)', r'<div class="tabla-scroll">\1</div>', g['cuerpo'], flags=re.S).replace('/#tabla">vista en relieve 3D de la tabla</a>: elige «Electronegatividad» o «Radio atómico» y observa cómo suben y bajan las columnas', '/#tabla">tabla periódica interactiva</a>: abre los elementos de un mismo grupo y compara su radio y su electronegatividad en la ficha')
-        ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": g['titulo'], "description": g['desc'], "dateModified": SITE['updated_iso'], "author": {"@type": "Organization", "name": N}, "inLanguage": "es"}, ensure_ascii=False) + '</script>'
-        body = f'''<div class="page"><div class="wrap">{crumbs_html(c)}<div class="art"><main><span class="tag">{g['min']} min de lectura · actualizada en {SITE['updated']}</span><h1>{E(g['titulo'])}</h1><p class="lead">{E(g['desc'])}</p>
+        ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": g['titulo'], "description": g['desc'], "dateModified": SITE['updated_iso'], "author": autor_ld(), "publisher": {"@type": "Organization", "name": N, "url": D + '/'}, "mainEntityOfPage": D + f"/guias/{g['slug']}/", "inLanguage": "es"}, ensure_ascii=False) + '</script>'
+        body = f'''<div class="page"><div class="wrap">{crumbs_html(c)}<div class="art"><main><span class="tag">{g['min']} min de lectura · actualizada en {SITE['updated']}</span><h1>{E(g['titulo'])}</h1><p class="lead">{E(g['desc'])}</p><p class="firma">{firma()}</p>
 <div class="prose">{cuerpo}</div>{MON.anuncio('articulo', SITE)}{fuentes_html(g['fuentes'])}</main>
 <aside class="side"><div class="box"><h3>Practica</h3>{''.join(f'<p><a href="{t["url"]}">{t["icono"]} {E(t["nombre"])}</a></p>' for t in TOOLS)}</div>
 <div class="box"><h3>Más guías</h3>{''.join(f'<p><a href="/guias/{x["slug"]}/">{x["icono"]} {E(x["titulo"])}</a></p>' for x in G if x is not g)}</div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
@@ -254,6 +263,15 @@ def build():
 <p>Todos los textos son propios. Los datos se contrastan con fuentes de referencia (PubChem, IUPAC y la Royal Society of Chemistry) y cada página enlaza a las suyas. Los resultados de las herramientas se comprueban con casos resueltos a mano. Puedes ver el detalle en <a href="/fuentes/">Fuentes y método</a>.</p>
 <h2>Errores y sugerencias</h2>
 <p>Si encuentras un error, escríbenos a <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a> indicando la página. Lo revisamos y, si tienes razón, lo corregimos y actualizamos la fecha de revisión. También puedes proponer un elemento, una molécula o una guía que eches en falta.</p>'''),
+     '/contacto/': ('Contacto', f'Cómo contactar con {N}: correo para avisar de errores, proponer contenidos o hacer cualquier consulta sobre la web.', f'''
+<p>¿Has encontrado un error, echas en falta un elemento o una guía, o tienes una duda sobre la web? Escríbenos:</p>
+<p style="font-size:1.2em"><strong>Correo: <a href="mailto:{E(SITE['email'])}">{E(SITE['email'])}</a></strong></p>
+<h2>Para que podamos ayudarte mejor</h2>
+<ul><li><strong>Si es un error:</strong> indica la página (copia su dirección) y qué dato o frase crees que está mal. Si tienes una fuente que lo confirme, añádela.</li>
+<li><strong>Si es una propuesta:</strong> cuéntanos qué tema, elemento, molécula o herramienta te gustaría encontrar y para qué curso.</li>
+<li><strong>Si eres docente:</strong> puedes usar y enlazar la web en clase libremente. Si quieres sugerir mejoras para el aula, nos encantará leerlas.</li></ul>
+<p>Respondemos normalmente en unos días. No usamos formularios para no tratar más datos de los necesarios: tu correo solo se usa para contestarte, como explica la <a href="/privacidad/">política de privacidad</a>.</p>
+<p>Más información sobre el proyecto en <a href="/sobre/">Quiénes somos</a> y sobre el titular de la web en el <a href="/aviso-legal/">aviso legal</a>.</p>'''),
      '/fuentes/': ('Fuentes y método', f'De dónde salen los datos de {N}, cómo se construyen los modelos 3D y cómo revisamos que todo sea correcto.', f'''
 <h2>Datos de los elementos</h2><p>Los datos numéricos de los 118 elementos (masa atómica, configuración electrónica, electronegatividad, radios, puntos de fusión y ebullición, densidad y año de descubrimiento) proceden del conjunto de datos oficial de la tabla periódica de <strong>PubChem</strong>, mantenido por la Biblioteca Nacional de Medicina de EE. UU. (NIH). Las temperaturas se convierten de kelvin a grados Celsius.</p>
 <h2>Textos</h2><p>Las explicaciones, usos y curiosidades están escritos por nosotros y se contrastan con PubChem, la Royal Society of Chemistry y la IUPAC. No copiamos textos de otras webs: resumimos y citamos.</p>
