@@ -59,7 +59,7 @@ for p in paginas:
         err(rel, f'enlace de compra o afiliado ({dom}): esta web es solo informativa')
     if 'rel="sponsored' in s: err(rel, 'enlace patrocinado: esta web es solo informativa')
     palabras = len(texto(s).split())
-    if any(x in rel for x in SITE.get('secciones_contenido', ('/guias/', '/elementos/', '/moleculas/', '/herramientas/'))) and rel.count('/') >= 3 and palabras < 300:
+    if any(x in rel for x in SITE.get('secciones_contenido', ('/guias/', '/elementos/', '/moleculas/', '/herramientas/', '/ejercicios/'))) and rel.count('/') >= 3 and palabras < 300:
         err(rel, f'contenido fino: {palabras} palabras (mínimo 300)')
     if 'example.com' in s or 'contacto@example' in s: aviso(rel, 'contiene un dato de ejemplo (example.com)')
 
@@ -107,7 +107,7 @@ for req in ('/sobre/', '/contacto/', '/aviso-legal/', '/privacidad/', '/cookies/
 rob = open('robots.txt', encoding='utf-8').read()
 if re.search(r'(?im)^disallow:\s*/\s*$', rob): err('adsense-revision', 'robots.txt bloquea todo el sitio: Google no podría revisarlo')
 if 'sitemap:' not in rob.lower(): aviso('adsense-revision', 'robots.txt no indica el sitemap')
-contenido = [p for p in paginas if re.match(r'(elementos|guias|moleculas|herramientas)[\\/][^\\/]+[\\/]index\.html$', p)]
+contenido = [p for p in paginas if re.match(r'(elementos|guias|moleculas|herramientas|ejercicios)[\\/][^\\/]+[\\/]index\.html$', p)]
 if len(contenido) < 80: aviso('adsense-revision', f'solo hay {len(contenido)} páginas de contenido; para pedir AdSense conviene tener 80 o más')
 sin_autor = [p for p in paginas if p.startswith(('elementos', 'guias')) and '"Article"' in open(p, encoding='utf-8').read() and '"author"' not in open(p, encoding='utf-8').read()]
 if sin_autor: err('adsense-revision', f'{len(sin_autor)} artículos sin autor en los datos estructurados')

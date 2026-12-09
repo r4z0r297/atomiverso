@@ -8,6 +8,7 @@ from elementos import cargar, CATEGORIAS
 from textos_elementos import T as TEXTOS
 from moleculas import M
 from guias import G
+from ejercicios import E as EJ
 from legal import paginas_legales
 from herramientas import TOOLS
 import svg, hashlib, imagenes_sociales
@@ -20,7 +21,7 @@ E = lambda s: html.escape(str(s), quote=True)
 D = SITE['domain'].rstrip('/'); N = SITE['name']
 ELS = cargar(); BYS = {e['s']: e for e in ELS}
 for e in ELS: e['url'] = f"/elementos/{e['slug']}/" if e['s'] in TEXTOS else ''
-FIJAS = ['elementos', 'moleculas', 'herramientas', 'guias', 'sobre', 'contacto', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
+FIJAS = ['elementos', 'moleculas', 'herramientas', 'guias', 'ejercicios', 'sobre', 'contacto', 'fuentes', 'aviso-legal', 'privacidad', 'cookies']
 PAGES = []
 PUBCHEM_DATOS = ('PubChem (NIH) · tabla periódica: datos de los 118 elementos', 'https://pubchem.ncbi.nlm.nih.gov/periodic-table/')
 TINTA = {cid: f'var(--{cid}-i)' for _, cid in CATEGORIAS.values()}
@@ -53,7 +54,7 @@ def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='w
     if SITE.get('search_console'): ads = f'<meta name="google-site-verification" content="{E(SITE["search_console"])}">' + ads
     if tipo == 'article' and '"Article"' not in head_extra:
         head_extra += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "dateModified": SITE['updated_iso'], "author": autor_ld(), "publisher": {"@type": "Organization", "name": N, "url": D + '/'}, "mainEntityOfPage": D + path, "inLanguage": "es"}, ensure_ascii=False) + '</script>'
-    navs = [('/', 'Tabla periódica', 'tabla'), ('/elementos/', 'Elementos', 'elementos'), ('/moleculas/', 'Moléculas 3D', 'moleculas'), ('/herramientas/', 'Herramientas', 'herramientas'), ('/guias/', 'Guías', 'guias')]
+    navs = [('/', 'Tabla periódica', 'tabla'), ('/elementos/', 'Elementos', 'elementos'), ('/moleculas/', 'Moléculas 3D', 'moleculas'), ('/herramientas/', 'Herramientas', 'herramientas'), ('/guias/', 'Guías', 'guias'), ('/ejercicios/', 'Ejercicios', 'ejercicios')]
     navhtml = ''.join(f'<a href="{h}"{" aria-current=page" if k == nav else ""}>{t}</a>' for h, t, k in navs)
     ld = ''
     if crumbs:
@@ -81,7 +82,7 @@ def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='w
 <main id="contenido">{body}</main>
 <footer><div class="wrap"><div class="cols">
 <div><a class="logo" href="/">{logo}</a><p>{E(SITE['tagline'])}. Datos de los elementos de PubChem (NIH) y explicaciones propias, con las fuentes citadas en cada página. Revisado en {SITE['updated']}.</p></div>
-<div><strong>Explorar</strong><a href="/">Tabla periódica</a><a href="/elementos/">Lista de elementos</a><a href="/moleculas/">Moléculas 3D</a><a href="/herramientas/">Herramientas</a><a href="/guias/">Guías</a></div>
+<div><strong>Explorar</strong><a href="/">Tabla periódica</a><a href="/elementos/">Lista de elementos</a><a href="/moleculas/">Moléculas 3D</a><a href="/herramientas/">Herramientas</a><a href="/guias/">Guías</a><a href="/ejercicios/">Ejercicios resueltos</a></div>
 <div><strong>Sobre la web</strong><a href="/sobre/">Quiénes somos</a><a href="/contacto/">Contacto</a><a href="/fuentes/">Fuentes y método</a><a href="/aviso-legal/">Aviso legal</a><a href="/privacidad/">Privacidad</a><a href="/cookies/">Cookies</a></div>
 </div><p class="afi">{PIE_AVISO} Datos de los elementos: PubChem, National Library of Medicine (EE. UU.).</p></div></footer>
 <script src="{V('/assets/datos.js')}" defer></script><script src="{V('/assets/app.js')}" defer></script>{visor_tag}
@@ -109,6 +110,9 @@ def card_tool(t):
     return f'<a class="card card-tool rv" href="{t["url"]}"><span class="icon">{t["icono"]}</span><h3>{E(t["nombre"])}</h3><p>{E(t["desc"])}</p></a>'
 def card_guia(g):
     return f'<a class="card card-tool rv" href="/guias/{g["slug"]}/"><span class="icon">{g["icono"]}</span><h3>{E(g["titulo"])}</h3><p>{E(g["desc"])}</p><p style="margin-top:10px"><span class="tag">{g["min"]} min de lectura</span></p></a>'
+
+def card_ej(x):
+    return f'<a class="card card-tool rv" href="/ejercicios/{x["slug"]}/"><span class="icon">{x["icono"]}</span><h3>{E(x["titulo"])}</h3><p>{E(x["desc"])}</p><p style="margin-top:10px"><span class="tag">{len(x["items"])} ejercicios con solución</span></p></a>'
 
 def tabla_html():
     cel = [f'<button class="el cat-{e["catid"]}" data-s="{e["s"]}" style="grid-row:{e["fila"]};grid-column:{e["col"]}" aria-label="{E(e["n"])}, número atómico {e["z"]}"><span class="z">{e["z"]}</span><span class="s">{e["s"]}</span><span class="nm">{E(e["n"])}</span></button>' for e in ELS]
@@ -246,6 +250,22 @@ def build():
 <aside class="side"><div class="box"><h3>Practica</h3>{''.join(f'<p><a href="{t["url"]}">{t["icono"]} {E(t["nombre"])}</a></p>' for t in TOOLS)}</div>
 <div class="box"><h3>Más guías</h3>{''.join(f'<p><a href="/guias/{x["slug"]}/">{x["icono"]} {E(x["titulo"])}</a></p>' for x in G if x is not g)}</div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
         page(f"/guias/{g['slug']}/", g['titulo'], g['desc'], body, nav='guias', crumbs=c, head_extra=ld, tipo='article')
+
+    # ---------- Ejercicios resueltos ----------
+    c = [('Inicio', '/'), ('Ejercicios resueltos', '/ejercicios/')]
+    page('/ejercicios/', 'Ejercicios resueltos de química', f'{sum(len(x["items"]) for x in EJ)} ejercicios de química resueltos paso a paso: configuración electrónica, masa molar, moles, molaridad, ajuste de ecuaciones, estequiometría y pH.',
+         f'<div class="page"><div class="wrap">{crumbs_html(c)}<h1>Ejercicios resueltos de química</h1><p class="lead">Practica con ejercicios típicos de ESO, bachillerato y FP. Intenta resolver cada uno y despliega la solución para comprobarla paso a paso.</p><div class="grid" style="margin-top:22px">{"".join(card_ej(x) for x in EJ)}</div></div></div>', nav='ejercicios', crumbs=c)
+    for x in EJ:
+        c = [('Inicio', '/'), ('Ejercicios resueltos', '/ejercicios/'), (x['titulo'], f"/ejercicios/{x['slug']}/")]
+        g = next((g for g in G if g['slug'] == x['guia']), None)
+        lista = ''.join(f'<li class="ej"><p class="ej-enun"><strong>{i}.</strong> {q}</p><details><summary>Ver la solución</summary><div class="ej-sol">{a}</div></details></li>' for i, (q, a) in enumerate(x['items'], 1))
+        cuerpo = f'<p>{x["intro"]}</p><ol class="ejercicios">{lista}</ol>'
+        otros = ''.join(f'<p><a href="/ejercicios/{y["slug"]}/">{y["icono"]} {E(y["corto"])}</a></p>' for y in EJ if y is not x)
+        body = f'''<div class="page"><div class="wrap">{crumbs_html(c)}<div class="art"><main><span class="tag">{len(x['items'])} ejercicios · actualizado en {SITE['updated']}</span><h1>{E(x['titulo'])}</h1><p class="lead">{E(x['desc'])}</p><p class="firma">{firma()}</p>
+<div class="prose">{cuerpo}</div>{MON.anuncio('articulo', SITE)}{fuentes_html(x['fuentes'])}</main>
+<aside class="side"><div class="box"><h3>Repasa la teoría</h3><p><a href="/guias/{x['guia']}/">{E(g['titulo']) if g else 'Guía relacionada'}</a></p><p><a href="{x['herramienta']}">{next((t['icono'] + ' ' + E(t['nombre']) for t in TOOLS if t['url'] == x['herramienta']), 'Abrir la herramienta')}</a></p></div>
+<div class="box"><h3>Más ejercicios</h3>{otros}</div>{MON.anuncio('lateral', SITE)}</aside></div></div></div>'''
+        page(f"/ejercicios/{x['slug']}/", x['titulo'], x['desc'], body, nav='ejercicios', crumbs=c, tipo='article')
 
     # ---------- Institucionales ----------
     todas = sorted({f for g in G for f in g['fuentes']} | {f for m in M for f in m['fuentes']} | {PUBCHEM_DATOS}, key=lambda x: x[1])
