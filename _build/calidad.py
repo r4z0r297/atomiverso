@@ -73,7 +73,7 @@ for loc in re.findall(r'<loc>([^<]+)</loc>', open('sitemap.xml', encoding='utf-8
     if not existe(urlparse(loc).path): err('sitemap', f'URL inexistente: {loc}')
 
 PUBLICAR = '--publicar' in sys.argv
-for campo in ('titular', 'nif', 'domicilio'):
+for campo in (('titular', 'nif', 'domicilio') if SITE.get('adsense') else ()):
     if not SITE.get(campo):
         (err if PUBLICAR else aviso)('legal', f'falta «{campo}» en config.py (obligatorio por la LSSI antes de publicar)')
 for p in paginas:
