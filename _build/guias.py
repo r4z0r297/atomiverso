@@ -450,7 +450,7 @@ G.append(dict(slug='modelos-atomicos', icono='⚛️', min=8,
 <p><strong>Qué falló:</strong> según la física clásica, un electrón que gira alrededor del núcleo debería perder energía emitiendo radiación y caer en espiral sobre él. Los átomos serían inestables, y no lo son. Tampoco explicaba los espectros de los elementos.</p>
 <h2>4. Bohr (1913): las órbitas permitidas</h2>
 <p>Niels Bohr propuso que el electrón solo puede moverse en ciertas <strong>órbitas permitidas</strong>, cada una con una energía fija. Mientras está en una de ellas no pierde energía. Solo absorbe o emite energía al saltar de una órbita a otra, y lo hace en forma de un fotón con una energía exacta: la diferencia entre las dos órbitas.</p>
-<p>Así explicó por qué el hidrógeno solo emite luz de unos colores concretos (su espectro de líneas) y calculó esos colores con gran precisión. Es el modelo que usamos en los <a href="/elementos/">átomos en 3D de Elementa</a>, porque permite ver de un vistazo cuántos electrones hay en cada capa.</p>
+<p>Así explicó por qué el hidrógeno solo emite luz de unos colores concretos (su espectro de líneas) y calculó esos colores con gran precisión. Es el modelo que usamos en los <a href="/elementos/">átomos en 3D de Atomiverso</a>, porque permite ver de un vistazo cuántos electrones hay en cada capa.</p>
 <p><strong>Qué falló:</strong> solo funcionaba bien con el hidrógeno y con iones de un solo electrón. Con átomos de varios electrones sus predicciones no coincidían con los espectros.</p>
 <h2>5. El modelo cuántico (1926): orbitales, no órbitas</h2>
 <p>Varias ideas nuevas cambiaron por completo la imagen del átomo:</p>

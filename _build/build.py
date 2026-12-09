@@ -1,4 +1,4 @@
-# Generador de Elementa. Uso: py _build/build.py (desde la raíz de la web)
+# Generador de Atomiverso. Uso: py _build/build.py (desde la raíz de la web)
 import os, json, html, re, shutil, sys
 from urllib.parse import urlparse
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..')); os.chdir(ROOT)
@@ -60,7 +60,8 @@ def page(path, title, desc, body, *, nav='', head_extra='', crumbs=None, tipo='w
         ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": n, "item": D + u} for i, (n, u) in enumerate(crumbs)]}, ensure_ascii=False) + '</script>'
     full = title if N in title else f"{title} | {N}"
-    logo = f'{svg.LOGO}<span>{E(N[:-2])}<b>{E(N[-2:])}</b></span>'
+    _k = SITE.get('logo_resaltado', 2)
+    logo = f'{svg.LOGO}<span>{E(N[:-_k])}<b>{E(N[-_k:])}</b></span>'
     doc = f'''<!DOCTYPE html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="visor" content="{V('/assets/visor3d.js')}">

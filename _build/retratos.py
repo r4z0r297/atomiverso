@@ -8,7 +8,7 @@ from historia import H, FOTO
 DIR = 'assets/retratos'; os.makedirs(DIR, exist_ok=True)
 CRED = '_build/datos/retratos.json'
 creditos = json.load(open(CRED, encoding='utf-8')) if os.path.exists(CRED) else {}
-UA = 'ElementaBot/1.0 (divulgacion; contacto en la web)'
+UA = 'AtomiversoBot/1.0 (divulgacion; contacto en la web)'
 
 def get(url):
     r = subprocess.run(['curl', '-s', '-L', '-m', '40', '-A', UA, url], capture_output=True)

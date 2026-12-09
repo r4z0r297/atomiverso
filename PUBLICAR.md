@@ -1,4 +1,4 @@
-# Cómo publicar Elementa
+# Cómo publicar Atomiverso
 
 La web ya está generada y con su primer commit. Estos son los pasos que faltan, en orden.
 
@@ -7,11 +7,10 @@ La web ya está generada y con su primer commit. Estos son los pasos que faltan,
 1. Comprueba que el dominio esté libre (por ejemplo, en dondominio.com, ionos.es o namecheap.com).
 2. Cómpralo. Un `.es` o `.com` cuesta unos 10 € al año.
 3. Si cambias el nombre, edita `_build/config.py`:
-   - `name='Elementa'` → el nombre nuevo.
-   - `domain='https://elementa.es'` → tu dominio.
-   - `email='contacto@elementa.es'` → un correo que revises de verdad.
+   - Ya está puesto: `name='Atomiverso'` y `domain='https://atomiverso.com'` (comprado en Namecheap el 9/12/2026).
+   - `email=` → el correo que revises de verdad (un Gmail vale).
 
-> Importante: la web usa rutas absolutas (`/assets/...`), así que **necesita un dominio propio**. Si se publica en `usuario.github.io/elementa/`, no cargarían los estilos.
+> Importante: la web usa rutas absolutas (`/assets/...`), así que **necesita un dominio propio**. Si se publica en `usuario.github.io/atomiverso/`, no cargarían los estilos.
 
 ## 2. Rellena tus datos legales
 
@@ -65,7 +64,7 @@ Tarda entre unos minutos y 24 horas. Cuando funcione, vuelve a **Settings → Pa
 
 ## 8. AdSense: cómo pasar la revisión a la primera
 
-Elementa es una web **informativa**: se financia solo con anuncios de AdSense. No tiene tienda, ni afiliados, ni donaciones (el control de calidad lo impide).
+Atomiverso es una web **informativa**: se financia solo con anuncios de AdSense. No tiene tienda, ni afiliados, ni donaciones (el control de calidad lo impide).
 
 ### Lo que ya está hecho
 - **Contenido propio y abundante:** más de 100 páginas de contenido (72 fichas, 15 guías, 13 moléculas y 3 herramientas), cada una con más de 300 palabras útiles y fuentes citadas.

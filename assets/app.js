@@ -1,4 +1,4 @@
-// Elementa: tabla periódica interactiva, ficha con historia y átomo 3D (bajo demanda) y herramientas.
+// Atomiverso: tabla periódica interactiva, ficha con historia y átomo 3D (bajo demanda) y herramientas.
 (function () {
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches;

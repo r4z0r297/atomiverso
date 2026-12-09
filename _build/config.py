@@ -1,9 +1,10 @@
 # Configuración general de la web
 SITE = dict(
-    name='Elementa',                         # nombre provisional
+    name='Atomiverso',
+    logo_resaltado=5,                        # letras finales del nombre que van en color en el logo («verso»)
     domain='https://atomiverso.com',
     tagline='La química, explicada y en 3D',
-    email='contacto@elementa.es',            # pon un correo real que revises
+    email='contacto@atomiverso.com',            # pon un correo real que revises
 
     # --- Datos legales obligatorios (LSSI art. 10 y RGPD) ---
     titular='',                              # nombre y apellidos (o razón social)
