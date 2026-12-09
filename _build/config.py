@@ -1,7 +1,7 @@
 # Configuración general de la web
 SITE = dict(
     name='Elementa',                         # nombre provisional
-    domain='https://elementa.es',            # cámbialo por tu dominio real
+    domain='https://atomiverso.com',
     tagline='La química, explicada y en 3D',
     email='contacto@elementa.es',            # pon un correo real que revises
 
