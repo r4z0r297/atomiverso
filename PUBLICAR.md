@@ -16,7 +16,7 @@ La web ya está generada y con su primer commit. Estos son los pasos que faltan,
 
 En `_build/config.py`, rellena `titular`, `nif`, `domicilio` y tu `email`. Son obligatorios por la LSSI porque la web tendrá ingresos, y aparecerán en el aviso legal y en la política de privacidad.
 
-El domicilio se muestra como «domicilio a efectos de notificaciones». Si no quieres publicar el de tu casa, puedes contratar un **domicilio virtual** (10–30 €/mes) o usar el de tu gestoría.
+El domicilio se muestra como «domicilio a efectos de notificaciones». Si no quieres publicar el de tu casa, puedes contratar un **domicilio virtual** (unos 30–60 €/mes; el más barato encontrado, unos 30 € con IVA) o usar el de tu gestoría.
 
 ## 3. Regenera y comprueba
 
