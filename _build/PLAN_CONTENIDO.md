@@ -106,3 +106,5 @@ Título tipo: «Hierro (Fe): propiedades, usos y configuración electrónica».
 - [x] Tanda 3: 12 fichas (Ga, Ge, Pd, Cd, Sb, Bi, Nd, Ir, Rb, V, In, Th) y guías de modelos atómicos y números cuánticos → 99 páginas
 - [x] Tanda 4: 12 fichas (Po, Fr, Os, Te, Tl, Ce, Eu, Gd, Mo, Zr, Nb, Ta) y guías de estequiometría, pH y redox → 114 páginas
 - [x] Sección de ejercicios resueltos: 7 páginas, 68 ejercicios (soluciones calculadas en _build/ejercicios.py) → 123 páginas
+
+- [x] Tanda 5: las 46 fichas que faltaban (Sc, Y, Tc, Ru, Rh, Hf, Re, At, 11 lantánidos, 12 actínidos y los 15 superpesados) → 118 fichas, 169 páginas
