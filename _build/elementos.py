@@ -61,7 +61,7 @@ def cargar():
         els.append(dict(
             z=z, s=f['Symbol'], n=NOMBRES[z - 1], slug=slug(NOMBRES[z - 1]), en_name=f['Name'],
             masa=num(f['AtomicWeight']), color=f['CPKHexColor'] or 'cccccc', conf=re.sub(r'\s*\(.*?\)', '', f['ElectronConfiguration']).strip(),
-            eneg=num(f['Electronegativity']), radio=num(f['AtomicRadius']), ion=num(f['IonizationEnergy']),
+            eneg=num(f['Electronegativity']), radio=num(f['AtomicRadius']), ion=num(f['IonizationEnergy']), afin=num(f['ElectronAffinity']),
             ox=f['OxidationStates'], estado=ESTADOS.get(f['StandardState'], f['StandardState'] or '—'),
             fus=num(f['MeltingPoint']), ebu=num(f['BoilingPoint']), dens=num(f['Density']),
             cat=cat_es, catid=cat_id, anio=('Antigüedad' if anio == 'Ancient' else anio),

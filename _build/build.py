@@ -114,6 +114,28 @@ def card_guia(g):
 def card_ej(x):
     return f'<a class="card card-tool rv" href="/ejercicios/{x["slug"]}/"><span class="icon">{x["icono"]}</span><h3>{E(x["titulo"])}</h3><p>{E(x["desc"])}</p><p style="margin-top:10px"><span class="tag">{len(x["items"])} ejercicios con solución</span></p></a>'
 
+def clase_metal(e):
+    if e['catid'] == 'metaloide': return 'un <strong>metaloide</strong> (o semimetal): tiene propiedades intermedias entre los metales y los no metales'
+    if e['catid'] in ('nometal', 'halogeno', 'noble'): return 'un <strong>no metal</strong>'
+    return 'un <strong>metal</strong>'
+
+def bloque_particulas(e):
+    z, n = e['z'], e['n']
+    radiactivo = z in (43, 61) or z >= 84  # sin isótopos estables
+    A = {'Og': 294}.get(e['s']) or (int(round(e['masa'])) if e['masa'] else None)  # Og: el isótopo detectado es el 294
+    previsto = 'previsto' in (e['estado'] or '')
+    fam = '' if e['catid'] in ('nometal', 'metaloide') else f' Dentro de la tabla periódica, es un {E(e["cat"].lower())}.'
+    metal = (f'<h2>¿El {E(n.lower())} es un metal o un no metal?</h2><p>El {E(n.lower())} es {clase_metal(e)}'
+             + (' (según las predicciones, porque solo se han obtenido unos pocos átomos)' if previsto else '') + f'.{fam}</p>')
+    if not A: return metal
+    N = A - z
+    return (metal + f'<h2>Protones, neutrones y electrones del {E(n.lower())}</h2>'
+            f'<ul><li><strong>Protones:</strong> {z}, igual a su número atómico.</li>'
+            f'<li><strong>Electrones:</strong> {z} en el átomo neutro (los iones tienen más o menos).</li>'
+            + (f'<li><strong>Neutrones:</strong> depende del isótopo, porque todos son radiactivos. Por ejemplo, en el de número másico {A}: N = A − Z = {A} − {z} = <strong>{N}</strong>.</li></ul>' if radiactivo else
+               f'<li><strong>Neutrones:</strong> {N}, tomando el número másico como la masa atómica redondeada (A ≈ {A}): N = A − Z = {A} − {z} = {N}.</li></ul>')
+            + ('' if radiactivo else '<p>En la naturaleza, los átomos de un mismo elemento pueden tener distinto número de neutrones (isótopos); el cálculo con la masa redondeada es el que se usa en los ejercicios de clase.</p>'))
+
 def tabla_html():
     cel = [f'<button class="el cat-{e["catid"]}" data-s="{e["s"]}" style="grid-row:{e["fila"]};grid-column:{e["col"]}" aria-label="{E(e["n"])}, número atómico {e["z"]}"><span class="z">{e["z"]}</span><span class="s">{e["s"]}</span><span class="nm">{E(e["n"])}</span></button>' for e in ELS]
     cel.append('<div class="el-hueco" style="grid-row:6;grid-column:3">57–71</div><div class="el-hueco" style="grid-row:7;grid-column:3">89–103</div><div class="tp-sep" style="grid-row:8"></div>')
@@ -187,11 +209,13 @@ def build():
                  ('Configuración electrónica', e['conf']), ('Electrones por capa', ' · '.join(map(str, e['capas']))), ('Estado a 25 °C', e['estado']),
                  ('Electronegatividad (Pauling)', fmt(e['eneg'])), ('Radio atómico', f"{e['radio']:.0f} pm" if e['radio'] else '—'), ('Punto de fusión', kc(e['fus'])),
                  ('Punto de ebullición', kc(e['ebu'])), ('Densidad', (fmt(e['dens'], 5) + (' g/L' if e['estado'].startswith('Gas') else ' g/cm³')) if e['dens'] else '—'),
+                 ('Energía de ionización', f"{fmt(e['ion'], 3)} eV ({fmt(e['ion'] * 96.485, 0)} kJ/mol)" if e.get('ion') else '—'),
+                 ('Afinidad electrónica', f"{fmt(e['afin'], 3)} eV" if e.get('afin') else '—'),
                  ('Estados de oxidación', e['ox'] or '—'), ('Descubrimiento', e['anio'] or '—')]
         body = f'''<div class="page cat-{e['catid']}"><div class="wrap">{crumbs_html(c)}
 <div class="prod-hero">{visor_atom(e)}<div><span class="tag">{E(e['cat'])} · grupo {e['grupo'] or 'f'} · período {e['periodo']}</span>
 <h1>{E(e['n'])} ({e['s']}): propiedades, usos y configuración electrónica</h1><p class="lead">{t['intro']}</p><p class="firma">{firma()} · Revisado en {SITE['updated']}</p></div></div>
-<div class="art"><main class="prose">{''.join(f'<p>{p}</p>' for p in t['parrafos'])}
+<div class="art"><main class="prose">{''.join(f'<p>{p}</p>' for p in t['parrafos'])}{bloque_particulas(e)}
 {retratos_util.seccion(HISTORIA.get(s), E, retratos_util.foto(s, FOTO))}<h2>Para qué se usa</h2><ul>{''.join(f'<li>{u}</li>' for u in t['usos'])}</ul>
 <h2>Curiosidad</h2><p>{t['curiosidad']}</p>
 <h2>Su átomo, explicado</h2><p>El modelo muestra sus {e['z']} electrones repartidos en {len(e['capas'])} {'capa' if len(e['capas']) == 1 else 'capas'} ({' · '.join(map(str, e['capas']))}). La última capa tiene {e['capas'][-1]} {'electrón' if e['capas'][-1] == 1 else 'electrones'}, que son los que participan en sus enlaces. Su configuración electrónica abreviada es <strong>{E(e['conf'])}</strong>; puedes ver cómo se obtiene paso a paso en la <a href="/herramientas/configuracion-electronica/">calculadora de configuración electrónica</a>.</p>
